@@ -1,28 +1,16 @@
 {
   "site": "ai",
-  "run_at": "2026-11-28T03:05:56.371788+00:00",
+  "run_at": "2026-11-29T03:02:18.684194+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 24,
-    "bounded_content_check": 1
+    "jobicy_status_endpoint": 30,
+    "bounded_content_check": 3
   },
   "carried": [],
   "archived": [
     {
-      "id": "junior-applied-ai-engineer-illuin-technology-junior-applied-ai-engineer-puteaux-411786",
+      "id": "cdi-ai-strategist-manager-paris-artefact-cdi-ai-strategist-manager-paris-9th-arrondissemen",
       "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "webdesigner-entwickler-wordpress-ai-m-w-d-any-marketing-gmbh-webdesigner-entwickler-wordpr",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "founding-full-stack-engineer-ai-m-f-d-limetax-founding-full-stack-engineer-ai-berlin-35574",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ai-implementation-associate-internship-all-genders-lio-ai-implementation-associate-interns",
-      "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
@@ -31,15 +19,11 @@
   ],
   "excluded": [
     {
-      "id": "product-engineer-ai-stockbroking-bjak-163966",
+      "id": "data-engineer-ai-analytics-remote-contractor-masabi-164664",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "product-engineer-ai-neobank-bjak-163961",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-investing-bjak-163958",
+      "id": "data-engineer-ai-analytics-ftc-masabi-164661",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -51,28 +35,28 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "machine-learning-engineer-models-in-production-m-f-d-advance-machine-learning-engineer-mod",
+      "id": "pathologist-ai-digital-pathology-mindpeak-pathologist-ai-digital-pathology-hamburg-324113",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-commercial-ai-solutions-partner-yopeso-romania-srl-remote-senior-commercial-ai-solu",
+      "id": "devops-ml-engineer-m-f-d-machine-learning-reply-devops-ml-engineer-munich-426412",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 12,
+  "prev_jobicy_status_checked": 13,
   "counts": {
-    "publishable": 26,
-    "prev": 28,
-    "fresh": 25,
+    "publishable": 34,
+    "prev": 26,
+    "fresh": 33,
     "carried": 0,
-    "archived": 5,
-    "excluded": 7
+    "archived": 2,
+    "excluded": 6
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 142,
-      "fresh_success": 13
+      "eligible": 162,
+      "fresh_success": 18
     }
   },
   "publication_gate": {
@@ -90,7 +74,7 @@
     },
     "source_counts": {
       "jobicy": 356,
-      "arbeitnow": 874
+      "arbeitnow": 883
     }
   },
   "build_sha256_16": null,
