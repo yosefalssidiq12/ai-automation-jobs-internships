@@ -1,16 +1,24 @@
 {
   "site": "ai",
-  "run_at": "2026-11-29T03:02:18.684194+00:00",
+  "run_at": "2026-11-30T03:17:40.456094+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 30,
-    "bounded_content_check": 3
+    "jobicy_status_endpoint": 33,
+    "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "cdi-ai-strategist-manager-paris-artefact-cdi-ai-strategist-manager-paris-9th-arrondissemen",
-      "reason": "carried verification older than 0d"
+      "id": "senior-staff-ai-engineer-quality-evals-m-f-x-cortea-ai-senior-staff-ai-engineer-quality-ev",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-manager-ai-online-marketing-m-w-d-f-r-tax-saas-startu-growth-manager-ai-online-mark",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "founders-associate-m-w-d-ai-roll-up-taxforce-founders-associate-ai-roll-up-berlin-51798",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
@@ -18,6 +26,10 @@
     }
   ],
   "excluded": [
+    {
+      "id": "principal-machine-learning-engineer-ping-identity-157874",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "data-engineer-ai-analytics-remote-contractor-masabi-164664",
       "reason": "relevance_duties_unconfirmed"
@@ -29,34 +41,22 @@
     {
       "id": "senior-machine-learning-manager-borrowing-monzo-157407",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-data-engineer-ads-data-ai-native-life360-163771",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "pathologist-ai-digital-pathology-mindpeak-pathologist-ai-digital-pathology-hamburg-324113",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "devops-ml-engineer-m-f-d-machine-learning-reply-devops-ml-engineer-munich-426412",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 13,
+  "prev_jobicy_status_checked": 16,
   "counts": {
-    "publishable": 34,
-    "prev": 26,
-    "fresh": 33,
+    "publishable": 39,
+    "prev": 34,
+    "fresh": 38,
     "carried": 0,
-    "archived": 2,
-    "excluded": 6
+    "archived": 4,
+    "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 162,
-      "fresh_success": 18
+      "eligible": 117,
+      "fresh_success": 21
     }
   },
   "publication_gate": {
@@ -73,8 +73,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 356,
-      "arbeitnow": 883
+      "jobicy": 360,
+      "arbeitnow": 892
     }
   },
   "build_sha256_16": null,
@@ -83,7 +83,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 33,
+    "eligible": 35,
     "promoted": 1,
     "folded": 1,
     "dropped": 0,
