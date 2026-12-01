@@ -1,31 +1,55 @@
 {
   "site": "ai",
-  "run_at": "2026-11-30T03:17:40.456094+00:00",
+  "run_at": "2026-12-01T04:17:43.388090+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 33,
-    "bounded_content_check": 5
+    "jobicy_status_endpoint": 34,
+    "bounded_content_check": 8
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-staff-ai-engineer-quality-evals-m-f-x-cortea-ai-senior-staff-ai-engineer-quality-ev",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "consultant-processes-collaboration-ai-xalt-business-consulti-consultant-processes-collabor",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "growth-manager-ai-online-marketing-m-w-d-f-r-tax-saas-startu-growth-manager-ai-online-mark",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-principal-consultant-developer-platforms-ai-agents-xa-senior-principal-consultant-d",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "founders-associate-m-w-d-ai-roll-up-taxforce-founders-associate-ai-roll-up-berlin-51798",
+      "id": "praktikum-k-nstliche-intelligenz-automatisierung-ai-innovati-praktikum-kunstliche-intellig",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "global-head-of-ai-deployment-partner-delivery-paris-dust-global-head-of-ai-deployment-part",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "multimodal-ml-engineer-npv-multimodal-ml-engineer-paris-399076",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
       "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ceo-ai-services-us-based-toptal-153884",
+      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
+    {
+      "id": "sales-specialist-data-ai-security-sf-bay-veeam-software-158103",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "sales-specialist-data-ai-security-veeam-software-158053",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "head-of-gtm-research-services-ai-native-research-remote-us-e-154138",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "principal-machine-learning-engineer-ping-identity-157874",
       "reason": "relevance_duties_unconfirmed"
@@ -41,22 +65,34 @@
     {
       "id": "senior-machine-learning-manager-borrowing-monzo-157407",
       "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "audit-internal-controls-ai-research-contributor-jobgether-audit-internal-controls-ai-resea",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-research-lab-co-founder-cto-jobgether-ai-research-lab-co-founder-cto-germany-408568",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "principal-data-ai-engineer-m-w-d-alexander-thamm-gmbh-principal-data-ai-engineer-munich-42",
+      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
   "prev_jobicy_status_checked": 16,
   "counts": {
-    "publishable": 39,
-    "prev": 34,
-    "fresh": 38,
+    "publishable": 43,
+    "prev": 39,
+    "fresh": 42,
     "carried": 0,
-    "archived": 4,
-    "excluded": 4
+    "archived": 7,
+    "excluded": 10
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 117,
-      "fresh_success": 21
+      "eligible": 136,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -73,8 +109,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 360,
-      "arbeitnow": 892
+      "jobicy": 372,
+      "arbeitnow": 871
     }
   },
   "build_sha256_16": null,
@@ -83,7 +119,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 35,
+    "eligible": 33,
     "promoted": 1,
     "folded": 1,
     "dropped": 0,
