@@ -1,53 +1,73 @@
 {
   "site": "ai",
-  "run_at": "2026-12-01T04:17:43.388090+00:00",
+  "run_at": "2026-12-02T04:31:52.539275+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 34,
-    "bounded_content_check": 8
+    "jobicy_status_endpoint": 33,
+    "bounded_content_check": 12
   },
   "carried": [],
   "archived": [
     {
-      "id": "consultant-processes-collaboration-ai-xalt-business-consulti-consultant-processes-collabor",
+      "id": "genai-engineer-f-h-nb-sfeir-genai-engineer-b-bordeaux-82904",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-principal-consultant-developer-platforms-ai-agents-xa-senior-principal-consultant-d",
+      "id": "genai-engineer-f-h-nb-sfeir-genai-engineer-b-toulouse-10060",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "praktikum-k-nstliche-intelligenz-automatisierung-ai-innovati-praktikum-kunstliche-intellig",
+      "id": "genai-engineer-f-h-rennes-sfeir-genai-engineer-f-h-rennes-335046",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "global-head-of-ai-deployment-partner-delivery-paris-dust-global-head-of-ai-deployment-part",
+      "id": "genai-engineer-f-h-niort-sfeir-genai-engineer-f-h-niort-370280",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "multimodal-ml-engineer-npv-multimodal-ml-engineer-paris-399076",
+      "id": "genai-engineer-f-h-nantes-sfeir-genai-engineer-f-h-nantes-390706",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "genai-engineer-lille-sfeir-genai-engineer-lille-191121",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "ai-data-engineer-jobgether-ai-data-engineer-germany-212042",
       "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-marketing-manager-ai-evangelism-nice-product-marketing-manager-ai-evangelism-45878",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "strategic-project-lead-speech-audio-ai-london-appen-157678",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "strategic-project-lead-multimodal-ai-london-appen-157673",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "strategic-project-lead-ai-post-training-london-appen-157662",
+      "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
       "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ceo-ai-services-us-based-toptal-153884",
-      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
     {
-      "id": "sales-specialist-data-ai-security-sf-bay-veeam-software-158103",
+      "id": "senior-partner-manager-data-ai-security-veeam-software-158158",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "sales-specialist-data-ai-security-veeam-software-158053",
+      "id": "ceo-office-ai-neobank-app-bjak-165270",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "head-of-gtm-research-services-ai-native-research-remote-us-e-154138",
+      "id": "chief-of-staff-ai-neobank-app-bjak-165267",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -67,32 +87,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "audit-internal-controls-ai-research-contributor-jobgether-audit-internal-controls-ai-resea",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-research-lab-co-founder-cto-jobgether-ai-research-lab-co-founder-cto-germany-408568",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "principal-data-ai-engineer-m-w-d-alexander-thamm-gmbh-principal-data-ai-engineer-munich-42",
+      "id": "gtm-academy-ai-x-greentech-m-f-d-reonic-gtm-academy-ai-x-greentech-berlin-373947",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 16,
+  "prev_jobicy_status_checked": 24,
   "counts": {
-    "publishable": 43,
-    "prev": 39,
-    "fresh": 42,
+    "publishable": 46,
+    "prev": 43,
+    "fresh": 45,
     "carried": 0,
-    "archived": 7,
-    "excluded": 10
+    "archived": 12,
+    "excluded": 8
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 136,
-      "fresh_success": 26
+      "eligible": 163,
+      "fresh_success": 29
     }
   },
   "publication_gate": {
@@ -109,8 +121,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 372,
-      "arbeitnow": 871
+      "jobicy": 375,
+      "arbeitnow": 767
     }
   },
   "build_sha256_16": null,
