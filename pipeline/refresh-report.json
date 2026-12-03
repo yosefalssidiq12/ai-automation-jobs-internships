@@ -1,56 +1,60 @@
 {
   "site": "ai",
-  "run_at": "2026-12-02T04:31:52.539275+00:00",
+  "run_at": "2026-12-03T04:36:45.938777+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 33,
-    "bounded_content_check": 12
+    "jobicy_status_endpoint": 34,
+    "bounded_content_check": 6
   },
   "carried": [],
   "archived": [
     {
-      "id": "genai-engineer-f-h-nb-sfeir-genai-engineer-b-bordeaux-82904",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "genai-engineer-f-h-nb-sfeir-genai-engineer-b-toulouse-10060",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "genai-engineer-f-h-rennes-sfeir-genai-engineer-f-h-rennes-335046",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "genai-engineer-f-h-niort-sfeir-genai-engineer-f-h-niort-370280",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "genai-engineer-f-h-nantes-sfeir-genai-engineer-f-h-nantes-390706",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "genai-engineer-lille-sfeir-genai-engineer-lille-191121",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "ai-data-engineer-jobgether-ai-data-engineer-germany-212042",
+      "id": "senior-specialist-ai-strategy-transformation-w-m-d-stackfuel-senior-specialist-ai-strategy",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "product-marketing-manager-ai-evangelism-nice-product-marketing-manager-ai-evangelism-45878",
+      "id": "senior-software-engineer-ai-m-w-d-maia-senior-software-engineer-ai-leipzig-82389",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "strategic-project-lead-speech-audio-ai-london-appen-157678",
-      "reason": "jobicy status endpoint: closed"
+      "id": "senior-software-engineer-ai-m-f-d-remote-maia-senior-software-engineer-ai-remote-berlin-37",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "strategic-project-lead-multimodal-ai-london-appen-157673",
-      "reason": "jobicy status endpoint: closed"
+      "id": "senior-product-engineer-ai-m-w-d-maia-senior-product-engineer-ai-leipzig-59606",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "strategic-project-lead-ai-post-training-london-appen-157662",
-      "reason": "jobicy status endpoint: closed"
+      "id": "senior-product-engineer-ai-m-f-d-remote-maia-senior-product-engineer-ai-remote-berlin-3877",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-devops-platform-engineer-ai-infrastructure-m-w-d-maia-senior-devops-platform-engine",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-m-w-d-maia-senior-ai-engineer-leipzig-219991",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-m-f-d-remote-maia-senior-ai-engineer-remote-berlin-356875",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "r-d-intern-humanoid-robotics-physical-ai-sereact-gmbh-rd-intern-humanoid-robotics-physical",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-engineer-m-w-d-remote-maia-lead-ai-engineer-remote-berlin-326051",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-engineer-m-w-d-maia-lead-ai-engineer-leipzig-70064",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-influencer-manager-m-w-d-ai-native-e-commerce-remote--junior-influencer-manager-ai-",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
@@ -59,15 +63,15 @@
   ],
   "excluded": [
     {
-      "id": "senior-partner-manager-data-ai-security-veeam-software-158158",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "ceo-office-ai-neobank-app-bjak-165270",
       "reason": "relevance_duties_unconfirmed"
     },
     {
       "id": "chief-of-staff-ai-neobank-app-bjak-165267",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-applied-data-scientist-ml-engineer-workwave-158322",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -87,24 +91,36 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "gtm-academy-ai-x-greentech-m-f-d-reonic-gtm-academy-ai-x-greentech-berlin-373947",
+      "id": "ai-solution-manager-m-w-d-it-fabrik-systemhaus-gmbh-u-co-kg-ai-solution-manager-bitburg-19",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "werkstudent-ai-product-support-operations-m-w-d-silvernova-g-werkstudent-ai-product-suppor",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "jura-werkstudent-legal-ai-support-legal-engineering-m-w-d-si-jura-werkstudent-legal-ai-sup",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "computer-vision-ai-engineer-interceptor-c-uas-m-f-d-quantum--computer-vision-ai-engineer-i",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 24,
+  "prev_jobicy_status_checked": 23,
   "counts": {
-    "publishable": 46,
-    "prev": 43,
-    "fresh": 45,
+    "publishable": 41,
+    "prev": 46,
+    "fresh": 40,
     "carried": 0,
-    "archived": 12,
-    "excluded": 8
+    "archived": 13,
+    "excluded": 11
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 163,
-      "fresh_success": 29
+      "eligible": 149,
+      "fresh_success": 20
     }
   },
   "publication_gate": {
@@ -121,8 +137,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 375,
-      "arbeitnow": 767
+      "jobicy": 392,
+      "arbeitnow": 760
     }
   },
   "build_sha256_16": null,
@@ -131,7 +147,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 33,
+    "eligible": 32,
     "promoted": 1,
     "folded": 1,
     "dropped": 0,
