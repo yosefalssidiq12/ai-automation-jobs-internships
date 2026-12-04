@@ -1,64 +1,48 @@
 {
   "site": "ai",
-  "run_at": "2026-12-03T04:36:45.938777+00:00",
+  "run_at": "2026-12-04T03:47:04.972542+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 34,
-    "bounded_content_check": 6
+    "jobicy_status_endpoint": 36,
+    "bounded_content_check": 2
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-specialist-ai-strategy-transformation-w-m-d-stackfuel-senior-specialist-ai-strategy",
+      "id": "finance-consultant-microsoft-dynamics-365-ai-m-w-d-hsogroupb-finance-consultant-microsoft-",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-software-engineer-ai-m-w-d-maia-senior-software-engineer-ai-leipzig-82389",
+      "id": "senior-robotics-machine-learning-engineer-m-f-d-quantum-syst-senior-robotics-machine-learn",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-software-engineer-ai-m-f-d-remote-maia-senior-software-engineer-ai-remote-berlin-37",
+      "id": "senior-applied-scientist-efficient-llm-inference-model-optim-senior-applied-scientist-effi",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-product-engineer-ai-m-w-d-maia-senior-product-engineer-ai-leipzig-59606",
+      "id": "full-stack-developer-pim-automation-ai-gusti-leder-gmbh-full-stack-developer-pim-automatio",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-product-engineer-ai-m-f-d-remote-maia-senior-product-engineer-ai-remote-berlin-3877",
+      "id": "ai-solution-architect-m-w-d-it-fabrik-systemhaus-gmbh-u-co-k-ai-solution-architect-bitburg",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-devops-platform-engineer-ai-infrastructure-m-w-d-maia-senior-devops-platform-engine",
+      "id": "ai-editor-creator-in-voll-oder-teilzeit-contentshark-gbr-ai-editor-creator-in-voll-oder-te",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-ai-engineer-m-w-d-maia-senior-ai-engineer-leipzig-219991",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-ai-engineer-m-f-d-remote-maia-senior-ai-engineer-remote-berlin-356875",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "r-d-intern-humanoid-robotics-physical-ai-sereact-gmbh-rd-intern-humanoid-robotics-physical",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "lead-ai-engineer-m-w-d-remote-maia-lead-ai-engineer-remote-berlin-326051",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "lead-ai-engineer-m-w-d-maia-lead-ai-engineer-leipzig-70064",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "junior-influencer-manager-m-w-d-ai-native-e-commerce-remote--junior-influencer-manager-ai-",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "ai-sales-engineer-emea-arize-ai-165109",
+      "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
       "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "director-ai-native-product-builder-new-ventures-wellhub-164246",
+      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
@@ -68,6 +52,10 @@
     },
     {
       "id": "chief-of-staff-ai-neobank-app-bjak-165267",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "artemis-ai-data-rater-french-belgium-welo-global-165973",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -87,40 +75,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-machine-learning-manager-borrowing-monzo-157407",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-solution-manager-m-w-d-it-fabrik-systemhaus-gmbh-u-co-kg-ai-solution-manager-bitburg-19",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "werkstudent-ai-product-support-operations-m-w-d-silvernova-g-werkstudent-ai-product-suppor",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "jura-werkstudent-legal-ai-support-legal-engineering-m-w-d-si-jura-werkstudent-legal-ai-sup",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "computer-vision-ai-engineer-interceptor-c-uas-m-f-d-quantum--computer-vision-ai-engineer-i",
+      "id": "ai-engineer-knowunity-gmbh-ai-engineer-berlin-214580",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 23,
+  "prev_jobicy_status_checked": 26,
   "counts": {
-    "publishable": 41,
-    "prev": 46,
-    "fresh": 40,
+    "publishable": 39,
+    "prev": 41,
+    "fresh": 38,
     "carried": 0,
-    "archived": 13,
-    "excluded": 11
+    "archived": 9,
+    "excluded": 8
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 149,
-      "fresh_success": 20
+      "eligible": 160,
+      "fresh_success": 19
     }
   },
   "publication_gate": {
@@ -137,8 +109,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 392,
-      "arbeitnow": 760
+      "jobicy": 393,
+      "arbeitnow": 880
     }
   },
   "build_sha256_16": null,
