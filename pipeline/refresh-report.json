@@ -1,51 +1,39 @@
 {
   "site": "ai",
-  "run_at": "2026-12-04T03:47:04.972542+00:00",
+  "run_at": "2026-12-05T03:15:25.446068+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 36,
-    "bounded_content_check": 2
+    "jobicy_status_endpoint": 37,
+    "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "finance-consultant-microsoft-dynamics-365-ai-m-w-d-hsogroupb-finance-consultant-microsoft-",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "ai-solution-architect-m-w-d-virtual7-gmbh-remote-ai-solution-architect-nurnberg-mittelfran",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-robotics-machine-learning-engineer-m-f-d-quantum-syst-senior-robotics-machine-learn",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "ai-engineer-f-m-d-junior-data-scientist-downstream-demand-fo-ai-engineer-paris-paris-26566",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-applied-scientist-efficient-llm-inference-model-optim-senior-applied-scientist-effi",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "full-stack-developer-pim-automation-ai-gusti-leder-gmbh-full-stack-developer-pim-automatio",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ai-solution-architect-m-w-d-it-fabrik-systemhaus-gmbh-u-co-k-ai-solution-architect-bitburg",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ai-editor-creator-in-voll-oder-teilzeit-contentshark-gbr-ai-editor-creator-in-voll-oder-te",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ai-sales-engineer-emea-arize-ai-165109",
+      "id": "organic-ai-search-manager-paddle-158021",
       "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
       "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "director-ai-native-product-builder-new-ventures-wellhub-164246",
-      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
+    {
+      "id": "freelance-campaign-manager-tech-ai-uk-europe-kyra-167472",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "pre-sales-solution-consultant-big-tech-ai-socure-154441",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "ceo-office-ai-neobank-app-bjak-165270",
       "reason": "relevance_duties_unconfirmed"
@@ -63,36 +51,32 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "principal-machine-learning-engineer-ping-identity-157874",
+      "id": "machine-learning-engineer-intern-radar-processing-signal-pro-machine-learning-engineer-int",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "data-engineer-ai-analytics-remote-contractor-masabi-164664",
+      "id": "growth-marketing-revenue-operations-manager-ai-automation-ho-growth-marketing-revenue-oper",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "data-engineer-ai-analytics-ftc-masabi-164661",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-engineer-knowunity-gmbh-ai-engineer-berlin-214580",
+      "id": "ml-ops-engineer-harmattan-ai-ml-ops-engineer-zurich-440169",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 26,
+  "prev_jobicy_status_checked": 30,
   "counts": {
-    "publishable": 39,
-    "prev": 41,
-    "fresh": 38,
+    "publishable": 43,
+    "prev": 39,
+    "fresh": 42,
     "carried": 0,
-    "archived": 9,
-    "excluded": 8
+    "archived": 4,
+    "excluded": 9
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 160,
-      "fresh_success": 19
+      "eligible": 135,
+      "fresh_success": 25
     }
   },
   "publication_gate": {
@@ -109,8 +93,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 393,
-      "arbeitnow": 880
+      "jobicy": 400,
+      "arbeitnow": 879
     }
   },
   "build_sha256_16": null,
@@ -119,7 +103,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 32,
+    "eligible": 29,
     "promoted": 1,
     "folded": 1,
     "dropped": 0,
