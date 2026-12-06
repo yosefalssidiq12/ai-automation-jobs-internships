@@ -1,24 +1,32 @@
 {
   "site": "ai",
-  "run_at": "2026-12-05T03:15:25.446068+00:00",
+  "run_at": "2026-12-06T03:04:42.599059+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 37,
-    "bounded_content_check": 5
+    "jobicy_status_endpoint": 39,
+    "bounded_content_check": 4
   },
   "carried": [],
   "archived": [
     {
-      "id": "ai-solution-architect-m-w-d-virtual7-gmbh-remote-ai-solution-architect-nurnberg-mittelfran",
+      "id": "data-ml-engineer-beo-energy-data-ml-engineer-munich-114679",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "ai-engineer-f-m-d-junior-data-scientist-downstream-demand-fo-ai-engineer-paris-paris-26566",
+      "id": "machine-learning-engineer-intern-agentic-drones-signal-proce-machine-learning-engineer-int",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "organic-ai-search-manager-paddle-158021",
-      "reason": "jobicy status endpoint: closed"
+      "id": "senior-ai-engineer-pennylane-sas-senior-ai-engineer-paris-405374",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "business-automation-ai-manager-all-genders-foodji-gmbh-business-automation-ai-manager-all-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "lead-ai-engineer-agents-automation-horizontradingsolutions-lead-ai-engineer-agents-automat",
+      "reason": "carried verification older than 0d"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
@@ -31,15 +39,15 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "pre-sales-solution-consultant-big-tech-ai-socure-154441",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "ceo-office-ai-neobank-app-bjak-165270",
       "reason": "relevance_duties_unconfirmed"
     },
     {
       "id": "chief-of-staff-ai-neobank-app-bjak-165267",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-data-annotator-french-canada-welo-global-158858",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -51,32 +59,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "machine-learning-engineer-intern-radar-processing-signal-pro-machine-learning-engineer-int",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "growth-marketing-revenue-operations-manager-ai-automation-ho-growth-marketing-revenue-oper",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ml-ops-engineer-harmattan-ai-ml-ops-engineer-zurich-440169",
+      "id": "hr-ai-and-automation-lead-all-genders-skdse-hr-ai-and-automation-lead-all-genders-berlin-4",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 30,
+  "prev_jobicy_status_checked": 32,
   "counts": {
-    "publishable": 43,
-    "prev": 39,
-    "fresh": 42,
+    "publishable": 44,
+    "prev": 43,
+    "fresh": 43,
     "carried": 0,
-    "archived": 4,
-    "excluded": 9
+    "archived": 6,
+    "excluded": 7
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 135,
-      "fresh_success": 25
+      "eligible": 156,
+      "fresh_success": 18
     }
   },
   "publication_gate": {
@@ -93,8 +93,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 400,
-      "arbeitnow": 879
+      "jobicy": 397,
+      "arbeitnow": 881
     }
   },
   "build_sha256_16": null,
@@ -103,7 +103,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 29,
+    "eligible": 31,
     "promoted": 1,
     "folded": 1,
     "dropped": 0,
