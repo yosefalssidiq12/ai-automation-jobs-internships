@@ -1,32 +1,32 @@
 {
   "site": "ai",
-  "run_at": "2026-12-06T03:04:42.599059+00:00",
+  "run_at": "2026-12-07T03:14:26.508072+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 39,
-    "bounded_content_check": 4
+    "jobicy_status_endpoint": 40,
+    "bounded_content_check": 6
   },
   "carried": [],
   "archived": [
     {
-      "id": "data-ml-engineer-beo-energy-data-ml-engineer-munich-114679",
-      "reason": "carried verification older than 0d"
+      "id": "staff-solutions-engineer-ai-connectivity-kong-staff-solutions-engineer-ai-connectivity-ber",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "machine-learning-engineer-intern-agentic-drones-signal-proce-machine-learning-engineer-int",
-      "reason": "carried verification older than 0d"
+      "id": "lead-solutions-architect-generative-ai-emea-emerging-dnb-dat-lead-solutions-architect-gene",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-ai-engineer-pennylane-sas-senior-ai-engineer-paris-405374",
-      "reason": "carried verification older than 0d"
+      "id": "ai-solutions-engineer-superside-167559",
+      "reason": "dedup duplicate of https://jobicy.com/jobs/158853-ai-solutions-engineer-2 (title_company)"
     },
     {
-      "id": "business-automation-ai-manager-all-genders-foodji-gmbh-business-automation-ai-manager-all-",
-      "reason": "carried verification older than 0d"
+      "id": "ai-ml-engineer-m-f-d-particula-ai-ml-engineer-munich-428069",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "lead-ai-engineer-agents-automation-horizontradingsolutions-lead-ai-engineer-agents-automat",
-      "reason": "carried verification older than 0d"
+      "id": "agentic-software-engineer-m-w-d-c-net-kufer-software-gmbh-agentic-software-engineer-cnet-m",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
@@ -35,15 +35,15 @@
   ],
   "excluded": [
     {
-      "id": "freelance-campaign-manager-tech-ai-uk-europe-kyra-167472",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "ceo-office-ai-neobank-app-bjak-165270",
       "reason": "relevance_duties_unconfirmed"
     },
     {
       "id": "chief-of-staff-ai-neobank-app-bjak-165267",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ai-ml-engineer-aml-search-quality-seon-167709",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -59,24 +59,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "hr-ai-and-automation-lead-all-genders-skdse-hr-ai-and-automation-lead-all-genders-berlin-4",
+      "id": "lead-counsel-ai-data-ip-ami-lead-counsel-ai-data-ip-paris-275869",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 32,
+  "prev_jobicy_status_checked": 33,
   "counts": {
-    "publishable": 44,
-    "prev": 43,
-    "fresh": 43,
+    "publishable": 46,
+    "prev": 44,
+    "fresh": 46,
     "carried": 0,
     "archived": 6,
     "excluded": 7
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 156,
-      "fresh_success": 18
+      "eligible": 146,
+      "fresh_success": 16
     }
   },
   "publication_gate": {
@@ -93,8 +93,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 397,
-      "arbeitnow": 881
+      "jobicy": 398,
+      "arbeitnow": 737
     }
   },
   "build_sha256_16": null,
@@ -104,10 +104,15 @@
     "requests": null,
     "unique": null,
     "eligible": 31,
-    "promoted": 1,
-    "folded": 1,
-    "dropped": 0,
-    "unchecked": 0,
-    "reverified": 0
+    "promoted": 0,
+    "folded": 0,
+    "dropped": 1,
+    "dropped_reasons": [
+      {
+        "jooble_id": "2578110283895136826",
+        "reason": "expiry_notice"
+      }
+    ],
+    "unchecked": 0
   }
 }
