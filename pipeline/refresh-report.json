@@ -1,35 +1,35 @@
 {
   "site": "ai",
-  "run_at": "2026-12-07T03:14:26.508072+00:00",
+  "run_at": "2026-12-08T03:14:44.912558+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 40,
-    "bounded_content_check": 6
+    "jobicy_status_endpoint": 44,
+    "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "staff-solutions-engineer-ai-connectivity-kong-staff-solutions-engineer-ai-connectivity-ber",
+      "id": "staff-software-engineer-agentic-search-runtime-nebius-staff-software-engineer-agentic-sear",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "staff-software-engineer-agentic-search-crawler-nebius-staff-software-engineer-agentic-sear",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-software-engineer-agentic-search-web-access-engineer--senior-software-engineer-agen",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-ai-reinforcement-learning-engineer-m-f-d-agilerobotss-senior-ai-reinforcement-learn",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "lead-solutions-architect-generative-ai-emea-emerging-dnb-dat-lead-solutions-architect-gene",
+      "id": "robotics-software-engineer-m-f-d-ai-tools-integration-agiler-robotics-software-engineer-ai",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "ai-solutions-engineer-superside-167559",
-      "reason": "dedup duplicate of https://jobicy.com/jobs/158853-ai-solutions-engineer-2 (title_company)"
-    },
-    {
-      "id": "ai-ml-engineer-m-f-d-particula-ai-ml-engineer-munich-428069",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "agentic-software-engineer-m-w-d-c-net-kufer-software-gmbh-agentic-software-engineer-cnet-m",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-data-applied-ai-engineer-almentor-1d6448c1",
+      "id": "machine-learning-engineer-m-f-d-vla-training-evaluation-agil-machine-learning-engineer-vla",
       "reason": "absent from fresh fetch and verification stale"
     }
   ],
@@ -39,7 +39,11 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "chief-of-staff-ai-neobank-app-bjak-165267",
+      "id": "artemis-ai-data-rater-swedish-welo-global-159299",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "artemis-ai-data-rater-polish-welo-global-159294",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -55,28 +59,28 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-applied-data-scientist-ml-engineer-workwave-158322",
+      "id": "data-engineer-ai-pipelines-dataops-intersnack-it-kg-data-engineer-ai-pipelines-dataops-dus",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "lead-counsel-ai-data-ip-ami-lead-counsel-ai-data-ip-paris-275869",
+      "id": "ai-digital-operations-intern-f-m-d-voluntary-internship-up-t-ai-digital-operations-intern-",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 33,
+  "prev_jobicy_status_checked": 34,
   "counts": {
-    "publishable": 46,
-    "prev": 44,
-    "fresh": 46,
+    "publishable": 49,
+    "prev": 46,
+    "fresh": 49,
     "carried": 0,
     "archived": 6,
-    "excluded": 7
+    "excluded": 8
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 146,
-      "fresh_success": 16
+      "eligible": 176,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -94,25 +98,19 @@
     },
     "source_counts": {
       "jobicy": 398,
-      "arbeitnow": 737
+      "arbeitnow": 830
     }
   },
   "build_sha256_16": null,
   "jooble": {
-    "status": "ok",
+    "status": "zero",
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 31,
+    "eligible": 30,
     "promoted": 0,
     "folded": 0,
-    "dropped": 1,
-    "dropped_reasons": [
-      {
-        "jooble_id": "2578110283895136826",
-        "reason": "expiry_notice"
-      }
-    ],
+    "dropped": 0,
     "unchecked": 0
   }
 }
