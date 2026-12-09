@@ -1,41 +1,53 @@
 {
   "site": "ai",
-  "run_at": "2026-12-08T03:14:44.912558+00:00",
+  "run_at": "2026-12-09T03:32:50.182077+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 44,
-    "bounded_content_check": 5
+    "bounded_content_check": 6
   },
   "carried": [],
   "archived": [
     {
-      "id": "staff-software-engineer-agentic-search-runtime-nebius-staff-software-engineer-agentic-sear",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "staff-software-engineer-agentic-search-crawler-nebius-staff-software-engineer-agentic-sear",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "senior-software-engineer-agentic-search-web-access-engineer--senior-software-engineer-agen",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "senior-ai-reinforcement-learning-engineer-m-f-d-agilerobotss-senior-ai-reinforcement-learn",
+      "id": "senior-software-engineer-software-architect-ai-cloud-m-w-d-p-senior-software-engineer-soft",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "robotics-software-engineer-m-f-d-ai-tools-integration-agiler-robotics-software-engineer-ai",
+      "id": "lead-ai-transformation-m-f-d-berlin-momox-se-careers-momox-lead-ai-transformation-berlin-m",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "machine-learning-engineer-m-f-d-vla-training-evaluation-agil-machine-learning-engineer-vla",
+      "id": "founding-engineer-ai-legal-tech-m-f-d-polara-founding-engineer-at-ai-legal-tech-berlin-327",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-ml-engineer-predictive-analytics-agentic-ai-i-data-scientist-ml-engineer-pr",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-analytics-end-user-insights-intersnack-it-kg-ai-engineer-analytics-end-user-in",
       "reason": "absent from fresh fetch and verification stale"
     }
   ],
   "excluded": [
     {
-      "id": "ceo-office-ai-neobank-app-bjak-165270",
+      "id": "entry-level-ai-data-rater-swedish-poland-welo-global-159623",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "entry-level-ai-data-rater-swedish-latvia-welo-global-159622",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "entry-level-ai-data-rater-swedish-sweden-welo-global-159625",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "entry-level-ai-data-rater-swedish-estonia-welo-global-159621",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "entry-level-ai-data-rater-swedish-bulgaria-welo-global-159620",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -57,29 +69,21 @@
     {
       "id": "artemis-ai-data-rater-french-belgium-welo-global-165973",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "data-engineer-ai-pipelines-dataops-intersnack-it-kg-data-engineer-ai-pipelines-dataops-dus",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-digital-operations-intern-f-m-d-voluntary-internship-up-t-ai-digital-operations-intern-",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 34,
+  "prev_jobicy_status_checked": 36,
   "counts": {
-    "publishable": 49,
-    "prev": 46,
-    "fresh": 49,
+    "publishable": 50,
+    "prev": 49,
+    "fresh": 50,
     "carried": 0,
-    "archived": 6,
-    "excluded": 8
+    "archived": 5,
+    "excluded": 10
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 176,
+      "eligible": 166,
       "fresh_success": 26
     }
   },
@@ -97,8 +101,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 398,
-      "arbeitnow": 830
+      "jobicy": 392,
+      "arbeitnow": 835
     }
   },
   "build_sha256_16": null,
