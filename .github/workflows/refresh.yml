@@ -32,7 +32,9 @@ env:
 
 jobs:
   data-publish:
-    if: github.event_name == 'schedule'
+    # daily schedule, plus a manual dispatch so a refresh can be run on demand
+    # (the same gates and the same data-branch publish path apply either way).
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
