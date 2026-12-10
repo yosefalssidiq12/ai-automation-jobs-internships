@@ -1,49 +1,31 @@
 {
   "site": "ai",
-  "run_at": "2026-12-10T16:53:54.396128+00:00",
+  "run_at": "2026-12-10T22:27:07.907714+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 57,
-    "bounded_content_check": 2
+    "jobicy_status_endpoint": 107,
+    "himalayas_guid_check": 217,
+    "bounded_content_check": 4
   },
-  "carried": [],
-  "archived": [
-    {
-      "id": "staff-solutions-architect-ai-subject-matter-expert-gitlab-remote-staff-solutions-architect",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-process-intelligence-ai-transformation-consultant-pub-senior-process-intelligence-a",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-management-technology-consultant-ai-focus-public-sect-senior-management-technology-",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-finance-consultant-microsoft-dynamics-365-ai-m-w-d-hs-senior-finance-consultant-mic",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "lead-ai-engineer-m-w-d-remote-maia-lead-ai-engineer-remote-berlin-47925",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ai-engineer-intern-x-f-m-berlin-doctolib-ai-engineer-intern-berlin-67081",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-machine-learning-engineer-personalization-spotify-158389",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "ai-data-quality-specialist-english-philippines-welo-global-158203",
-      "reason": "jobicy status endpoint: closed"
-    }
+  "carried": [
+    "senior-machine-learning-engineer-llm-inference-optimization--senior-machine-learning-engin"
   ],
+  "archived": [],
   "excluded": [
     {
-      "id": "director-ai-solutions-strategy-planning-instacart-160029",
+      "id": "sr-staff-machine-learning-systems-engineer-hims-038-hers-154909",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-software-engineer-product-ai-customer-io-159706",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "czech-ai-ads-reviewer-welo-global-159211",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "machine-learning-manager-feed-ecosystems-reddit-159073",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -87,24 +69,165 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "staff-machine-learning-engineer-llm-inference-optimization-n-staff-machine-learning-engine",
+      "id": "director-ai-solutions-strategy-planning-instacart-160029",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-brand-designer-systems-ai-paddle-167420",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "technical-sourcer-data-science-machine-learning-plaid-167628",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "seo-geo-manager-m-w-d-i-ai-search-ki-sichtbarkeit-100-remote-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-ml-ai-platform-engineer-betterhelp-https://himalayas.app/companies/betterhelp/jobs/s",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "lider-de-procesos-y-datos-de-servicios-de-salud-rafaela-sunc-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "iso-senior-test-engineer-ai-skilled-software-mind-https://himalayas.app/companies/software",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ai-native-software-engineer-architect-ews-group-https://himalayas.app/companies/ews",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "pool-de-talentos-engenheiro-de-machine-learning-peers-https://himalayas.app/companies/peer",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ai-native-software-engineer-architect-jonas-software-https://himalayas.app/companie",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "director-of-applied-ai-product-engineering-autodesk-https://himalayas.app/companies/autode",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "software-engineer-cloud-ai-sitehost-https://himalayas.app/companies/sitehost/jobs/software",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "machine-learning-artificial-intelligence-engineer-senior-gra-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-senior-staff-engineer-synopsys-https://himalayas.app/companies/synopsys/jobs/ai-senior-",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ai-engineer-camgian-labs-camgian-corporation-https://himalayas.app/companies/camgia",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "remote-backend-django-engineer-ai-algorithmic-systems-spotte-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-software-engineer-5-netflix-https://himalayas.app/companies/netflix/jobs/ai-software-en",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "course-instructor-position-online-master-s-degree-in-artific-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "lead-engineer-ai-native-email-app-bjak-https://himalayas.app/companies/bjak/jobs/lead-engi",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "lead-engineer-ai-native-email-app-bjak-https://himalayas.app/companies/bjak/jobs/lead-engi",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-instructor-african-institute-for-artificial-intelligence-https://himalayas.app/companie",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "head-of-artificial-intelligence-global-quality-accreditation-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "lead-engineer-ai-native-email-app-bjak-https://himalayas.app/companies/bjak/jobs/lead-engi",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "lead-engineer-ai-native-email-app-bjak-https://himalayas.app/companies/bjak/jobs/lead-engi",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-solutions-senior-engineer-node-js-express-big-five-tech-s-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-solutions-senior-engineer-python-big-five-tech-sl-https://himalayas.app/companies/big-f",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-software-engineer-ii-mobile-revenue-experiences-ai-na-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "principal-ai-architect-sentinelone-https://himalayas.app/companies/sentinelone/jobs/princi",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "undergrad-intern-cpso-ai-enabled-staff-allocation-summer-202-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "data-ml-engineer-ingl-s-experience-it-https://himalayas.app/companies/experience-it/jobs/d",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "11-ai-engineer-semi-senior-databricks-mutt-data-https://himalayas.app/companies/mutt-data/",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "sr-machine-learning-engineer-pinterest-https://himalayas.app/companies/pinterest/jobs/sr-m",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "data-scientist-machine-learning-altia-https://himalayas.app/companies/altia/jobs/data-scie",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ai-cyber-defense-instructor-multilingual-required-dar-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-video-motion-designer-full-time-freelance-position-teneng-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 38,
+  "collection_warnings": [],
+  "prev_jobicy_status_checked": 33,
   "counts": {
-    "publishable": 59,
-    "prev": 50,
-    "fresh": 59,
-    "carried": 0,
-    "archived": 8,
-    "excluded": 12
+    "publishable": 329,
+    "prev": 59,
+    "fresh": 328,
+    "carried": 1,
+    "archived": 0,
+    "excluded": 49
   },
   "fresh_verified_by_source": {
+    "himalayas": {
+      "eligible": 325,
+      "fresh_success": 325
+    },
     "arbeitnow": {
-      "eligible": 175,
-      "fresh_success": 24
+      "eligible": 159,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -117,12 +240,14 @@
       "require_fresh_verification": true,
       "expected_sources_nonempty": [
         "jobicy",
+        "himalayas",
         "arbeitnow"
       ]
     },
     "source_counts": {
-      "jobicy": 399,
-      "arbeitnow": 878
+      "jobicy": 1395,
+      "himalayas": 715,
+      "arbeitnow": 797
     }
   },
   "build_sha256_16": null,
@@ -131,7 +256,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 30,
+    "eligible": 29,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
