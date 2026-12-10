@@ -2,7 +2,9 @@
 """Career pipeline verifier — the ONLY module allowed to set last_verified.
 Methods, recorded per record in 'verification':
   1. jobicy official status endpoint (free, documented; authoritative for jobicy IDs)
-  2. bounded listing content check (arbeitnow/remotive): HTTP 200 AND title words present AND
+  2. himalayas official job API check (free, documented; authoritative for himalayas guids):
+     HTTP 200 = open, 410 = closed. Never a bare-200 claim from a scraped page.
+  3. bounded listing content check (arbeitnow/remotive): HTTP 200 AND title words present AND
      no expiry notice. Never a bare-200 claim (directive: 200 alone is not verification).
 Bounded and manual per run: caps + pacing, respects 429/Retry-After. No standing enablement."""
 import json, re, time, urllib.request, urllib.error, datetime, sys, os
@@ -12,6 +14,8 @@ STATE = os.path.join(OUT, "pipeline-state.json")
 STAGED_STATE = STATE + ".next"  # chained with collect.py: read staged when present, write staged; refresh.py promotes post-gate
 NOW = datetime.datetime.now(datetime.timezone.utc).isoformat()
 CONTENT_CHECK_CAP = {"arbeitnow": 30, "remotive": 15}
+HIMALAYAS_CHECK_CAP = int(os.environ.get("CAREER_HIMALAYAS_CHECK_CAP", "350"))  # per run; one API call per guid
+HIMALAYAS_PACE = float(os.environ.get("CAREER_HIMALAYAS_PACE", "0.7"))  # seconds between calls
 
 EXPIRY = ["no longer available", "job has expired", "position has been filled",
           "this job is no longer", "job is closed", "nicht mehr verfügbar", "nicht mehr verfuegbar"]
@@ -48,6 +52,38 @@ def jobicy_status(ids):
                               "error": f"incomplete status map: {len(missing)}/{len(ids)} requested IDs missing"})
     return status
 
+def himalayas_url(guid):
+    """guid is the listing URL: https://himalayas.app/companies/<company>/jobs/<slug>.
+    The documented per-job check lives under /jobs/api/companies/<company>/jobs/<slug>."""
+    m = re.match(r"https://himalayas\.app/companies/([^/]+)/jobs/([^/?#]+)", guid or "")
+    if not m:
+        return None
+    return "https://himalayas.app/jobs/api/companies/" + m.group(1) + "/jobs/" + m.group(2)
+
+def himalayas_check(j):
+    """Official Himalayas job check: 200 open, 410 closed, anything else inconclusive."""
+    u = himalayas_url(j.get("source_id") or j.get("url"))
+    if not u:
+        return False, "himalayas check: unparseable guid (inconclusive)", False
+    last = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": "career-pipeline/0.3"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                r.read()
+                return True, "himalayas job API check: HTTP 200 open", False
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 410:
+                return False, "himalayas job API check: HTTP 410 closed", True
+            if e.code not in (429, 500, 502, 503, 504):
+                return False, f"himalayas job API check: HTTP {e.code} (inconclusive)", False
+            time.sleep(3 * (attempt + 1))
+        except Exception as e:
+            last = e
+            time.sleep(3 * (attempt + 1))
+    return False, f"himalayas job API check: {type(last).__name__} (inconclusive)", False
+
 def content_check(j):
     try:
         code, html = fetch(j["url"])
@@ -75,7 +111,8 @@ def main():
         j.pop("verified_this_run", None)
         j.pop("jobicy_inactive", None)
     # 1. jobicy official status for every jobicy record
-    jids = [j["source_id"] for j in act if j["source"] == "jobicy" and j["source_id"]]
+    jids = [j["source_id"] for j in act if j["source"] == "jobicy" and j["source_id"]
+            and j.get("primary_site")]
     st = jobicy_status(jids)
     n1 = 0
     for j in act:
@@ -91,6 +128,21 @@ def main():
                 n1 += 1
             else:
                 j["jobicy_inactive"] = str(sraw).lower() or "(empty status)"  # falsy statuses still block publication
+    # 1b. himalayas official job API check (capped, paced, newest first)
+    n1b = 0
+    hpool = [j for j in act if j["source"] == "himalayas" and j.get("primary_site")]
+    hpool.sort(key=lambda j: (j.get("source_posted") or "", j["id"]), reverse=True)
+    for j in hpool[:HIMALAYAS_CHECK_CAP]:
+        ok, note, closed = himalayas_check(j)
+        j["verification"] = note
+        if closed:
+            j["expired_this_run"] = True
+        if ok:
+            j["last_verified"] = NOW
+            j["verified_this_run"] = True
+            n1b += 1
+        time.sleep(HIMALAYAS_PACE)
+
     # 2. bounded content checks for the other sources
     n2 = 0
     for src, cap in CONTENT_CHECK_CAP.items():
@@ -123,7 +175,7 @@ def main():
         d.setdefault("errors", []).extend(STATUS_ERRORS)
     json.dump(d, open(os.path.join(OUT, "collected.json"), "w"), ensure_ascii=False, indent=1)
     total = sum(1 for j in act if j.get("last_verified"))
-    print(f"verified: jobicy-status {n1}, content-check {n2}, total {total}/{len(act)}")
+    print(f"verified: jobicy-status {n1}, himalayas {n1b}, content-check {n2}, total {total}/{len(act)}")
 
 if __name__ == "__main__":
     main()
