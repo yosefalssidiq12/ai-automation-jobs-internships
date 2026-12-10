@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Career pipeline collector v2 — established API sources only (Jobicy, Remotive, Arbeitnow).
+"""Career pipeline collector v3 — established API sources only (Jobicy, Himalayas, Arbeitnow; Remotive gated off).
 
 Pipeline order: collect.py -> classify.py -> verify.py (verify.py is the ONLY writer of last_verified).
 - fetched_at: when the source feed/API returned the record. Never treated as verification.
@@ -9,7 +9,7 @@ Pipeline order: collect.py -> classify.py -> verify.py (verify.py is the ONLY wr
   keep also_on / url_variants / location_variants. No silent drops.
 - Freshness gate: EXPERIMENTAL parameter, archive-not-delete.
 Local build/test only: no publish, no schedule, no DB."""
-import json, re, time, hashlib, html, html.parser, urllib.request, urllib.parse, datetime, sys, os
+import json, re, time, hashlib, html, html.parser, urllib.request, urllib.error, urllib.parse, datetime, sys, os
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(OUT, "pipeline-state.json")
@@ -109,7 +109,7 @@ def loc_conflict(a, b):
     return bool(ta and tb and ta.isdisjoint(tb))
 
 jobs = []
-def add(source, source_id, title, company, url, posted, desc, loc, jtype):
+def add(source, source_id, title, company, url, posted, desc, loc, jtype, remote=None):
     c = canon(url)
     if not c or not title or not company: return
     jobs.append({
@@ -118,29 +118,103 @@ def add(source, source_id, title, company, url, posted, desc, loc, jtype):
         "source_posted": posted.isoformat() if posted else None,
         "fetched_at": NOW.isoformat(), "last_verified": None, "verification": None,
         "verified_this_run": None,
-        "location": (loc or "").strip(), "type_raw": (jtype or "").strip(),
+        "location": (loc or "").strip(), "type_raw": (jtype or "").strip(), "remote": remote,
         "desc": re.sub(r"<[^>]+>", " ", desc or "")[:3000],
         "desc_proof": body_proof(source, desc),
     })
 
 ERRORS = []  # per-source/scope collection errors; refresh.py fails closed on any entry
+WARNINGS = []  # partial-read notes (a throttled page of a paginated feed): recorded and
+               # reported in the run report, never a source-outage breach by themselves
+
+JOBICY_INDUSTRIES = ["engineering", "data-science", "marketing", "seo", "project-management",
+                     "management", "business", "product", "design-multimedia", "technical-support"]
+JOBICY_TAGS = ["ai", "artificial intelligence", "automation", "llm", "ai agent", "prompt",
+               "machine learning", "generative ai", "chatbot", "workflow automation", "vibe coding", "rag"]
+JOBICY_GEOS = ["egypt", "united-arab-emirates", "saudi-arabia"]
+JOBICY_MAX_PAGES = int(os.environ.get("CAREER_JOBICY_MAX_PAGES", "3"))  # per filter; cursor-paginated, 100 per page
+HIMALAYAS_QUERIES = ["ai", "artificial intelligence", "automation", "llm", "ai agent",
+                     "prompt engineer", "machine learning", "generative ai"]
+HIMALAYAS_MAX_PAGES = int(os.environ.get("CAREER_HIMALAYAS_MAX_PAGES", "6"))  # per query; 20 per page
+HIMALAYAS_PACE = float(os.environ.get("CAREER_HIMALAYAS_PACE", "1.0"))  # seconds between calls (keyless limits)
+
+def get_json(url, timeout=30, tries=3):
+    """GET + parse JSON with a bounded retry on throttling and transient server errors."""
+    last = None
+    for attempt in range(tries):
+        try:
+            return get(url, timeout)
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code not in (429, 500, 502, 503, 504):
+                raise
+        except Exception as e:
+            last = e
+        time.sleep(3 * (attempt + 1))
+    raise last
+
+def jobicy_page(params, max_pages):
+    """One Jobicy filter, cursor-paginated. Jobicy publishes remote-only vacancies, so every
+    record it returns carries remote='Remote' as its workplace basis."""
+    cursor, added = None, 0
+    for _ in range(max_pages):
+        p = dict(params); p["count"] = 100
+        if cursor: p["cursor"] = cursor
+        d = get_json("https://jobicy.com/api/jobs?" + urllib.parse.urlencode(p))
+        for j in d.get("jobs", []):
+            add("jobicy", j.get("id"), j.get("jobTitle"), j.get("companyName"), j.get("url"),
+                parse_date(j.get("pubDate")), j.get("jobDescription") or "",
+                j.get("jobGeo") if isinstance(j.get("jobGeo"), str) else ", ".join(j.get("jobGeo") or []),
+                ", ".join(j.get("jobType") or []), remote="Remote")
+            added += 1
+        cursor = d.get("nextCursor")
+        if not cursor or not d.get("hasMore"):
+            break
+        time.sleep(0.4)
+    return added
+
+def himalayas_page(q, max_pages):
+    """Himalayas remote-job search, paged. A page still throttled after retries is a partial
+    read: recorded as a warning for that query, and the other queries carry on."""
+    for page in range(1, max_pages + 1):
+        url = "https://himalayas.app/jobs/api/search?" + urllib.parse.urlencode(
+            {"q": q, "ai_training": "hide", "sort": "recent", "page": page})
+        try:
+            d = get_json(url)
+        except Exception as e:
+            print("himalayas", q, "page", page, "partial:", e, file=sys.stderr)
+            WARNINGS.append({"source": "himalayas", "scope": q + " page " + str(page),
+                             "error": type(e).__name__ + ": " + str(e)[:160]})
+            return
+        js = d.get("jobs", [])
+        if not js:
+            return
+        for j in js:
+            guid = (j.get("guid") or "").split("?")[0]
+            if not guid:
+                continue
+            add("himalayas", guid, j.get("title"), j.get("companyName"), guid,
+                parse_date(j.get("pubDate")), (j.get("description") or j.get("excerpt") or ""),
+                ", ".join(j.get("locationRestrictions") or []) or "Worldwide",
+                j.get("employmentType") or "", remote="Remote")
+        time.sleep(HIMALAYAS_PACE)
 
 def fetch_all():
-    for ind in ["marketing", "seo", "project-management", "management", "business", "data-science"]:
+    for params in ([{"industry": i} for i in JOBICY_INDUSTRIES]
+                   + [{"tag": t} for t in JOBICY_TAGS]
+                   + [{"geo": g} for g in JOBICY_GEOS]):
+        scope = ",".join(k + "=" + v for k, v in params.items())
         try:
-            d = get(f"https://jobicy.com/api/jobs?count=200&industry={ind}")
-            for j in d.get("jobs", []):
-                add("jobicy", j.get("id"), j.get("jobTitle"), j.get("companyName"), j.get("url"),
-                    parse_date(j.get("pubDate")), j.get("jobDescription") or "",
-                    ", ".join(j.get("jobGeo", []) if isinstance(j.get("jobGeo"), list) else [str(j.get("jobGeo") or "")]),
-                    ", ".join(j.get("jobType", []) if isinstance(j.get("jobType"), list) else [str(j.get("jobType") or "")]))
-            time.sleep(1)
+            jobicy_page(params, JOBICY_MAX_PAGES)
+            time.sleep(0.5)
         except Exception as e:
-            print("jobicy", ind, "ERR", e, file=sys.stderr)
-            ERRORS.append({"source": "jobicy", "scope": str(ind), "error": type(e).__name__ + ": " + str(e)[:160]})
+            print("jobicy", scope, "ERR", e, file=sys.stderr)
+            ERRORS.append({"source": "jobicy", "scope": scope, "error": type(e).__name__ + ": " + str(e)[:160]})
+    for q in HIMALAYAS_QUERIES:
+        himalayas_page(q, HIMALAYAS_MAX_PAGES)
     for cat in (["marketing", "product", "project-management", "artificial-intelligence"] if os.environ.get("CAREER_ENABLE_REMOTIVE") == "1" else []):  # REMOTIVE EXCLUDED by default (standing policy)
         try:
-            d = get(f"https://remotive.com/api/remote-jobs?category={cat}")
+            d = get_json("https://remotive.com/api/remote-jobs?category=" + cat)
             for j in d.get("jobs", []):
                 add("remotive", j.get("id"), j.get("title"), j.get("company_name"), j.get("url"),
                     parse_date(j.get("publication_date")), j.get("description") or "",
@@ -151,11 +225,12 @@ def fetch_all():
             ERRORS.append({"source": "remotive", "scope": str(cat), "error": type(e).__name__ + ": " + str(e)[:160]})
     for page in [1, 2, 3]:
         try:
-            d = get(f"https://www.arbeitnow.com/api/job-board-api?page={page}")
+            d = get_json("https://www.arbeitnow.com/api/job-board-api?page=" + str(page))
             for j in d.get("data", []):
                 add("arbeitnow", j.get("slug"), j.get("title"), j.get("company_name"), j.get("url"),
                     parse_date(j.get("created_at")), j.get("description") or "",
-                    j.get("location") or "", ", ".join(j.get("job_types", []) or []))
+                    j.get("location") or "", ", ".join(j.get("job_types") or []),
+                    remote=("Remote" if j.get("remote") is True else None))
             if not d.get("links", {}).get("next"): break
             time.sleep(1)
         except Exception as e:
@@ -301,6 +376,7 @@ def main():
                       "active": len(active), "archived": len(archived)},
            "dedup_losers": DEDUP_LOSERS,
            "errors": ERRORS,
+           "warnings": WARNINGS,
            "jobs": active, "archived": archived}
     json.dump(out, open(os.path.join(OUT, "collected.json"), "w"), ensure_ascii=False, indent=1)
     print("raw", raw, "| url_dupes", url_dupes, "| tc_merged", tc_dupes, "| loc_guard", guarded,
