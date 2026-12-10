@@ -302,6 +302,9 @@ def main():
             rr["vlabel_ar"] = ar.format(ad=ar_date(TODAY))
             rr["verification_method"] = "jobicy_status_endpoint"
             rr["link_status"] = "active"
+            # Jobicy publishes remote-only vacancies: a card re-verified through the status
+            # endpoint keeps its workplace on the same basis collect.py records for it.
+            rr["workplace"] = "Remote"
             rr["verified"] = True
             jobs_out.append(rr)
             report["fresh_verified"]["jobicy_status_endpoint"] = report["fresh_verified"].get("jobicy_status_endpoint", 0) + 1
