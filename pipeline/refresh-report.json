@@ -1,35 +1,55 @@
 {
   "site": "ai",
-  "run_at": "2026-12-09T03:32:50.182077+00:00",
+  "run_at": "2026-12-10T16:53:54.396128+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 44,
-    "bounded_content_check": 6
+    "jobicy_status_endpoint": 57,
+    "bounded_content_check": 2
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-software-engineer-software-architect-ai-cloud-m-w-d-p-senior-software-engineer-soft",
+      "id": "staff-solutions-architect-ai-subject-matter-expert-gitlab-remote-staff-solutions-architect",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "lead-ai-transformation-m-f-d-berlin-momox-se-careers-momox-lead-ai-transformation-berlin-m",
+      "id": "senior-process-intelligence-ai-transformation-consultant-pub-senior-process-intelligence-a",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "founding-engineer-ai-legal-tech-m-f-d-polara-founding-engineer-at-ai-legal-tech-berlin-327",
+      "id": "senior-management-technology-consultant-ai-focus-public-sect-senior-management-technology-",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "data-scientist-ml-engineer-predictive-analytics-agentic-ai-i-data-scientist-ml-engineer-pr",
+      "id": "senior-finance-consultant-microsoft-dynamics-365-ai-m-w-d-hs-senior-finance-consultant-mic",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "ai-engineer-analytics-end-user-insights-intersnack-it-kg-ai-engineer-analytics-end-user-in",
+      "id": "lead-ai-engineer-m-w-d-remote-maia-lead-ai-engineer-remote-berlin-47925",
       "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-intern-x-f-m-berlin-doctolib-ai-engineer-intern-berlin-67081",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-machine-learning-engineer-personalization-spotify-158389",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "ai-data-quality-specialist-english-philippines-welo-global-158203",
+      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
+    {
+      "id": "director-ai-solutions-strategy-planning-instacart-160029",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "entry-level-ai-data-rater-swedish-romania-welo-global-159624",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "entry-level-ai-data-rater-swedish-poland-welo-global-159623",
       "reason": "relevance_duties_unconfirmed"
@@ -67,24 +87,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "artemis-ai-data-rater-french-belgium-welo-global-165973",
+      "id": "staff-machine-learning-engineer-llm-inference-optimization-n-staff-machine-learning-engine",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 36,
+  "prev_jobicy_status_checked": 38,
   "counts": {
-    "publishable": 50,
-    "prev": 49,
-    "fresh": 50,
+    "publishable": 59,
+    "prev": 50,
+    "fresh": 59,
     "carried": 0,
-    "archived": 5,
-    "excluded": 10
+    "archived": 8,
+    "excluded": 12
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 166,
-      "fresh_success": 26
+      "eligible": 175,
+      "fresh_success": 24
     }
   },
   "publication_gate": {
@@ -101,8 +121,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 392,
-      "arbeitnow": 835
+      "jobicy": 399,
+      "arbeitnow": 878
     }
   },
   "build_sha256_16": null,
