@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """refresh.py - one-site refresh orchestrator for the Career static sites.
 
-Run order: collect (remotive excluded) -> classify -> verify -> merge/carry-forward
+Run order: collect (jobicy + himalayas + arbeitnow; remotive excluded) -> classify -> verify -> merge/carry-forward
 -> release-schema JSON -> rebuild index.html via the byte-proven release recipe.
 
 Honesty policy (owner directive, confirmed 2026-11-22):
@@ -51,6 +51,9 @@ VLABELS = {
     "jobicy_status_endpoint": (
         "Active per Jobicy official status endpoint {d}",
         "نشط وفق نقطة الحالة الرسمية لـ Jobicy بتاريخ {ad}"),
+    "himalayas_guid_check": (
+        "Open per Himalayas official job API check {d}",
+        "متاح وفق الفحص الرسمي لوظيفة Himalayas بتاريخ {ad}"),
     "bounded_content_check": (
         "Listing page live, title matched, no expiry notice {d}",
         "صفحة الإعلان تعمل والعنوان مطابق وبلا إشعار انتهاء بتاريخ {ad}"),
@@ -102,6 +105,7 @@ def main():
     classify = load_mod("classify")
     coll_path = os.path.join(OUT, "collected.json")
     d = json.load(open(coll_path))
+    report["collection_warnings"] = d.get("warnings") or []
     for coll in ("jobs", "archived"):
         for j in d[coll]:
             p, also = classify.classify(j)
@@ -151,7 +155,7 @@ def main():
      "marketing": re.compile(r"campaign|seo|content|brand|conversion|acquisition|retention|paid (?:media|social|search)|funnel|copy|audience|social media", re.I),
     }
     ELIG_PAT = re.compile(r"(eligible to work[^.]*|work authori[sz]ation[^.]*|must (?:be )?(?:based|located|residing) in[^.]*|(?:us|usa|eu|emea|uk|canada)[- ](?:based|only)[^.]*|within[^.]*time ?zone[^.]*|citizens? (?:of|only)[^.]*)", re.I)
-    SRCNAME = {"jobicy": "Jobicy", "remotive": "Remotive", "arbeitnow": "Arbeitnow"}
+    SRCNAME = {"jobicy": "Jobicy", "himalayas": "Himalayas", "remotive": "Remotive", "arbeitnow": "Arbeitnow"}
 
     COUNTRY_REGION = {
         "eg": "Egypt", "egypt": "Egypt",
@@ -185,9 +189,15 @@ def main():
         return "Other"
 
     def workplace(j):
+        # basis order: explicit hybrid wording in the posting, then the source's own
+        # remote field (Jobicy and Himalayas publish remote-only vacancies; Arbeitnow
+        # states a boolean), then wording in the feed's own type/location fields.
         t = (j.get("type_raw", "") + " " + j.get("location", "")).lower()
+        dsc = (j.get("desc") or "").lower()
+        if "hybrid" in t or "hybrid" in dsc: return "Hybrid"
+        hint = j.get("remote")
+        if hint in ("Remote", "Hybrid", "Onsite"): return hint
         if "remote" in t or "anywhere" in t: return "Remote"
-        if "hybrid" in t: return "Hybrid"
         if "on-site" in t or "onsite" in t or "on site" in t: return "Onsite"
         return "Not stated"
 
@@ -218,7 +228,7 @@ def main():
             "vlabel": en.format(d=ver_date), "verification_method": method,
             "canonical_key": j["source"] + ":" + (j.get("source_id") or j["id"]),
             "elig": ("See posting" if m else "Unknown"),
-            "link_status": ("active" if method == "jobicy_status_endpoint" else None),
+            "link_status": ("active" if method in ("jobicy_status_endpoint", "himalayas_guid_check") else None),
             "vlabel_ar": ar.format(ad=ar_date(ver_date)),
             "new_vs_baseline": True,
         }
@@ -249,7 +259,9 @@ def main():
         # not merely an inherited same-day last_verified from pipeline-state (reviewer F4)
         if j.get("verified_this_run") is True and lv_date and lv_date >= TODAY:
             ver = j["verification"] or ""
-            method = "jobicy_status_endpoint" if ver.startswith("jobicy official status") else "bounded_content_check"
+            method = ("jobicy_status_endpoint" if ver.startswith("jobicy official status")
+                      else "himalayas_guid_check" if ver.startswith("himalayas job API")
+                      else "bounded_content_check")
             if not (duties_ok or adjudicated_ok or prev_row is not None):
                 report["excluded"].append({"id": jid_guess, "reason": "relevance_duties_unconfirmed"})
                 continue
@@ -332,7 +344,7 @@ def main():
         breaches.append(f"{len(run_errors)} source error(s) recorded this run ({summ})")
     # Partial-source failure: an enabled source contributing zero collected rows is an
     # outage for that source even when totals stay above the other thresholds.
-    EXPECTED_SOURCES = ("jobicy", "arbeitnow")  # remotive excluded by standing source policy
+    EXPECTED_SOURCES = ("jobicy", "himalayas", "arbeitnow")  # remotive excluded by standing source policy
     src_counts = {}
     for c in ("jobs", "archived"):
         for j in d[c]:
