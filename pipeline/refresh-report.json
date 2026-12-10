@@ -1,14 +1,17 @@
 {
   "site": "ai",
-  "run_at": "2026-12-10T22:27:07.907714+00:00",
+  "run_at": "2026-12-10T22:38:00.886798+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 107,
-    "himalayas_guid_check": 217,
+    "himalayas_guid_check": 214,
     "bounded_content_check": 4
   },
   "carried": [
-    "senior-machine-learning-engineer-llm-inference-optimization--senior-machine-learning-engin"
+    "lead-software-engineer-alti-ai-alternative-payments-https://himalayas.app/companies/altern",
+    "senior-machine-learning-engineer-llm-inference-optimization--senior-machine-learning-engin",
+    "senior-software-engineer-machine-learning-maropost-https://himalayas.app/companies/maropos",
+    "machine-learning-engineer-job-remote-remote-us-armstrong-wor-https://himalayas.app/compani"
   ],
   "archived": [],
   "excluded": [
@@ -181,23 +184,7 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "undergrad-intern-cpso-ai-enabled-staff-allocation-summer-202-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "data-ml-engineer-ingl-s-experience-it-https://himalayas.app/companies/experience-it/jobs/d",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "11-ai-engineer-semi-senior-databricks-mutt-data-https://himalayas.app/companies/mutt-data/",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "sr-machine-learning-engineer-pinterest-https://himalayas.app/companies/pinterest/jobs/sr-m",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "data-scientist-machine-learning-altia-https://himalayas.app/companies/altia/jobs/data-scie",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -214,19 +201,19 @@
   "prev_jobicy_status_checked": 33,
   "counts": {
     "publishable": 329,
-    "prev": 59,
-    "fresh": 328,
-    "carried": 1,
+    "prev": 329,
+    "fresh": 325,
+    "carried": 4,
     "archived": 0,
-    "excluded": 49
+    "excluded": 45
   },
   "fresh_verified_by_source": {
     "himalayas": {
-      "eligible": 325,
-      "fresh_success": 325
+      "eligible": 319,
+      "fresh_success": 318
     },
     "arbeitnow": {
-      "eligible": 159,
+      "eligible": 167,
       "fresh_success": 23
     }
   },
@@ -246,8 +233,8 @@
     },
     "source_counts": {
       "jobicy": 1395,
-      "himalayas": 715,
-      "arbeitnow": 797
+      "himalayas": 699,
+      "arbeitnow": 804
     }
   },
   "build_sha256_16": null,
