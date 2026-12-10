@@ -803,9 +803,9 @@ function renderBreaks(){
   });
   const tot = document.createElement("span");
   tot.className = "bchip";
-  if(REL){const ep=JOBS.filter(j=>j.verification_method==="jobicy_status_endpoint").length, bc=JOBS.filter(j=>j.verification_method==="bounded_content_check").length, br=JOBS.filter(j=>j.verification_method==="browser_page_check").length, unk=JOBS.length-ep-bc-br;
+  if(REL){const ep=JOBS.filter(j=>j.verification_method==="jobicy_status_endpoint").length, hm=JOBS.filter(j=>j.verification_method==="himalayas_guid_check").length, bc=JOBS.filter(j=>j.verification_method==="bounded_content_check").length, br=JOBS.filter(j=>j.verification_method==="browser_page_check").length, unk=JOBS.length-ep-hm-bc-br;
   const mTxt=(n,ar,en)=>n>0?` · ${n} ${lang==="ar"?ar:en}`:"";
-  setBchip(tot, JOBS.length, (lang==="ar"?"إجمالي":"total")+mTxt(ep,"عبر نقطة الحالة الرسمية","status-endpoint")+mTxt(bc,"بفحص نص الإعلان آليًا","listing-checked")+mTxt(br,"بمراجعة متصفح يدوية","browser-reviewed")+mTxt(unk,"بمنهج تحقق غير معروف","unknown-method"));
+  setBchip(tot, JOBS.length, (lang==="ar"?"إجمالي":"total")+mTxt(ep,"عبر نقطة الحالة الرسمية","status-endpoint")+mTxt(hm,"بالفحص الرسمي لإعلان Himalayas","himalayas-api-checked")+mTxt(bc,"بفحص نص الإعلان آليًا","listing-checked")+mTxt(br,"بمراجعة متصفح يدوية","browser-reviewed")+mTxt(unk,"بمنهج تحقق غير معروف","unknown-method"));
  } else if (PVM) setBchip(tot, VERN, lang==="ar"?"موثق فعليًا":"listing-verified"); else setBchip(tot, JOBS.length, lang==="ar"?"إجمالي موثق":"total verified");
   b.appendChild(tot);
   if (PVM && JOBS.length - VERN > 0){
