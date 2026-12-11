@@ -1,19 +1,231 @@
 {
   "site": "ai",
-  "run_at": "2026-12-10T22:38:00.886798+00:00",
+  "run_at": "2026-12-11T18:13:45.371678+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 107,
-    "himalayas_guid_check": 214,
-    "bounded_content_check": 4
+    "jobicy_status_endpoint": 116,
+    "himalayas_guid_check": 207,
+    "bounded_content_check": 5
   },
-  "carried": [
-    "lead-software-engineer-alti-ai-alternative-payments-https://himalayas.app/companies/altern",
-    "senior-machine-learning-engineer-llm-inference-optimization--senior-machine-learning-engin",
-    "senior-software-engineer-machine-learning-maropost-https://himalayas.app/companies/maropos",
-    "machine-learning-engineer-job-remote-remote-us-armstrong-wor-https://himalayas.app/compani"
+  "carried": [],
+  "archived": [
+    {
+      "id": "senior-ai-engineer-dreamix-ltd-https://himalayas.app/companies/dreamix-ltd/jobs/senior-ai-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "security-architect-applied-ai-anthropic-security-architect-applied-ai-munich-337780",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "revops-data-ai-ops-jupus-revops-data-ai-ops-cologne-179861",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-applied-ai-engineer-jupus-senior-applied-ai-engineer-cologne-481561",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "vice-president-of-client-success-growth-ai-transformation-pl-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "solution-architect-agentic-ai-us-can-remote-sutherland-https://himalayas.app/companies/sut",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-software-engineer-net-ai-assisted-development-team-ve-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-manager-ai-context-analytics-centene-corporation-https://himalayas.app/companies/ce",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-machine-learning-engineer-llm-inference-optimization--senior-machine-learning-engin",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "salesforce-sr-developer-ai-agentforce-neuraflash-https://himalayas.app/companies/neuraflas",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "salesforce-data-cloud-ai-tech-architect-cross-industry-accen-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "principal-ai-engineer-rematiq-gmbh-principal-ai-engineer-berlin-23144",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "high-ticket-closer-for-an-ai-marketing-agency-focused-on-cpa-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "agentic-technology-specialist-sailpoint-https://himalayas.app/companies/sailpoint/jobs/age",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-engineer-c-c-and-machine-learning-verbio-https://himalayas.app/companies/verbio/j",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-software-engineer-machine-learning-maropost-https://himalayas.app/companies/maropos",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seam-ai-engineer-shell-https://himalayas.app/companies/shell/jobs/seam-ai-engineer",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "quality-assurance-engineer-forward-deployed-agentic-ai-us-ca-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "principal-machine-learning-engineer-veralto-https://himalayas.app/companies/veralto/jobs/p",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-optitrack-https://himalayas.app/companies/optitrack/jobs/machine",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "enterprise-ai-solutions-engineer-rs-h-https://himalayas.app/companies/rs-h/jobs/enterprise",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "consultor-copilot-studio-ia-s-nior-67977-evt-https://himalayas.app/companies/evt/jobs/cons",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "associate-director-data-ai-solutions-engineer-rtx-https://himalayas.app/companies/rtx/jobs",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-product-builder-team-blue-https://himalayas.app/companies/team-blue/jobs/ai-product-bui",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-full-stack-developer-r01574587-brillio-https://himalayas.app/companies/brillio/jobs/ai-",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-data-scientist-senior-compass-uol-https://himalayas.app/companies/compass-uol/jobs/ai-d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "staff-software-engineer-ai-platform-engine-https://himalayas.app/companies/engine/jobs/sta",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-quality-analyst-generative-ai-welo-global-https://himalayas.app/companies/welo-glob",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-databricks-security-engineer-and-ai-automation-crowe-https://himalayas.app/companie",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-analyst-ai-transformation-back-office-operations-worl-https://himalayas.app/compani-a2febd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-job-remote-remote-us-armstrong-wor-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-ai-safety-nvidia-https://himalayas.app/companies/nvidia/jobs/mac",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "internal-ai-platform-and-security-lead-digmatix-https://himalayas.app/companies/digmatix/j",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "associate-quality-analyst-generative-ai-data-quality-welo-gl-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-security-engineer-wirb-copernicus-group-https://himalayas.app/companies/wirb-copernicus",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-agentic-systems-voice-m-f-d-acto-https://himalayas.app/companies/acto/jobs/ai-",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "solutions-architect-ai-python-data-provectus-https://himalayas.app/companies/provectus/job",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "applied-ai-architect-lead-principal-consumer-business-servic-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-product-builder-autoscale-ventures-https://himalayas.app/companies/autoscale-ventures/j",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-machine-learning-engineer-navanta-https://himalayas.app/companies/navanta/jobs/ai-machi",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-search-matching-fully-remote-within-germany-m-f--https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-consultant-advantive-https://himalayas.app/companies/advantive/jobs/ai-consultant",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-automation-consultant-all-genders-mai-group-https://himalayas.app/companies/mai/jobs/ai",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-ml-engineer-generative-ai-llm-applications-peraton-https://himalayas.app/companies/pera",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-product-engineer-acumen-academy-12-month-contract-acumen--https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "applied-ai-intern-dwyer-instruments-llc-https://himalayas.app/companies/dwyer-instruments-",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-software-engineer-applied-ai-post-acute-analytics-inc-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-software-engineer-applied-ai-energy-vault-https://himalayas.app/companies/energy-va",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-staff-ai-ml-solutions-engineer-200510503z-thermo-fish-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-software-engineer-l4-yuxi-global-https://himalayas.app/companies/yuxi-global/jobs/ai-so",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-ml-developer-icf-https://himalayas.app/companies/icf/jobs/ai-ml-developer",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-artificial-intelligence-engineer-1975-softgic-https://himalayas.app/companies/",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-software-engineer-ai-enablement-extend-https://himalayas.app/companies/extend-ap",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "analytics-engineer-ai-martech-wellhub-162992",
+      "reason": "jobicy status endpoint: closed"
+    }
   ],
-  "archived": [],
   "excluded": [
     {
       "id": "sr-staff-machine-learning-systems-engineer-hims-038-hers-154909",
@@ -29,6 +241,10 @@
     },
     {
       "id": "machine-learning-manager-feed-ecosystems-reddit-159073",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-machine-learning-engineer-babylist-168483",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -76,27 +292,7 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-brand-designer-systems-ai-paddle-167420",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "technical-sourcer-data-science-machine-learning-plaid-167628",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "seo-geo-manager-m-w-d-i-ai-search-ki-sichtbarkeit-100-remote-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "staff-ml-ai-platform-engineer-betterhelp-https://himalayas.app/companies/betterhelp/jobs/s",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "lider-de-procesos-y-datos-de-servicios-de-salud-rafaela-sunc-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "iso-senior-test-engineer-ai-skilled-software-mind-https://himalayas.app/companies/software",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -168,11 +364,7 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "ai-solutions-senior-engineer-node-js-express-big-five-tech-s-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-solutions-senior-engineer-python-big-five-tech-sl-https://himalayas.app/companies/big-f",
+      "id": "ai-implementation-and-client-support-specialist-scale-virtua-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -180,11 +372,39 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "staff-machine-learning-engineer-credit-international-ml-affi-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "solution-architect-ai-physics-nvidia-https://himalayas.app/companies/nvidia/jobs/solution-",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-ml-engineer-forward-deployed-rust-belt-resources-https://himalayas.app/companies/rust-b",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "machine-learning-engineer-senior-indra-https://himalayas.app/companies/indra/jobs/machine-",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-ml-ai-platform-engineer-betterhelp-https://himalayas.app/companies/betterhelp/jobs/s",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "principal-ai-architect-sentinelone-https://himalayas.app/companies/sentinelone/jobs/princi",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "sr-machine-learning-engineer-pinterest-https://himalayas.app/companies/pinterest/jobs/sr-m",
+      "id": "undergrad-intern-cpso-ai-enabled-staff-allocation-summer-202-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "data-ml-engineer-ingl-s-experience-it-https://himalayas.app/companies/experience-it/jobs/d",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "11-ai-engineer-semi-senior-databricks-mutt-data-https://himalayas.app/companies/mutt-data/",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -198,23 +418,23 @@
   ],
   "errors": [],
   "collection_warnings": [],
-  "prev_jobicy_status_checked": 33,
+  "prev_jobicy_status_checked": 41,
   "counts": {
-    "publishable": 329,
+    "publishable": 328,
     "prev": 329,
-    "fresh": 325,
-    "carried": 4,
-    "archived": 0,
-    "excluded": 45
+    "fresh": 328,
+    "carried": 0,
+    "archived": 54,
+    "excluded": 47
   },
   "fresh_verified_by_source": {
     "himalayas": {
-      "eligible": 319,
-      "fresh_success": 318
+      "eligible": 294,
+      "fresh_success": 293
     },
     "arbeitnow": {
-      "eligible": 167,
-      "fresh_success": 23
+      "eligible": 149,
+      "fresh_success": 24
     }
   },
   "publication_gate": {
@@ -232,9 +452,9 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1395,
-      "himalayas": 699,
-      "arbeitnow": 804
+      "jobicy": 1392,
+      "himalayas": 716,
+      "arbeitnow": 845
     }
   },
   "build_sha256_16": null,
@@ -243,7 +463,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 29,
+    "eligible": 28,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
