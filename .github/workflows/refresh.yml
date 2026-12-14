@@ -158,13 +158,14 @@ jobs:
       - name: ATS Egypt discovery (public job-board APIs, no scraping)
         continue-on-error: true
         run: |
-          cp pipeline/egypt-seed.json /tmp/seed-ats.json
+          SEED_SRC="$( [ -f pipeline/seed-ai-final-238.json ] && echo pipeline/seed-ai-final-238.json || echo pipeline/egypt-seed.json )"
+          cp "$SEED_SRC" /tmp/seed-ats.json
           python3 pipeline/ats_collect.py pipeline/ats-boards.json /tmp/ats-seed.json \
             --merge-into /tmp/seed-ats.json --niches ai || echo "::warning::ATS collector failed; continuing without it"
       - name: Egypt seed fold (append browser-collected Egypt rows)
         run: |
           DATA="pipeline/data-release/${SITE_SLUG}.json"
-          if [ -f pipeline/egypt-seed.json ]; then
+          if [ -f /tmp/seed-ats.json ] || [ -f pipeline/egypt-seed.json ]; then
             python3 pipeline/egypt_fold.py --site "${SITE_SLUG}" \
               --data "$DATA" --report pipeline/refresh-report.json \
               --seed "$( [ -f /tmp/seed-ats.json ] && echo /tmp/seed-ats.json || echo pipeline/egypt-seed.json )" \
