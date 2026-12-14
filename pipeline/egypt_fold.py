@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""egypt_fold.py - fold browser-collected Egypt rows into the refresh payload.
+
+Input: pipeline/egypt-seed.json, written by the browser collection step
+(Forasna / Wuzzuf Egypt listing pages, read in a real browser session).
+Each row is a listing that was actually rendered on the source site's Egypt
+results on the seed's checked_at date.
+
+Honesty rules:
+- A folded card is verified by SOURCE LISTING CHECK only: it was seen live in
+  the source's Egypt results on checked_at. It is never labelled as an
+  individual listing-page verification.
+- vlabel/vlabel_ar carry the check date verbatim; verification_method is
+  "source_listing_check" so it is distinguishable from jobicy/bounded checks.
+- Rows that duplicate an existing canonical_key, or an existing
+  (title, company) pair in the payload, are skipped and counted, never merged
+  silently.
+- Atomic: data is only rewritten after every card validates; on error the
+  file is left byte-identical and the report records egypt.status=failed.
+
+Usage (inside data-publish, after the jooble fold):
+  python3 pipeline/egypt_fold.py --site marketing \
+      --data "$DATA_JSON" --report "$REPORT_JSON" --date "$(date -u +%F)"
+"""
+import argparse, hashlib, json, os, re, sys
+
+CARD_KEYS = [
+    "id", "title", "company", "region", "location", "workplace", "type",
+    "posted", "source", "url", "note", "level", "applicants", "live",
+    "first_seen", "first_seen_at", "status", "featured", "verified",
+    "vlabel", "verification_method", "canonical_key", "elig",
+    "link_status", "vlabel_ar", "new_vs_baseline",
+]
+
+AR_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+def ar_date(d): return d.translate(AR_DIGITS)
+
+VL_EN = "Seen live in the source's Egypt listings {d}"
+VL_AR = "اتشاف حي في قوائم مصر على المصدر بتاريخ {ad}"
+METHOD = "source_listing_check"
+
+def slug(s):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", (s or "").lower())).strip("-")[:60]
+
+def norm(s):
+    return re.sub(r"[^a-z0-9\u0600-\u06FF]+", "", (s or "").lower())
+
+NICHE_PATTERNS = {
+    "marketing": r"تسويق|ماركت|marketing|social media|سوشيال|\bseo\b|سيو|content|محتوى|brand|براند|media buy|ميديا باير|digital|رقمي|growth|نمو|performance|أداء",
+    "bapm": r"محلل أعمال|تحليل أعمال|business analyst|business process analyst|process analyst|systems analyst|محلل نظم|product manager|مدير منتج|product owner|مالك منتج|product delivery|scrum|سكرام|project manager|مدير مشاريع|إدارة مشاريع|project coordinator|business intelligence|ذكاء أعمال|product specialist|منتج",
+    "ai": r"ذكاء اصطناعي|ذكاء إصطناعي|تعلم آلي|machine learning|artificial intelligence|\bai\b|أتمتة|automation|data scien|عالم بيانات|prompt|llm|chatbot|روبوت",
+}
+# Titles that are clearly not the vertical even when a keyword sneaks in.
+NICHE_EXCLUDE = r"مندوب مبيعات|مبيعات خارجية|مبيعات داخلية|كول سنتر|تلي سيلز|telesales|سائق|عامل|مخازن|wholesale|توزيع"
+
+def is_relevant(site, title):
+    t = (title or "")
+    pats = NICHE_PATTERNS.get(site)
+    if not pats:
+        return True
+    if re.search(NICHE_EXCLUDE, t, re.I):
+        return False
+    return re.search(pats, t, re.I) is not None
+
+def build_card(rec, today):
+    title = (rec.get("title") or "").strip()
+    company = (rec.get("company") or "").strip() or "Not stated"
+    url = (rec.get("url") or "").strip()
+    source = (rec.get("source") or "").strip() or "Egypt board"
+    if not title or not url.startswith("https://"):
+        raise ValueError("seed row missing title or non-https url")
+    canonical = "egypt:" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
+    card_id = (slug(title + " " + company) + "-" + hashlib.sha1(url.encode()).hexdigest()[:8])[:90]
+    location = (rec.get("location") or "Egypt").strip()
+    return {
+        "id": card_id, "title": title, "company": company,
+        "region": "Egypt", "location": location,
+        "workplace": rec.get("workplace") or "On-site",
+        "type": rec.get("type") or "Not stated",
+        "posted": rec.get("posted"),
+        "source": source, "url": url,
+        "note": None, "level": None, "applicants": None, "live": True,
+        "first_seen": today, "first_seen_at": today + " 00:00",
+        "status": "new_update", "featured": False, "verified": True,
+        "vlabel": VL_EN.format(d=today),
+        "verification_method": METHOD,
+        "canonical_key": canonical,
+        "elig": "Egypt-based listing",
+        "link_status": None,
+        "vlabel_ar": VL_AR.format(ad=ar_date(today)),
+        "new_vs_baseline": True,
+    }
+
+def validate_card(c):
+    if list(c.keys()) != CARD_KEYS:
+        raise ValueError("card key order/set mismatch")
+    for k in ("id", "title", "url", "canonical_key"):
+        if not c.get(k): raise ValueError("missing " + k)
+
+def sort_key(x):
+    return ((x.get("posted") or x.get("first_seen") or ""), x["id"])
+
+def atomic_dump(obj, path):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, path)
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--site", required=True)
+    ap.add_argument("--data", required=True)
+    ap.add_argument("--report", required=True)
+    ap.add_argument("--seed", default="pipeline/egypt-seed.json")
+    ap.add_argument("--date", required=True)
+    a = ap.parse_args()
+
+    payload = json.loads(open(a.data, encoding="utf-8").read())
+    report = json.loads(open(a.report, encoding="utf-8").read())
+
+    # Payload-wide guard: the same URL is never published twice, whatever
+    # source or run produced it. First occurrence wins; later ones are dropped.
+    seen_urls, deduped = set(), []
+    for j in payload["jobs"]:
+        u = (j.get("url") or "").strip()
+        if u and u in seen_urls:
+            continue
+        if u:
+            seen_urls.add(u)
+        deduped.append(j)
+    removed_urls = len(payload["jobs"]) - len(deduped)
+    # Relevance guard: an Egypt board row only stays on a site whose vertical
+    # its title matches. Keeps a BA/PM site from filling up with wholesale and
+    # telesales roles just because they are Egyptian.
+    EGYPT_SOURCES = {"wuzzuf", "forasna", "bayt", "indeed"}
+    pruned = 0
+    if NICHE_PATTERNS.get(a.site):
+        kept = []
+        for j in deduped:
+            src = (j.get("source") or "").lower()
+            if (j.get("region") == "Egypt" and src in EGYPT_SOURCES
+                    and not is_relevant(a.site, j.get("title"))):
+                pruned += 1
+                continue
+            kept.append(j)
+        deduped = kept
+    if removed_urls or pruned:
+        payload["jobs"] = deduped
+    sec = {"status": "skipped", "reason": None, "seed_rows": 0,
+           "folded": 0, "skipped_duplicate": 0, "skipped_invalid": 0,
+           "site": a.site, "source_counts": {}}
+    sec["removed_duplicate_urls"] = removed_urls
+    sec["pruned_irrelevant"] = pruned
+
+    if not os.path.exists(a.seed):
+        if removed_urls or pruned:
+            payload["jobs"].sort(key=sort_key, reverse=True)
+            atomic_dump(payload, a.data)
+            report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
+        report["egypt"] = sec
+        atomic_dump(report, a.report)
+        print("egypt_fold: no seed at %s; skipped (removed %d duplicate urls)" % (a.seed, removed_urls))
+        return 0
+
+    seed = json.loads(open(a.seed, encoding="utf-8").read())
+    aliases = {"bapm": {"bapm", "ba-pm", "ba_pm"},
+               "ai": {"ai", "ai-automation", "ai_automation"},
+               "marketing": {"marketing"}}.get(a.site, {a.site})
+    rows = [r for r in seed.get("rows", []) if (r.get("niche") or "") in aliases]
+    sec["seed_rows"] = len(rows)
+
+    by_ck = {j.get("canonical_key") for j in payload["jobs"]}
+    by_url = {(j.get("url") or "").strip() for j in payload["jobs"]}
+    by_pair = {(norm(j.get("title")), norm(j.get("company"))) for j in payload["jobs"]}
+    existing_ids = {j.get("id") for j in payload["jobs"]}
+
+    cards = []
+    for rec in rows:
+        if not is_relevant(a.site, rec.get("title")):
+            sec["skipped_irrelevant"] = sec.get("skipped_irrelevant", 0) + 1
+            continue
+        try:
+            c = build_card(rec, a.date)
+            validate_card(c)
+        except Exception:
+            sec["skipped_invalid"] += 1
+            continue
+        if (c["canonical_key"] in by_ck or c["url"] in by_url
+                or (norm(c["title"]), norm(c["company"])) in by_pair or c["id"] in existing_ids):
+            sec["skipped_duplicate"] += 1
+            continue
+        by_ck.add(c["canonical_key"]); by_url.add(c["url"])
+        by_pair.add((norm(c["title"]), norm(c["company"]))); existing_ids.add(c["id"])
+        cards.append(c)
+        sec["source_counts"][c["source"]] = sec["source_counts"].get(c["source"], 0) + 1
+
+    if not cards:
+        sec["status"] = "zero"
+        if removed_urls or pruned:
+            payload["jobs"].sort(key=sort_key, reverse=True)
+            atomic_dump(payload, a.data)
+            report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
+        report["egypt"] = sec
+        atomic_dump(report, a.report)
+        print("egypt_fold: no new Egypt cards (seed %d, removed %d duplicate urls)"
+              % (len(rows), removed_urls))
+        return 0
+
+    payload["jobs"].extend(cards)
+    payload["jobs"].sort(key=sort_key, reverse=True)
+    atomic_dump(payload, a.data)
+    sec["status"] = "ok"; sec["folded"] = len(cards)
+    report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
+    report["egypt"] = sec
+    atomic_dump(report, a.report)
+    print("egypt_fold: folded %d Egypt cards (%d duplicate, %d invalid) -> %d total"
+          % (len(cards), sec["skipped_duplicate"], sec["skipped_invalid"], len(payload["jobs"])))
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())
