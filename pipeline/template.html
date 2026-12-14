@@ -921,8 +921,25 @@ function loadData(){
     lang === "ar" ? "جارٍ جلب أحدث لقطة موثقة…" : "Fetching the latest verified snapshot…", false);
   const snapEl = $("snap");
   if (snapEl) snapEl.textContent = lang === "ar" ? "جارٍ تحميل أحدث الوظائف…" : "Loading latest jobs…";
-  return fetchWithTimeout(DATA_URL)
-    .catch(e1 => fetchWithTimeout(DATA_FALLBACK_URL).catch(e2 => { throw new Error("primary: " + e1.message + "; fallback: " + e2.message); }))
+  /* Deep sync: ask the manifest for the exact content-addressed file first, so a
+     cached copy can never be shown as the newest snapshot. Any problem with the
+     manifest falls back to the fixed data path below. */
+  const manifestUrl = DATA_URL.replace(/([^/]+)\.json$/, "manifest-$1.json");
+  const viaManifest = () => fetchWithTimeout(manifestUrl).then(m => {
+    if (!m || !m.file || typeof m.count !== "number") throw new Error("manifest incomplete");
+    const dirPrimary = DATA_URL.replace(/[^/]+$/, "");
+    const dirFallback = DATA_FALLBACK_URL.replace(/[^/]+$/, "");
+    return fetchWithTimeout(dirPrimary + m.file)
+      .catch(() => fetchWithTimeout(dirFallback + m.file))
+      .then(raw => {
+        const n = (raw && raw.jobs && raw.jobs.length) || 0;
+        if (n !== m.count) throw new Error("manifest says " + m.count + " rows, payload has " + n);
+        return raw;
+      });
+  });
+  return viaManifest()
+    .catch(() => fetchWithTimeout(DATA_URL)
+      .catch(e1 => fetchWithTimeout(DATA_FALLBACK_URL).catch(e2 => { throw new Error("primary: " + e1.message + "; fallback: " + e2.message); })))
     .then(raw => {
       const payload = validatePayload(raw);
       setData(payload, false);
