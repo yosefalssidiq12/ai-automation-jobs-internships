@@ -175,7 +175,7 @@ header.bar{position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); -webk
   box-shadow:var(--shadow); backdrop-filter:blur(6px); position:relative; overflow:hidden;
   opacity:0; transform:translateY(16px); transition:opacity .5s var(--ease), transform .5s var(--ease), border-color .25s var(--ease), box-shadow .25s var(--ease)}
 .job.in{opacity:1; transform:none}
-.job:hover{transform:translateY(-3px); border-color:color-mix(in srgb, var(--accent) 45%, var(--card-brd)); box-shadow:0 16px 40px var(--glow)}
+.job:hover,.job:focus-within{transform:translateY(-3px); border-color:color-mix(in srgb, var(--accent) 45%, var(--card-brd)); box-shadow:0 16px 40px var(--glow)}
 .job::before{content:""; position:absolute; inset-inline-start:0; top:0; bottom:0; width:3px;
   background:linear-gradient(180deg,var(--accent),var(--accent2)); opacity:.85}
 .job-top{display:flex; align-items:center; gap:8px; margin-bottom:9px; flex-wrap:wrap}
@@ -275,6 +275,9 @@ details.archive .job{opacity:1; transform:none; filter:saturate(.55)}
   .grid .job{animation:cardin .45s var(--ease) both}
 }
 .count-sep{margin:0 4px}
+
+/* press feedback */
+.chip:active,.btn:active,.apply:active,.mini button:active,.theme-cycle:active{transform:translateY(0) scale(.985); transition-duration:.08s}
 </style>
 </head>
 <body>
@@ -785,7 +788,7 @@ function render(){
     g.appendChild(frag);
     if (io) io.disconnect();
     io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin:"0px 0px -8% 0px", threshold:.05 });
-    g.querySelectorAll(".job").forEach((el, i) => { el.style.transitionDelay = Math.min(i * 35, 350) + "ms"; io.observe(el); });
+    g.querySelectorAll(".job").forEach((el, i) => { if (i < 12) el.style.transitionDelay = (i * 30) + "ms"; io.observe(el); });
   }
   const intern = JOBS.filter(j => j.type === "Internship").length;
   const countEl = $("count"); countEl.textContent = "";
