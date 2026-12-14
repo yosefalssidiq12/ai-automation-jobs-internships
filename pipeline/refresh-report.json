@@ -1,10 +1,10 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T18:01:35.100505+00:00",
+  "run_at": "2026-12-14T18:10:10.039465+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 144,
-    "himalayas_guid_check": 227,
+    "himalayas_guid_check": 228,
     "bounded_content_check": 9
   },
   "carried": [
@@ -39,7 +39,6 @@
     "ai-engineer-brainsstem-for-training-and-development-370dc973",
     "ai-creative-designer-video-editor-qeema-be667060",
     "ai-agents-automation-not-stated-bbaa519d",
-    "staff-finops-engineer-infrastructure-ai-censys-https://himalayas.app/companies/censys/jobs",
     "ai-data-trainee-smart-technology-solutions-39af21e9",
     "senior-ai-native-full-stack-engineer-vertex-technologies-f54b9358",
     "generative-ai-engineer-systems-limited-egypt-04ff6a25",
@@ -89,6 +88,7 @@
     "middle-automation-qa-engineer-vertex-technologies-14a532a0",
     "intelligent-automation-specialist-client-of-advansys-esc-91c683e9",
     "full-stack-ai-developer-sustainable-transformation-trading-c-21938925",
+    "etic-ai-pwc-df2f49a7",
     "embedded-systems-ai-instructor-mica-bb344945",
     "data-science-team-leader-gb-corp-5ac01f48",
     "ai-engineer-knowledgenet-5a3beb0d",
@@ -120,6 +120,7 @@
     "data-scientist-algodriven-604f5cdf",
     "senior-gen-ai-agentic-ai-full-stack-capgemini-a0cf5fa5",
     "lead-ai-engineer-nawy-b6a88450",
+    "ai-engineer-utopia-e09b1764",
     "ai-engineer-arabic-ai-7c786cfa",
     "machine-learning-engineer-sponsor-us-h1b-meriti-inc-250b8d1f",
     "software-developer-gen-ai-solutions-henkel-e64cb94e",
@@ -294,17 +295,17 @@
   "collection_warnings": [],
   "prev_jobicy_status_checked": 60,
   "counts": {
-    "publishable": 504,
-    "prev": 495,
-    "fresh": 380,
-    "carried": 122,
+    "publishable": 543,
+    "prev": 504,
+    "fresh": 381,
+    "carried": 123,
     "archived": 0,
     "excluded": 39
   },
   "fresh_verified_by_source": {
     "himalayas": {
-      "eligible": 335,
-      "fresh_success": 335
+      "eligible": 336,
+      "fresh_success": 336
     },
     "arbeitnow": {
       "eligible": 156,
@@ -327,7 +328,7 @@
     },
     "source_counts": {
       "jobicy": 1377,
-      "himalayas": 695,
+      "himalayas": 699,
       "arbeitnow": 862
     }
   },
@@ -346,17 +347,23 @@
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 181,
-    "folded": 2,
-    "skipped_duplicate": 117,
+    "seed_rows": 197,
+    "folded": 39,
+    "skipped_duplicate": 121,
     "skipped_invalid": 0,
     "site": "ai",
     "source_counts": {
-      "لينكدإن": 1,
-      "فاوند إت الخليج": 1
+      "Wuzzuf": 10,
+      "LinkedIn": 6,
+      "Forasna": 1,
+      "Tanqeeb": 5,
+      "وظف.كوم": 3,
+      "لينكدإن": 6,
+      "فاوند إت الخليج": 2,
+      "Naukri Gulf": 6
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 62
+    "skipped_irrelevant": 37
   }
 }
