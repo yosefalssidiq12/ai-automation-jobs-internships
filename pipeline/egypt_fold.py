@@ -103,15 +103,21 @@ def sort_key(x):
 TOTAL_CAP = 500
 
 def apply_total_cap(payload, limit=TOTAL_CAP):
-    """Owner rule: a site never publishes more than 500 rows. Oldest non-Egypt
-    rows go first, then the oldest rows overall, so the newest and the Egypt
-    supply survive."""
+    """Owner rule: a site never publishes more than 500 rows, and Egypt is the
+    point of the site. Every Egypt row is kept first; the remaining slots go to
+    the newest non-Egypt rows. Oldest non-Egypt rows are what gets dropped."""
     jobs = payload.get("jobs", [])
     if len(jobs) <= limit:
         return 0
-    jobs.sort(key=sort_key, reverse=True)
-    kept = jobs[:limit]
+    egypt = [j for j in jobs if j.get("region") == "Egypt"]
+    other = [j for j in jobs if j.get("region") != "Egypt"]
+    egypt.sort(key=sort_key, reverse=True)
+    other.sort(key=sort_key, reverse=True)
+    keep_eg = egypt[:limit]
+    room = limit - len(keep_eg)
+    kept = keep_eg + (other[:room] if room > 0 else [])
     trimmed = len(jobs) - len(kept)
+    kept.sort(key=sort_key, reverse=True)
     payload["jobs"] = kept
     return trimmed
 
