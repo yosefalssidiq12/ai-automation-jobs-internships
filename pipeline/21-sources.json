@@ -1,0 +1,5515 @@
+{
+ "generated_at": "2026-12-14",
+ "source_count": 344,
+ "status_legend": {
+  "verified": "اتحقق منه فعليًا ويسمح بدخوله الpipeline",
+  "unverified": "مسجل، لا يدخل الpipeline",
+  "blocked": "متحقق إنه مش متاح (حظر تقني أو سياسة)"
+ },
+ "sources": [
+  {
+   "source_id": "51job",
+   "name": "前程无忧 (51job)",
+   "region": "الصين",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "absolventa",
+   "name": "Absolventa",
+   "region": "ألمانيا",
+   "kind": "وظيف للخريجين والتدريب",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "abu-dhabi-government-jobs",
+   "name": "Abu Dhabi Government Jobs",
+   "region": "أبوظبي، الإمارات",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "academic-work",
+   "name": "Academic Work",
+   "region": "السويد/أوروبا",
+   "kind": "توظيف وتدريب للخريجين والمهنيين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "نظام توظيف خاص بالشركة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "academicjobsonline",
+   "name": "AcademicJobsOnline",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف أكاديمي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابات الجامعات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "adzuna-australia",
+   "name": "Adzuna Australia",
+   "region": "أستراليا/دولي",
+   "kind": "محرك بحث وظائف",
+   "access": {
+    "api_rss": "API معروف؛ يجب مراجعة الشروط والحدود الحالية",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "agcareers",
+   "name": "AgCareers",
+   "region": "كندا / أمريكا / عالمي",
+   "kind": "توظيف متخصص في الزراعة والأغذية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "akhtaboot",
+   "name": "Akhtaboot",
+   "region": "الأردن/الشرق الأوسط",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "rss"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "RSS مصر بيرجع قناة فاضية",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "akhtaboot-jordan-career-services",
+   "name": "Akhtaboot Jordan Career Services",
+   "region": "الأردن",
+   "kind": "خدمات مهنية وتوظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "خدمات توظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "akhtaboot-lebanon",
+   "name": "Akhtaboot Lebanon",
+   "region": "لبنان/الشرق الأوسط",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "albamon",
+   "name": "Albamon",
+   "region": "كوريا الجنوبية",
+   "kind": "وظيف للدوام الجزئي والوظائف المحلية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "alis-alberta",
+   "name": "alis Alberta",
+   "region": "ألبرتا، كندا",
+   "kind": "توظيف / معلومات سوق العمل",
+   "access": {
+    "api_rss": "غير مؤكد؛ ATS: مصادر حكومية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "almalaurea",
+   "name": "AlmaLaurea",
+   "region": "إيطاليا",
+   "kind": "توظيف وخدمات مهنية للخريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "شركات وجهات توظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "amaljob",
+   "name": "Amaljob",
+   "region": "المغرب",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "غير متحقق",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "anapec",
+   "name": "ANAPEC",
+   "region": "المغرب",
+   "kind": "وظيف حكومي وخدمات تشغيل",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "anem",
+   "name": "ANEM",
+   "region": "الجزائر",
+   "kind": "وظيف حكومي وخدمات تشغيل",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "aneti",
+   "name": "ANETI",
+   "region": "تونس",
+   "kind": "وظيف حكومي وخدمات تشغيل",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "apec",
+   "name": "APEC",
+   "region": "فرنسا",
+   "kind": "وظيف متخصص للمهنيين والإدارة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "aplikuj-pl",
+   "name": "Aplikuj.pl",
+   "region": "بولندا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "لديه أدوات توظيف وATS لأصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "apna",
+   "name": "Apna",
+   "region": "الهند",
+   "kind": "وظيف وشبكة توظيف للوظائف المحلية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "applytoeducation",
+   "name": "ApplyToEducation",
+   "region": "كندا",
+   "kind": "توظيف متخصص للتعليم",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: نظام تقديم للمدارس",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "aps-jobs",
+   "name": "APS Jobs",
+   "region": "أستراليا",
+   "kind": "وظيف حكومي متخصص في الخدمة العامة",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "arbeitnow",
+   "name": "Arbeitnow",
+   "region": "أوروبا/عالمي",
+   "kind": "وظائف تقنية",
+   "access": {
+    "api_rss": "API",
+    "ats": "",
+    "method": "api"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد",
+   "status": "verified",
+   "reason": "API عام شغال وداخل الpipeline (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "artshub-jobs",
+   "name": "ArtsHub Jobs",
+   "region": "أستراليا",
+   "kind": "وظيف متخصص في الفنون والثقافة والإبداع",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "المؤسسات وأصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الفرص الدولية)",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "backpacker-job-board",
+   "name": "Backpacker Job Board",
+   "region": "أستراليا",
+   "kind": "وظيف متخصص في الوظائف المؤقتة والموسمية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bakeca-lavoro",
+   "name": "Bakeca Lavoro",
+   "region": "إيطاليا",
+   "kind": "إعلانات وظائف محلية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bayt-algeria",
+   "name": "Bayt Algeria",
+   "region": "الجزائر/الشرق الأوسط",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bayt-career-opportunities-jordan",
+   "name": "Bayt Career Opportunities Jordan",
+   "region": "الأردن",
+   "kind": "فرص توظيف عبر Bayt",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bayt-egypt",
+   "name": "Bayt Egypt",
+   "region": "مصر/الشرق الأوسط",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "verified",
+   "reason": "فتح من المتصفح السحابي بدون تسجيل دخول أو كابتشا؛ 179 وظيفة مصر اتجمعت (تحقق 14 ديسمبر). السيرفر المباشر لسه 403.",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "bayt-jordan",
+   "name": "Bayt Jordan",
+   "region": "الأردن/الشرق الأوسط",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bayt-lebanon",
+   "name": "Bayt Lebanon",
+   "region": "لبنان/الشرق الأوسط",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bayt-saudi-arabia",
+   "name": "Bayt Saudi Arabia",
+   "region": "السعودية/الشرق الأوسط",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "biospace",
+   "name": "BioSpace",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف متخصص في علوم الحياة والتكنولوجيا الحيوية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: صفحات الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا في الوظائف الدولية",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bizreach",
+   "name": "BizReach",
+   "region": "اليابان",
+   "kind": "شبكة مهنية + توظيف تنفيذي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف عبر الشركات والباحثين عن المواهب",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (فرص دولية محدودة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "boss-boss-zhipin",
+   "name": "BOSS直聘 (BOSS Zhipin)",
+   "region": "الصين",
+   "kind": "وظيف + تواصل مباشر بين المرشحين والشركات",
+   "access": {
+    "api_rss": "غير معلن للعامة",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (فرص دولية محدودة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bossjob",
+   "name": "Bossjob",
+   "region": "الفلبين/آسيا",
+   "kind": "وظيف + تواصل مباشر مع أصحاب العمل",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "brightermonday-kenya",
+   "name": "BrighterMonday Kenya",
+   "region": "كينيا/شرق أفريقيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "نظام توظيف خاص بالمنصة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "brightspyre",
+   "name": "BrightSpyre",
+   "region": "باكستان",
+   "kind": "وظيف متخصص في المنظمات والتنمية والقطاع غير الربحي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الجهات الموظفة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "built-in",
+   "name": "Built In",
+   "region": "أمريكا",
+   "kind": "توظيف / شبكة مهنية",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: صفحات الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "builtin-ai",
+   "name": "Built In (AI)",
+   "region": "أمريكا/ريموت",
+   "kind": "وظائف تقنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد",
+   "status": "verified",
+   "reason": "صفحة AI رجعت 200 (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "bumeran-argentina",
+   "name": "Bumeran Argentina",
+   "region": "الأرجنتين/أمريكا اللاتينية",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الإقليمية والدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bumeran-m-xico",
+   "name": "Bumeran México",
+   "region": "المكسيك/أمريكا اللاتينية",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "bundesagentur-f-r-arbeit-jobsuche",
+   "name": "Bundesagentur für Arbeit – Jobsuche",
+   "region": "ألمانيا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "توجد خدمات بيانات رسمية، يلزم فحص شروط الاستخدام",
+    "ats": "بوابة التوظيف الحكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "cadremploi",
+   "name": "Cadremploi",
+   "region": "فرنسا",
+   "kind": "وظيف متخصص للوظائف المهنية والإدارية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "career-point-kenya",
+   "name": "Career Point Kenya",
+   "region": "كينيا",
+   "kind": "وظيف ومحتوى مهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "روابط جهات التوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careerbeacon",
+   "name": "CareerBeacon",
+   "region": "كندا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careerbuilder-vietnam",
+   "name": "CareerBuilder Vietnam",
+   "region": "فيتنام",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careercross",
+   "name": "CareerCross",
+   "region": "اليابان",
+   "kind": "وظيف متخصص في الوظائف الدولية وثنائية اللغة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب شروط الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careerjet-south-africa",
+   "name": "Careerjet South Africa",
+   "region": "جنوب أفريقيا",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة مفتوحة",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careerjunction",
+   "name": "CareerJunction",
+   "region": "جنوب أفريقيا",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careerone",
+   "name": "CareerOne",
+   "region": "أستراليا",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careers-sa",
+   "name": "Careers.sa",
+   "region": "السعودية",
+   "kind": "وظيف عام/حكومي",
+   "access": {
+    "api_rss": "غير متحقق",
+    "ats": "بوابة وظائف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careers24",
+   "name": "Careers24",
+   "region": "جنوب أفريقيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careersinfood-com",
+   "name": "CareersInFood.com",
+   "region": "كندا / أمريكا",
+   "kind": "توظيف متخصص في قطاع الأغذية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "careerviet",
+   "name": "CareerViet",
+   "region": "فيتنام",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "caterer-com",
+   "name": "Caterer.com",
+   "region": "أمريكا / بريطانيا / دولي",
+   "kind": "توظيف متخصص في الضيافة",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "caterer-com-3",
+   "name": "Caterer.com",
+   "region": "بريطانيا",
+   "kind": "توظيف متخصص في الفنادق والضيافة",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط أصحاب العمل",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "catho",
+   "name": "Catho",
+   "region": "البرازيل",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "charityjob",
+   "name": "CharityJob",
+   "region": "بريطانيا",
+   "kind": "توظيف متخصص للقطاع غير الربحي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط المؤسسات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "charityvillage",
+   "name": "CharityVillage",
+   "region": "كندا",
+   "kind": "توظيف متخصص للقطاع غير الربحي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط المؤسسات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "china-public-recruitment-network",
+   "name": "中国公共招聘网 (China Public Recruitment Network)",
+   "region": "الصين",
+   "kind": "وظيف حكومي/عام",
+   "access": {
+    "api_rss": "غير متحقق للعامة",
+    "ats": "بوابة توظيف عامة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "chinahr",
+   "name": "中国人才网 (ChinaHR)",
+   "region": "الصين",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "civicjobs-ca",
+   "name": "CivicJobs.ca",
+   "region": "كندا",
+   "kind": "توظيف حكومي / قطاع عام",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابات الجهات الحكومية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "civil-service-jobs",
+   "name": "Civil Service Jobs",
+   "region": "بريطانيا",
+   "kind": "توظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابة حكومية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "clearancejobs",
+   "name": "ClearanceJobs",
+   "region": "أمريكا",
+   "kind": "توظيف متخصص / وظائف أمنية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: صفحات الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا؛ يتطلب التصريح الأمني المناسب",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "cliclavoro",
+   "name": "Cliclavoro",
+   "region": "إيطاليا",
+   "kind": "وظيف حكومي/مدعوم من جهات العمل الرسمية",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة رسمية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "college-recruiter",
+   "name": "College Recruiter",
+   "region": "أمريكا / كندا",
+   "kind": "توظيف / تدريب وحديثي التخرج",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "computrabajo-argentina",
+   "name": "Computrabajo Argentina",
+   "region": "الأرجنتين/أمريكا اللاتينية",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "computrabajo-m-xico",
+   "name": "Computrabajo México",
+   "region": "المكسيك/أمريكا اللاتينية",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "coodesh",
+   "name": "Coodesh",
+   "region": "البرازيل",
+   "kind": "توظيف تقني + تقييم مهارات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "نظام توظيف ومطابقة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "coroflot",
+   "name": "Coroflot",
+   "region": "أمريكا / عالمي",
+   "kind": "شبكة مهنية / توظيف للمصممين",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "corporate-staffing-services",
+   "name": "Corporate Staffing Services",
+   "region": "كينيا",
+   "kind": "توظيف واستقطاب + إعلانات وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "نظام توظيف خاص",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "cpl-jobs",
+   "name": "Cpl Jobs",
+   "region": "أيرلندا / دولي",
+   "kind": "توظيف / شركة توظيف واستقطاب",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: نظام توظيف خاص",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "cutshort",
+   "name": "Cutshort",
+   "region": "الهند",
+   "kind": "شبكة مهنية + وظيف للتقنية والشركات الناشئة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "cv-library",
+   "name": "CV-Library",
+   "region": "بريطانيا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "تكاملات وشراكات؛ Feed عام غير مؤكد",
+    "ats": "روابط الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "cwjobs",
+   "name": "CWJobs",
+   "region": "بريطانيا",
+   "kind": "توظيف متخصص في التقنية وIT",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "daijob",
+   "name": "Daijob",
+   "region": "اليابان/دولي",
+   "kind": "وظيف متخصص في الوظائف ثنائية اللغة والدولية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب شروط الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "daleel-madani",
+   "name": "Daleel Madani",
+   "region": "لبنان",
+   "kind": "وظيف متخصص في المنظمات غير الحكومية والتنمية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات المؤسسات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (بحسب الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dealls",
+   "name": "Dealls",
+   "region": "إندونيسيا",
+   "kind": "وظيف + توظيف مهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dice",
+   "name": "Dice",
+   "region": "أمريكا/عالمي",
+   "kind": "وظائف تقنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد",
+   "status": "verified",
+   "reason": "200 مع فلتر مكان (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "doda",
+   "name": "doda",
+   "region": "اليابان",
+   "kind": "وظيف عام + خدمات مهنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dpsa-vacancy-circular",
+   "name": "DPSA Vacancy Circular",
+   "region": "جنوب أفريقيا",
+   "kind": "إعلانات وظائف حكومية",
+   "access": {
+    "api_rss": "نشر دوري رسمي؛ لا أفترض وجود API",
+    "ats": "جهات حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dr-job",
+   "name": "Dr.Job",
+   "region": "مصر/الخليج",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dreamjob-ma",
+   "name": "Dreamjob.ma",
+   "region": "المغرب",
+   "kind": "وظيف وإعلانات توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dribbble",
+   "name": "Dribbble",
+   "region": "أمريكا / عالمي",
+   "kind": "شبكة مهنية / فرص توظيف للمصممين",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dubai-careers",
+   "name": "Dubai Careers",
+   "region": "دبي، الإمارات",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "dubizzle-jobs-uae",
+   "name": "Dubizzle Jobs UAE",
+   "region": "الإمارات",
+   "kind": "إعلانات وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "efinancialcareers",
+   "name": "eFinancialCareers",
+   "region": "أمريكا / كندا / عالمي",
+   "kind": "توظيف متخصص",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "egyincs",
+   "name": "Egyincs",
+   "region": "مصر",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "غير متحقق",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "eleman-net",
+   "name": "Eleman.net",
+   "region": "تركيا",
+   "kind": "وظيف للوظائف التشغيلية والفنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "eluta-ca",
+   "name": "Eluta.ca",
+   "region": "كندا",
+   "kind": "محرك تجميع وظائف من صفحات الشركات",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: مصدر أساسي للوظائف",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "emedcareers",
+   "name": "EmedCareers",
+   "region": "بريطانيا / أوروبا",
+   "kind": "توظيف متخصص في الرعاية الصحية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط المؤسسات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "empl-ate-sepe",
+   "name": "Empléate – SEPE",
+   "region": "إسبانيا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "emploi-ma",
+   "name": "Emploi.ma",
+   "region": "المغرب",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "emploi-public",
+   "name": "Emploi Public",
+   "region": "فرنسا",
+   "kind": "وظيف حكومي/قطاع عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "جهات حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "emploi-public-ma",
+   "name": "Emploi-Public.ma",
+   "region": "المغرب",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "بوابة وظائف القطاع العام",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "emploipartner",
+   "name": "EmploiPartner",
+   "region": "الجزائر",
+   "kind": "وظيف وخدمات توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "emploitic",
+   "name": "Emploitic",
+   "region": "الجزائر",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "emploitic-tunisie",
+   "name": "Emploitic Tunisie",
+   "region": "تونس",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "غير متحقق",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "empregare",
+   "name": "Empregare",
+   "region": "البرازيل",
+   "kind": "وظيف + نظام إدارة توظيف ATS",
+   "access": {
+    "api_rss": "تكاملات غير موثقة كواجهة عامة",
+    "ats": "نظام أساسي للمنصة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "englishjobs-de",
+   "name": "EnglishJobs.de",
+   "region": "ألمانيا",
+   "kind": "وظيف للوظائف باللغة الإنجليزية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "essa-employment-services-of-south-africa",
+   "name": "ESSA – Employment Services of South Africa",
+   "region": "جنوب أفريقيا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "ethicaljobs",
+   "name": "EthicalJobs",
+   "region": "أستراليا",
+   "kind": "وظيف متخصص في المنظمات غير الربحية والاستدامة والأثر الاجتماعي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات المؤسسات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "fastjobs-malaysia",
+   "name": "FastJobs Malaysia",
+   "region": "ماليزيا",
+   "kind": "وظيف للوظائف التشغيلية والدوام الجزئي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "fejobs",
+   "name": "FEjobs",
+   "region": "بريطانيا",
+   "kind": "توظيف متخصص في التعليم الإضافي والتدريب المهني",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط المؤسسات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "find-a-job-gov-uk",
+   "name": "Find a Job – GOV.UK",
+   "region": "بريطانيا",
+   "kind": "محرك وظائف حكومي",
+   "access": {
+    "api_rss": "غير مؤكد؛ ATS: بوابة حكومية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "flexjobs",
+   "name": "FlexJobs",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف متخصص / ريموت",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا، حسب القيود الجغرافية",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "for9a",
+   "name": "For9a",
+   "region": "الأردن/الشرق الأوسط",
+   "kind": "فرص عمل وتدريب ومنح",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "روابط الجهات المعلنة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة (بعض الفرص)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "forasna",
+   "name": "Forasna",
+   "region": "مصر",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "verified",
+   "reason": "تصنيفات مصر اشتغلت من المتصفح؛ السيرفر 403",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "foundit",
+   "name": "Foundit",
+   "region": "الهند/آسيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "foundit-gulf",
+   "name": "Foundit Gulf",
+   "region": "الإمارات/الخليج",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "france-travail",
+   "name": "France Travail",
+   "region": "فرنسا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "توجد خدمات وبيانات رسمية؛ يلزم التحقق من شروط الوصول",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "fuzu",
+   "name": "Fuzu",
+   "region": "كينيا/شرق أفريقيا",
+   "kind": "وظيف + شبكة مهنية وتطوير مهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "geekhunter",
+   "name": "GeekHunter",
+   "region": "البرازيل",
+   "kind": "توظيف متخصص في التقنية والمطورين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف ومطابقة مرشحين",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب نطاق التوظيف)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "get-on-board",
+   "name": "Get on Board",
+   "region": "أمريكا اللاتينية",
+   "kind": "وظيف متخصص في التقنية والشركات الناشئة",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة مفتوحة",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (فرص Remote إقليمية ودولية)",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "فشل (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "glints",
+   "name": "Glints",
+   "region": "إندونيسيا/جنوب شرق آسيا",
+   "kind": "وظيف + شبكة مهنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الموقع ونطاق العمل)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "governmentjobs-com",
+   "name": "GovernmentJobs.com",
+   "region": "أمريكا",
+   "kind": "توظيف حكومي ومحلي",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: نظام حكومي للتوظيف",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "gradconnection",
+   "name": "GradConnection",
+   "region": "أستراليا",
+   "kind": "وظيف وتدريب وبرامج خريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب البرامج الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "gradcracker",
+   "name": "Gradcracker",
+   "region": "بريطانيا",
+   "kind": "توظيف / تدريب للخريجين في STEM",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "gradireland",
+   "name": "gradireland",
+   "region": "أيرلندا",
+   "kind": "توظيف / تدريب وحديثي التخرج",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "green",
+   "name": "Green",
+   "region": "اليابان",
+   "kind": "وظيف متخصص في IT والشركات التقنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "guardian-jobs",
+   "name": "Guardian Jobs",
+   "region": "بريطانيا / دولي",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير متحقق؛ ATS: روابط المؤسسات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "gulf-news-careers",
+   "name": "Gulf News Careers",
+   "region": "الإمارات",
+   "kind": "وظيف وإعلانات توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات جهات التوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "gulftalent",
+   "name": "GulfTalent",
+   "region": "الإمارات/الخليج",
+   "kind": "وظيف مهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "gulftalent-saudi-arabia",
+   "name": "GulfTalent Saudi Arabia",
+   "region": "السعودية/الخليج",
+   "kind": "وظيف مهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "gupy",
+   "name": "Gupy",
+   "region": "البرازيل",
+   "kind": "منصة توظيف + نظام ATS للشركات",
+   "access": {
+    "api_rss": "تكاملات مؤسسية؛ لا أفترض وجود API عام",
+    "ats": "نظام أساسي للمنصة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الشركات والوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "handshake",
+   "name": "Handshake",
+   "region": "أمريكا / جامعات",
+   "kind": "توظيف / شبكة مهنية",
+   "access": {
+    "api_rss": "تكاملات مؤسسية؛ لا يوجد Feed عام مؤكد",
+    "ats": "تكاملات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "health-ecareers",
+   "name": "Health eCareers",
+   "region": "أمريكا",
+   "kind": "توظيف طبي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط المؤسسات الصحية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "hello-work",
+   "name": "Hello Work",
+   "region": "اليابان",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "توجد بيانات حكومية، لكن الوصول وإعادة الاستخدام يحتاجان مراجعة الشروط",
+    "ats": "مكاتب التوظيف الحكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "hellowork",
+   "name": "HelloWork",
+   "region": "فرنسا",
+   "kind": "وظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "higheredjobs",
+   "name": "HigherEdJobs",
+   "region": "أمريكا / دولي",
+   "kind": "توظيف متخصص للتعليم العالي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الجامعات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "himalayas",
+   "name": "Himalayas",
+   "region": "عالمي/ريموت",
+   "kind": "وظائف ريموت",
+   "access": {
+    "api_rss": "API",
+    "ats": "",
+    "method": "api"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد",
+   "status": "verified",
+   "reason": "API شغال وداخل pipeline موقع AI (تغطية مصر فشلت)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "hiredly",
+   "name": "Hiredly",
+   "region": "ماليزيا",
+   "kind": "وظيف + شبكة مهنية للمهنيين والخريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "hirelebanese",
+   "name": "HireLebanese",
+   "region": "لبنان/دولي",
+   "kind": "وظيف وشبكة مهنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "hirist",
+   "name": "hirist",
+   "region": "الهند",
+   "kind": "وظيف متخصص في التقنية وIT",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "hot-nigerian-jobs",
+   "name": "Hot Nigerian Jobs",
+   "region": "نيجيريا",
+   "kind": "وظيف وتجميع إعلانات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "روابط جهات التوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "hrjob-ca",
+   "name": "HRjob.ca",
+   "region": "كندا",
+   "kind": "توظيف متخصص في الموارد البشرية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "hse-jobs",
+   "name": "HSE Jobs",
+   "region": "أيرلندا",
+   "kind": "توظيف حكومي / صحي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابة HSE",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا للوظائف المفتوحة دوليًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "i-kur",
+   "name": "İŞKUR",
+   "region": "تركيا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير متحقق للعامة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "ictergezocht",
+   "name": "ICTerGezocht",
+   "region": "هولندا",
+   "kind": "وظيف متخصص في IT والتكنولوجيا",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "idealist",
+   "name": "Idealist",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف / شبكة مهنية للقطاع غير الربحي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط المؤسسات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "incruit",
+   "name": "Incruit",
+   "region": "كوريا الجنوبية",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "indeed-egypt",
+   "name": "Indeed Egypt",
+   "region": "مصر/دولي",
+   "kind": "محرك بحث وظائف",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة مفتوحة",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "403 من السيرفر",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "indeed-italia",
+   "name": "Indeed Italia",
+   "region": "إيطاليا",
+   "kind": "محرك بحث وظائف",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة مفتوحة",
+    "ats": "يجمع إعلانات من الشركات ومصادر أخرى",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "indeed-m-xico",
+   "name": "Indeed México",
+   "region": "المكسيك",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "لا توجد واجهة عامة مفتوحة مؤكدة",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "indeed-philippines",
+   "name": "Indeed Philippines",
+   "region": "الفلبين",
+   "kind": "محرك بحث وظائف",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة مفتوحة",
+    "ats": "تجميع إعلانات وصفحات شركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (عبر البحث الدولي)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "infoempleo",
+   "name": "Infoempleo",
+   "region": "إسبانيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "infojobs",
+   "name": "InfoJobs",
+   "region": "إسبانيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "infojobs-brasil",
+   "name": "InfoJobs Brasil",
+   "region": "البرازيل",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (عبر الوظائف الدولية فقط)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "infojobs-italia",
+   "name": "InfoJobs Italia",
+   "region": "إيطاليا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "ingenj-rsjobb",
+   "name": "Ingenjörsjobb",
+   "region": "السويد",
+   "kind": "وظيف متخصص في الهندسة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "instahyre",
+   "name": "Instahyre",
+   "region": "الهند",
+   "kind": "توظيف تقني + مطابقة مرشحين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب نطاق الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "403 (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "intermediair",
+   "name": "Intermediair",
+   "region": "هولندا",
+   "kind": "وظيف متخصص للمهنيين وأصحاب الخبرة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "internshala",
+   "name": "Internshala",
+   "region": "الهند",
+   "kind": "وظيف وتدريب للطلاب والخريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "irishjobs-ie",
+   "name": "IrishJobs.ie",
+   "region": "أيرلندا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "itviec",
+   "name": "ITviec",
+   "region": "فيتنام",
+   "kind": "وظيف متخصص في IT والتكنولوجيا",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (إذا كانت الوظيفة Remote دولية)",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "403 (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "jadarat",
+   "name": "Jadarat",
+   "region": "السعودية",
+   "kind": "وظيف حكومي ووطني",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "منصة توظيف وطنية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "job-bank-canada",
+   "name": "Job Bank Canada",
+   "region": "كندا",
+   "kind": "توظيف حكومي / محرك وظائف",
+   "access": {
+    "api_rss": "استقبال XML feeds من شركاء النشر؛ ليس API عامًا مضمونًا للسحب",
+    "ats": "روابط أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "job-today",
+   "name": "Job Today",
+   "region": "إسبانيا/أوروبا",
+   "kind": "وظيف وتوظيف سريع",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobberman-nigeria",
+   "name": "Jobberman Nigeria",
+   "region": "نيجيريا",
+   "kind": "وظيف + خدمات مهنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobbird",
+   "name": "Jobbird",
+   "region": "هولندا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobbland",
+   "name": "Jobbland",
+   "region": "السويد",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobboom",
+   "name": "Jobboom",
+   "region": "كندا، خصوصًا كيبيك",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobbsafari",
+   "name": "Jobbsafari",
+   "region": "السويد",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب المصادر)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobcase",
+   "name": "Jobcase",
+   "region": "أمريكا",
+   "kind": "شبكة مهنية / توظيف",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: مصادر أصحاب العمل",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobgurus",
+   "name": "JobGurus",
+   "region": "نيجيريا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobicy",
+   "name": "Jobicy",
+   "region": "عالمي/ريموت",
+   "kind": "وظائف ريموت",
+   "access": {
+    "api_rss": "API",
+    "ats": "",
+    "method": "api"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد",
+   "status": "verified",
+   "reason": "API عام شغال وداخل الpipeline (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "jobijoba",
+   "name": "Jobijoba",
+   "region": "فرنسا",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب المصادر المفهرسة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobillico",
+   "name": "Jobillico",
+   "region": "كندا",
+   "kind": "توظيف / شبكة مهنية",
+   "access": {
+    "api_rss": "تكاملات محتملة؛ Feed عام غير مؤكد",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobkorea",
+   "name": "JobKorea",
+   "region": "كوريا الجنوبية",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobrapido-italia",
+   "name": "Jobrapido Italia",
+   "region": "إيطاليا/دولي",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobs-ac-uk",
+   "name": "jobs.ac.uk",
+   "region": "بريطانيا / دولي",
+   "kind": "توظيف أكاديمي وبحثي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الجامعات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobs-ac-uk-international-jobs",
+   "name": "Jobs.ac.uk – International Jobs",
+   "region": "بريطانيا / عالمي",
+   "kind": "توظيف أكاديمي",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابات الجامعات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobs-for-lebanon",
+   "name": "Jobs for Lebanon",
+   "region": "لبنان",
+   "kind": "وظيف ومبادرات توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات والجهات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobs-ie",
+   "name": "Jobs.ie",
+   "region": "أيرلندا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobs-that-make-sense",
+   "name": "Jobs that make sense",
+   "region": "فرنسا",
+   "kind": "وظيف متخصص في الاستدامة والأثر الاجتماعي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobsireland-ie",
+   "name": "JobsIreland.ie",
+   "region": "أيرلندا",
+   "kind": "توظيف حكومي / خدمة توظيف وطنية",
+   "access": {
+    "api_rss": "غير مؤكد؛ ATS: بوابة حكومية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobsite",
+   "name": "Jobsite",
+   "region": "بريطانيا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobsmedia",
+   "name": "JobsMedia",
+   "region": "كندا",
+   "kind": "توظيف / شبكة مواقع وظائف",
+   "access": {
+    "api_rss": "شراكات نشر محتملة؛ Feed عام غير مؤكد",
+    "ats": "مصادر أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobstreet-indonesia",
+   "name": "Jobstreet Indonesia",
+   "region": "إندونيسيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن للعامة",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (عبر فرص دولية بالشبكة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobstreet-malaysia",
+   "name": "Jobstreet Malaysia",
+   "region": "ماليزيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن للعامة",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobstreet-philippines",
+   "name": "Jobstreet Philippines",
+   "region": "الفلبين",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن للعامة",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobvector",
+   "name": "Jobvector",
+   "region": "ألمانيا",
+   "kind": "وظيف متخصص (علوم وهندسة وطب وIT)",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobware",
+   "name": "Jobware",
+   "region": "ألمانيا",
+   "kind": "وظيف متخصص",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobz-pk",
+   "name": "Jobz.pk",
+   "region": "باكستان",
+   "kind": "محرك بحث وإعلانات وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع إعلانات من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jobzella",
+   "name": "Jobzella",
+   "region": "مصر",
+   "kind": "شبكة مهنية + وظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "SPA بيحتاج JS؛ لسه ما اتجمعش",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "jobzilla-nigeria",
+   "name": "Jobzilla Nigeria",
+   "region": "نيجيريا",
+   "kind": "وظيف وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jooble-egypt",
+   "name": "Jooble Egypt",
+   "region": "مصر/دولي",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "توجد خدمات API تجارية؛ يلزم مراجعة الشروط",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "api"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "فشل تغطية مصر في اختبار AI (لسه شغال في الpipeline بمفتاحه) (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "jora-australia",
+   "name": "Jora Australia",
+   "region": "أستراليا/دولي",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة مفتوحة",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jora-malaysia",
+   "name": "Jora Malaysia",
+   "region": "ماليزيا",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة مفتوحة",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف المفهرسة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "jordanjobs",
+   "name": "JordanJobs",
+   "region": "الأردن",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "غير متحقق",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "justjobsng",
+   "name": "JustJobsNG",
+   "region": "نيجيريا",
+   "kind": "وظيف وتدريب",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "روابط أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "justjoin-it",
+   "name": "JustJoin.it",
+   "region": "بولندا",
+   "kind": "وظيف متخصص في IT والتكنولوجيا",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (إذا كانت الوظيفة Remote دولية)",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "404 (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "kalibrr",
+   "name": "Kalibrr",
+   "region": "إندونيسيا/الفلبين وآسيا",
+   "kind": "وظيف + مطابقة مرشحين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "kalibrr-philippines",
+   "name": "Kalibrr Philippines",
+   "region": "الفلبين",
+   "kind": "وظيف + مطابقة مرشحين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "karir-com",
+   "name": "Karir.com",
+   "region": "إندونيسيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "karirhub-siapkerja",
+   "name": "Karirhub – SIAPkerja",
+   "region": "إندونيسيا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير متحقق للعامة",
+    "ats": "منصة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "kariyer-net",
+   "name": "Kariyer.net",
+   "region": "تركيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "kawader",
+   "name": "Kawader",
+   "region": "الإمارات",
+   "kind": "توظيف حكومي/محلي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "بوابة توظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "keejob",
+   "name": "Keejob",
+   "region": "تونس",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "khaleej-times-jobs",
+   "name": "Khaleej Times Jobs",
+   "region": "الإمارات",
+   "kind": "وظيف وإعلانات توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات جهات التوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "kimeta",
+   "name": "Kimeta",
+   "region": "ألمانيا",
+   "kind": "محرك بحث وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "يجمع إعلانات من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "kitalulus",
+   "name": "KitaLulus",
+   "region": "إندونيسيا",
+   "kind": "وظيف للوظائف المحلية والتشغيلية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "lagou",
+   "name": "拉勾网 (Lagou)",
+   "region": "الصين",
+   "kind": "وظيف متخصص في التقنية والإنترنت",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "laimoon",
+   "name": "Laimoon",
+   "region": "الإمارات/الخليج",
+   "kind": "وظيف + تعليم وتدريب",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "lavoroturismo",
+   "name": "LavoroTurismo",
+   "region": "إيطاليا",
+   "kind": "وظيف متخصص في السياحة والفنادق والمطاعم",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "lawjobs",
+   "name": "Lawjobs",
+   "region": "أمريكا",
+   "kind": "توظيف متخصص قانوني",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط مكاتب المحاماة",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "lensa",
+   "name": "Lensa",
+   "region": "أمريكا",
+   "kind": "توظيف / محرك تجميع",
+   "access": {
+    "api_rss": "غير مؤكد؛ ATS: مصادر الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "lesjeudis",
+   "name": "LesJeudis",
+   "region": "فرنسا",
+   "kind": "وظيف متخصص في التقنية وIT",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "liepin",
+   "name": "猎聘 (Liepin)",
+   "region": "الصين",
+   "kind": "شبكة مهنية + توظيف للمهنيين والتنفيذيين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "magnet-me",
+   "name": "Magnet.me",
+   "region": "هولندا/أوروبا",
+   "kind": "شبكة مهنية + وظيف للطلاب والخريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (فرص دولية محدودة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "maimai",
+   "name": "脉脉 (Maimai)",
+   "region": "الصين",
+   "kind": "شبكة مهنية + مجتمع مهني وفرص توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات والتوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (فرص دولية محدودة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "marocannonces-emploi",
+   "name": "MarocAnnonces Emploi",
+   "region": "المغرب",
+   "kind": "إعلانات وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "maukerja",
+   "name": "Maukerja",
+   "region": "ماليزيا",
+   "kind": "وظيف عام ومحلي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "mediabistro",
+   "name": "Mediabistro",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف متخصص",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ، إلا فرص ريموت",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "meesterbaan",
+   "name": "Meesterbaan",
+   "region": "هولندا",
+   "kind": "وظيف متخصص في التعليم",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "المؤسسات التعليمية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "meinestadt-de-jobs",
+   "name": "meinestadt.de Jobs",
+   "region": "ألمانيا",
+   "kind": "وظيف محلي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "meteojob",
+   "name": "Meteojob",
+   "region": "فرنسا",
+   "kind": "وظيف ومحرك مطابقة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "mihnati",
+   "name": "Mihnati",
+   "region": "السعودية",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "milkround",
+   "name": "Milkround",
+   "region": "بريطانيا",
+   "kind": "توظيف / تدريب وحديثي التخرج",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "morgan-mckinley-ireland",
+   "name": "Morgan McKinley Ireland",
+   "region": "أيرلندا / دولي",
+   "kind": "توظيف / شركة استقطاب",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: نظام الشركة",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "mustakbil-com",
+   "name": "Mustakbil.com",
+   "region": "باكستان",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "myfuturejobs",
+   "name": "MYFutureJobs",
+   "region": "ماليزيا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة رسمية تابعة لـ PERKESO",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "myjobmag-kenya",
+   "name": "MyJobMag Kenya",
+   "region": "كينيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "myjobmag-nigeria",
+   "name": "MyJobMag Nigeria",
+   "region": "نيجيريا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "mynavi-tenshoku",
+   "name": "Mynavi Tenshoku",
+   "region": "اليابان",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "nafis",
+   "name": "Nafis",
+   "region": "الإمارات",
+   "kind": "منصة توظيف ودعم للكوادر الوطنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "منصة حكومية/وطنية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "naijahotjobs",
+   "name": "NaijaHotJobs",
+   "region": "نيجيريا",
+   "kind": "وظيف ومجتمع إعلانات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات وروابط جهات التوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "national-career-service-ncs",
+   "name": "National Career Service (NCS)",
+   "region": "الهند",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "خدمات حكومية؛ الوصول البرمجي يحتاج تحققًا",
+    "ats": "بوابة رسمية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "national-job-portal-njp",
+   "name": "National Job Portal (NJP)",
+   "region": "باكستان",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "nationale-vacaturebank",
+   "name": "Nationale Vacaturebank",
+   "region": "هولندا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "naukri-com",
+   "name": "Naukri.com",
+   "region": "الهند",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "لا توجد واجهة عامة مؤكدة",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (للوظائف الدولية فقط)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "naukrigulf",
+   "name": "Naukrigulf",
+   "region": "الإمارات/الخليج",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "403 (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "naukrigulf-saudi-arabia",
+   "name": "Naukrigulf Saudi Arabia",
+   "region": "السعودية/الخليج",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "neom-careers",
+   "name": "NEOM Careers",
+   "region": "السعودية/دولي",
+   "kind": "صفحة توظيف شركة ومشروعات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "نظام توظيف الشركة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة (بحسب شروط الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "ngcareers",
+   "name": "NGCareers",
+   "region": "نيجيريا",
+   "kind": "وظيف + ملفات شركات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "nhs-jobs",
+   "name": "NHS Jobs",
+   "region": "بريطانيا",
+   "kind": "توظيف حكومي / صحي",
+   "access": {
+    "api_rss": "غير معلن كواجهة عامة للسحب؛ ATS: بوابة NHS",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا للمتقدمين المؤهلين دوليًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "no-fluff-jobs",
+   "name": "No Fluff Jobs",
+   "region": "بولندا/أوروبا",
+   "kind": "وظيف متخصص في IT والتكنولوجيا",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "novojob",
+   "name": "Novojob",
+   "region": "الجزائر/شمال أفريقيا",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "nurse-com-jobs",
+   "name": "Nurse.com Jobs",
+   "region": "أمريكا / دولي",
+   "kind": "توظيف متخصص",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط جهات التوظيف",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "occmundial",
+   "name": "OCCMundial",
+   "region": "المكسيك",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "oferty-praca-gov-pl",
+   "name": "oferty.praca.gov.pl",
+   "region": "بولندا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة مكاتب العمل الحكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "offentliga-jobb",
+   "name": "Offentliga Jobb",
+   "region": "السويد",
+   "kind": "وظيف حكومي وقطاع عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "جهات حكومية وبلديات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "oilandgasjobsearch",
+   "name": "OilandGasJobSearch",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف متخصص",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: صفحات شركات الطاقة",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "olx-praca",
+   "name": "OLX Praca",
+   "region": "بولندا",
+   "kind": "إعلانات وظائف عامة ومحلية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "onlinejobs-ph",
+   "name": "OnlineJobs.ph",
+   "region": "الفلبين",
+   "kind": "وظيف متخصص في العمل عن بُعد والتوظيف الدولي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (قد تظهر فرصًا تقبل عاملين من دول أخرى، ويجب التحقق من كل إعلان)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "opensooq-jobs-jordan",
+   "name": "OpenSooq Jobs Jordan",
+   "region": "الأردن",
+   "kind": "إعلانات وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "optioncarriere-tunisie",
+   "name": "Optioncarriere Tunisie",
+   "region": "تونس/دولي",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "ouedkniss-emploi",
+   "name": "Ouedkniss Emploi",
+   "region": "الجزائر",
+   "kind": "إعلانات وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "overseas-employment-corporation-oec",
+   "name": "Overseas Employment Corporation (OEC)",
+   "region": "باكستان",
+   "kind": "توظيف رسمي للعمل بالخارج",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (وظائف خارج باكستان، لكن ليس بالضرورة داخل مصر)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "paperpk",
+   "name": "PaperPk",
+   "region": "باكستان",
+   "kind": "إعلانات وظائف، خصوصًا الوظائف الحكومية والصحف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع إعلانات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "peoplenjob",
+   "name": "PeoplenJob",
+   "region": "كوريا الجنوبية",
+   "kind": "وظيف متخصص في الشركات الأجنبية والوظائف الدولية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (بحسب موقع الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "philjobnet",
+   "name": "PhilJobNet",
+   "region": "الفلبين",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة وزارة العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "platsbanken-arbetsf-rmedlingen",
+   "name": "Platsbanken – Arbetsförmedlingen",
+   "region": "السويد",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "توجد بيانات وخدمات رسمية مرتبطة بسوق العمل؛ يلزم فحص شروط الاستخدام",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "pnet",
+   "name": "PNet",
+   "region": "جنوب أفريقيا",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "portal-empleo",
+   "name": "Portal Empleo",
+   "region": "الأرجنتين",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "praca-pl",
+   "name": "Praca.pl",
+   "region": "بولندا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "practicelink",
+   "name": "PracticeLink",
+   "region": "أمريكا",
+   "kind": "توظيف طبي / أطباء",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابات المؤسسات الطبية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "pracuj-pl",
+   "name": "Pracuj.pl",
+   "region": "بولندا",
+   "kind": "وظيف عام ومتخصص",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "primerempleo",
+   "name": "Primerempleo",
+   "region": "إسبانيا",
+   "kind": "وظيف للخريجين وأول وظيفة والتدريب",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "profilculture",
+   "name": "ProfilCulture",
+   "region": "فرنسا",
+   "kind": "وظيف متخصص في الثقافة والفنون والإعلام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات المؤسسات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "programathor",
+   "name": "Programathor",
+   "region": "البرازيل",
+   "kind": "وظيف متخصص في البرمجة والتقنية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "public-service-commission-kenya",
+   "name": "Public Service Commission Kenya",
+   "region": "كينيا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "publicjobs-ie",
+   "name": "PublicJobs.ie",
+   "region": "أيرلندا",
+   "kind": "توظيف حكومي / قطاع عام",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابة حكومية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "qureos",
+   "name": "Qureos",
+   "region": "MENA",
+   "kind": "وظيف + مطابقة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد",
+   "status": "unverified",
+   "reason": "200 لكن محتاج فحص متصفح قبل الاعتماد (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "recruitireland-com",
+   "name": "RecruitIreland.com",
+   "region": "أيرلندا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير متحقق؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "recruitment-junction-kenya",
+   "name": "Recruitment Junction Kenya",
+   "region": "كينيا",
+   "kind": "وظيف وخدمات توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات جهات التوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "red-sea-global-careers",
+   "name": "Red Sea Global Careers",
+   "region": "السعودية/دولي",
+   "kind": "صفحة توظيف شركة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "نظام توظيف الشركة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة (بحسب شروط الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "reed",
+   "name": "Reed",
+   "region": "بريطانيا",
+   "kind": "توظيف / محرك وظائف",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "rekrute",
+   "name": "ReKrute",
+   "region": "المغرب/شمال أفريقيا",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "ricebowl",
+   "name": "Ricebowl",
+   "region": "ماليزيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "rikunabi-next",
+   "name": "Rikunabi NEXT",
+   "region": "اليابان",
+   "kind": "وظيف للمهنيين وأصحاب الخبرة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "rocketjobs-pl",
+   "name": "RocketJobs.pl",
+   "region": "بولندا",
+   "kind": "وظيف متخصص في التسويق والمبيعات والإدارة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "rocketpunch",
+   "name": "RocketPunch",
+   "region": "كوريا الجنوبية",
+   "kind": "شبكة مهنية + وظائف الشركات الناشئة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات الناشئة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "rozee-pk",
+   "name": "Rozee.pk",
+   "region": "باكستان",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "sa-youth",
+   "name": "SA Youth",
+   "region": "جنوب أفريقيا",
+   "kind": "وظيف وفرص للشباب",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "بوابة فرص وبرامج توظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "sabbar",
+   "name": "Sabbar",
+   "region": "السعودية",
+   "kind": "وظيف للوظائف التشغيلية والمرنة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "saramin",
+   "name": "Saramin",
+   "region": "كوريا الجنوبية",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "saudi-aramco-careers",
+   "name": "Saudi Aramco Careers",
+   "region": "السعودية/دولي",
+   "kind": "صفحة توظيف شركة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "نظام توظيف الشركة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة (بحسب شروط الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "secretcv",
+   "name": "Secretcv",
+   "region": "تركيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "securityclearedjobs",
+   "name": "SecurityClearedJobs",
+   "region": "بريطانيا",
+   "kind": "توظيف متخصص للوظائف التي تتطلب تصاريح أمنية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "seek-australia",
+   "name": "SEEK Australia",
+   "region": "أستراليا",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "توجد خدمات وشراكات بيانات؛ لا أفترض وجود API عام مفتوح",
+    "ats": "صفحات الشركات وتكاملات التوظيف",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "servicio-nacional-de-empleo-sne",
+   "name": "Servicio Nacional de Empleo (SNE)",
+   "region": "المكسيك",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "shaghalni",
+   "name": "Shaghalni",
+   "region": "مصر",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "shine-com",
+   "name": "Shine.com",
+   "region": "الهند",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "snagajob",
+   "name": "Snagajob",
+   "region": "أمريكا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: تكاملات أصحاب العمل",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "src",
+   "name": "بوابة الوظائف الحكومية – الجهاز المركزي للتنظيم والإدارة",
+   "region": "مصر",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "stagemarkt",
+   "name": "Stagemarkt",
+   "region": "هولندا",
+   "kind": "منصة تدريب مهني وفرص تعليم عملي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "جهات التدريب والشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "staufenbiel",
+   "name": "Staufenbiel",
+   "region": "ألمانيا",
+   "kind": "وظائف للخريجين والطلاب",
+   "access": {
+    "api_rss": "غير متحقق",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "stellenanzeigen-de",
+   "name": "stellenanzeigen.de",
+   "region": "ألمانيا",
+   "kind": "وظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "stepstone-germany",
+   "name": "StepStone Germany",
+   "region": "ألمانيا",
+   "kind": "وظيف",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: صفحات الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (وظائف دولية/Remote فقط)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "stepstone-sweden",
+   "name": "StepStone Sweden",
+   "region": "السويد",
+   "kind": "وظيف عام ومتخصص",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "studentjob-spain",
+   "name": "StudentJob Spain",
+   "region": "إسبانيا/أوروبا",
+   "kind": "وظيف وتدريب للطلاب",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الفرص الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "subito-lavoro",
+   "name": "Subito Lavoro",
+   "region": "إيطاليا",
+   "kind": "إعلانات وفرص عمل محلية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "talenteca",
+   "name": "Talenteca",
+   "region": "المكسيك",
+   "kind": "وظيف عام + أدوات توظيف للشركات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "أدوات إدارة مرشحين",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "talentegg",
+   "name": "TalentEgg",
+   "region": "كندا",
+   "kind": "توظيف / تدريب وحديثي التخرج",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "tanitjobs",
+   "name": "Tanitjobs",
+   "region": "تونس",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "tanqeeb-egypt",
+   "name": "Tanqeeb Egypt",
+   "region": "مصر",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "verified",
+   "reason": "search endpoint شغال وفيه نوع الوظيفة والمستوى",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "taqat",
+   "name": "Taqat",
+   "region": "السعودية",
+   "kind": "وظيف وخدمات توظيف",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "منصة وطنية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "tecnoempleo",
+   "name": "Tecnoempleo",
+   "region": "إسبانيا",
+   "kind": "وظيف متخصص في IT والاتصالات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (لو الوظيفة دولية أو Remote)",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "404 (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "tes-jobs",
+   "name": "TES Jobs",
+   "region": "بريطانيا / دولي",
+   "kind": "توظيف متخصص في التعليم",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابات المدارس",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "the-hub",
+   "name": "The Hub",
+   "region": "السويد/أوروبا",
+   "kind": "وظيف متخصص في الشركات الناشئة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات الناشئة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب بلد الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "theprotocol-it",
+   "name": "theprotocol.it",
+   "region": "بولندا",
+   "kind": "وظيف متخصص في IT",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "ticjob-es",
+   "name": "Ticjob.es",
+   "region": "إسبانيا",
+   "kind": "وظيف متخصص في IT والتكنولوجيا",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "timesjobs",
+   "name": "TimesJobs",
+   "region": "الهند",
+   "kind": "وظيف عام ومتخصص",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "topcv",
+   "name": "TopCV",
+   "region": "فيتنام",
+   "kind": "وظيف + أدوات مهنية وسير ذاتية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "topdev",
+   "name": "TopDev",
+   "region": "فيتنام",
+   "kind": "وظيف متخصص في التقنية والمطورين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "toplanguagejobs",
+   "name": "TopLanguageJobs",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف متخصص للغات",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "toptalent-co",
+   "name": "Toptalent.co",
+   "region": "تركيا",
+   "kind": "شبكة مهنية + فرص للخريجين والمواهب",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "totaljobs",
+   "name": "Totaljobs",
+   "region": "بريطانيا",
+   "kind": "توظيف",
+   "access": {
+    "api_rss": "غير معلن للعامة؛ ATS: روابط الشركات",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أحيانًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "townwork",
+   "name": "TownWork",
+   "region": "اليابان",
+   "kind": "وظيف محلي ودوام جزئي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "trabajos-com",
+   "name": "Trabajos.com",
+   "region": "إسبانيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "trabalha-brasil",
+   "name": "Trabalha Brasil",
+   "region": "البرازيل",
+   "kind": "وظيف عام ومحلي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "trampos-co",
+   "name": "Trampos.co",
+   "region": "البرازيل",
+   "kind": "وظيف متخصص في التسويق والإبداع والتكنولوجيا",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف عن بُعد)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "trovolavoro",
+   "name": "Trovolavoro",
+   "region": "إيطاليا",
+   "kind": "وظيف عام ومتخصص",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "tunisie-travail",
+   "name": "Tunisie Travail",
+   "region": "تونس",
+   "kind": "وظيف وإعلانات توظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "turijobs",
+   "name": "Turijobs",
+   "region": "إسبانيا/دولي",
+   "kind": "وظيف متخصص في السياحة والضيافة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الفنادق والشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (قطاع السياحة الدولي)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "universia-empleo-m-xico",
+   "name": "Universia Empleo México",
+   "region": "المكسيك/أمريكا اللاتينية",
+   "kind": "وظيف وتدريب للطلاب والخريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات والجامعات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الفرص الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "usajobs",
+   "name": "USAJOBS",
+   "region": "أمريكا",
+   "kind": "توظيف حكومي",
+   "access": {
+    "api_rss": "API رسمي",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ غالبًا؛ الوظائف الفيدرالية تشترط الأهلية",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "vacantes-com",
+   "name": "Vacantes.com",
+   "region": "أمريكا اللاتينية",
+   "kind": "وظيف متخصص في العمل عن بُعد والفرص الدولية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "روابط التقديم لدى أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (مع ضرورة التحقق من أهلية الدولة لكل وظيفة)",
+   "trust_listed": "محتمل.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "vagas-com-br",
+   "name": "Vagas.com.br",
+   "region": "البرازيل",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف وإدارة مرشحين",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "vieclam24h",
+   "name": "Vieclam24h",
+   "region": "فيتنام",
+   "kind": "وظيف عام ومحلي",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "vietnamworks",
+   "name": "VietnamWorks",
+   "region": "فيتنام",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "wadhefa",
+   "name": "Wadhefa",
+   "region": "السعودية",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "إعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "wanted",
+   "name": "Wanted",
+   "region": "كوريا الجنوبية/آسيا",
+   "kind": "شبكة مهنية + توظيف تقني ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب الوظائف الدولية)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "wantedly",
+   "name": "Wantedly",
+   "region": "اليابان/آسيا",
+   "kind": "شبكة مهنية + وظائف الشركات الناشئة",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب نطاق الشركة والوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "we-work-remotely",
+   "name": "We Work Remotely",
+   "region": "عالمي/ريموت",
+   "kind": "وظائف ريموت",
+   "access": {
+    "api_rss": "RSS",
+    "ats": "",
+    "method": "rss"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد",
+   "status": "verified",
+   "reason": "RSS رجع 200 و100 عنصر (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "welcome-to-the-jungle",
+   "name": "Welcome to the Jungle",
+   "region": "فرنسا/أوروبا",
+   "kind": "وظيف + ملفات شركات",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب موقع الوظيفة)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "wellfound",
+   "name": "Wellfound",
+   "region": "أمريكا / عالمي",
+   "kind": "توظيف / شبكة مهنية",
+   "access": {
+    "api_rss": "غير مؤكد للعامة؛ ATS: صفحات الشركات الناشئة",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "أيوة، حسب أهلية الوظيفة",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "welovedevs",
+   "name": "WeLoveDevs",
+   "region": "فرنسا",
+   "kind": "شبكة مهنية + وظيف للمطورين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (إذا كانت الوظيفة Remote دولية)",
+   "trust_listed": "مؤكد.",
+   "status": "blocked",
+   "reason": "404 (تحقق 14 ديسمبر)",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "werk-nl",
+   "name": "Werk.nl",
+   "region": "هولندا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير معلن للعامة بصورة مؤكدة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "werkzoeken-nl",
+   "name": "Werkzoeken.nl",
+   "region": "هولندا",
+   "kind": "محرك بحث وتجميع وظائف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "تجميع من مصادر متعددة",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب المصادر)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "workabroad-ph",
+   "name": "WorkAbroad.ph",
+   "region": "الفلبين",
+   "kind": "وظيف متخصص في فرص العمل بالخارج",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "وكالات توظيف مرخصة وإعلانات أصحاب العمل",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا (حسب وجهة الوظيفة وشروطها)",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "workbc",
+   "name": "WorkBC",
+   "region": "كولومبيا البريطانية، كندا",
+   "kind": "توظيف حكومي / خدمات مهنية",
+   "access": {
+    "api_rss": "غير معلن؛ ATS: بوابة سوق العمل الإقليمية",
+    "ats": "",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "workforce-australia",
+   "name": "Workforce Australia",
+   "region": "أستراليا",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "خدمات حكومية؛ يلزم التحقق من شروط الوصول",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "workindia",
+   "name": "WorkIndia",
+   "region": "الهند",
+   "kind": "وظيف للوظائف المحلية والتشغيلية",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "توظيف مباشر",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "worknet",
+   "name": "WorkNet",
+   "region": "كوريا الجنوبية",
+   "kind": "وظيف حكومي",
+   "access": {
+    "api_rss": "غير متحقق للعامة",
+    "ats": "بوابة حكومية",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "wuzzuf",
+   "name": "WUZZUF",
+   "region": "مصر",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "browser"
+   },
+   "egypt_jobs": "أيوة",
+   "trust_listed": "مؤكد.",
+   "status": "verified",
+   "reason": "قرأنا صفحات البحث فعليًا من متصفح حقيقي؛ السيرفر بيرجع 403",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "source_id": "xing-jobs",
+   "name": "XING Jobs",
+   "region": "ألمانيا/DACH",
+   "kind": "شبكة مهنية + وظيف",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "غالبًا",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "yenibiri",
+   "name": "Yenibiriş",
+   "region": "تركيا",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "youngcapital",
+   "name": "YoungCapital",
+   "region": "هولندا",
+   "kind": "وظيف وتدريب وفرص للخريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "youthall",
+   "name": "Youthall",
+   "region": "تركيا",
+   "kind": "وظيف وتدريب وفرص للخريجين",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "zhaopin",
+   "name": "智联招聘 (Zhaopin)",
+   "region": "الصين",
+   "kind": "وظيف عام",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  },
+  {
+   "source_id": "zonajobs",
+   "name": "ZonaJobs",
+   "region": "الأرجنتين",
+   "kind": "وظيف عام ومهني",
+   "access": {
+    "api_rss": "غير معلن",
+    "ats": "صفحات الشركات",
+    "method": "unknown"
+   },
+   "egypt_jobs": "لأ",
+   "trust_listed": "مؤكد.",
+   "status": "unverified",
+   "reason": "من القايمة، لسه ما اتحققناش منه بنفسنا",
+   "last_checked": null
+  }
+ ]
+}
