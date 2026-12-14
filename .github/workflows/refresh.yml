@@ -183,6 +183,8 @@ jobs:
           print("payload OK:", p["generated_at"], len(p["jobs"]), "jobs")
           PY
           rm -f "$MARKER"
+      - name: Quality gate (blocks duplicates, oversize, empty company)
+        run: python3 pipeline/quality_gate.py "pipeline/data-release/${SITE_SLUG}.json"
       - name: Publish verified JSON + state + report to data branch
         run: |
           DATA="pipeline/data-release/${SITE_SLUG}.json"
