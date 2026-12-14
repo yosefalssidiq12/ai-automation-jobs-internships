@@ -1,14 +1,16 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T17:36:05.745813+00:00",
+  "run_at": "2026-12-14T18:01:35.100505+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 144,
     "himalayas_guid_check": 227,
-    "bounded_content_check": 4
+    "bounded_content_check": 9
   },
   "carried": [
     "ai-engineer-h-f-hubvisory-ai-engineer-h-f-lille-46960",
+    "praktikant-in-m-w-d-ai-automation-operations-1komma5-praktikantin-ai-automation-operations",
+    "principal-consultant-ai-data-transformation-all-genders-ray--principal-consultant-ai-data-",
     "senior-sales-engineer-automation-lse-f59f627b",
     "senior-qa-automation-performance-engineer-web-mobile-load-oy-184df46f",
     "senior-manager-data-science-nalp-visa-84a1a9f0",
@@ -19,6 +21,7 @@
     "outbound-sales-specialist-ai-startup-confidential-f413ec23",
     "midlevel-qc-engineer-performance-automation-testing-experien-60796521",
     "middle-data-scientist-vertex-technologies-d75b2a35",
+    "junior-ai-automation-specialist-the-job-portal-e4b964b0",
     "investment-analyst-fundamental-research-ai-blue-ventures-7f3496ba",
     "generative-ai-engineer-etisalat-egypt-66307ff9",
     "full-stack-developer-ai-automation-specialist-confidential-8a14699c",
@@ -29,6 +32,9 @@
     "content-creator-and-ai-not-stated-3e026905",
     "automation-software-tester-etisalat-egypt-750b3be7",
     "automation-engineer-automated-warehouse-wms-alex-apparels-fo-2e85e762",
+    "automation-anywhere-rpa-developer-dxc-technology-bf1afd76",
+    "ai-workflow-automation-specialist-projectgrowth-51276158",
+    "ai-systems-automation-engineer-projectgrowth-dec33c1f",
     "ai-researcher-and-analyst-cyprometal-cdc1d76b",
     "ai-engineer-brainsstem-for-training-and-development-370dc973",
     "ai-creative-designer-video-editor-qeema-be667060",
@@ -51,11 +57,13 @@
     "technical-support-engineer-industrial-automation-electro-pow-a529ebd6",
     "purchasing-officer-industrial-electrical-spare-parts-automat-497f8b3c",
     "local-purchasing-engineer-electrical-automation-electro-powe-8f48f768",
+    "ai-engineering-data-science-lead-ai-ventures-f8674769",
     "ai-data-annotator-remote-vantrel-51b547b1",
     "ai-search-engineer-searchapi-fd998dc4",
     "ai-loop-engineer-searchapi-2a6ebe10",
     "senior-ai-llm-engineer-python-remote-kake-5f9e7685",
     "senior-ai-engineer-avenga-b3f11e22",
+    "ui-automation-engineer-with-python-and-networking-codilime-a2ce2ed5",
     "staff-data-scientist-teradata-a86c4384",
     "senior-software-engineer-python-ai-vois-vodafone-d90e7673",
     "senior-ai-engineer-senior-machine-learning-engineer-arrow-el-37ee0672",
@@ -68,11 +76,18 @@
     "deloitte-innovation-hub-i-ai-ml-engineering-senior-tech-lead-ed687eea",
     "executive-process-automation-engineer-advanced-control-syste-25af5ab3",
     "deloitte-innovation-hub-i-ai-ml-engineering-tech-lead-cairo--20cde84b",
+    "social-media-manager-and-designer-with-experience-in-ai-tool-82307abb",
+    "junior-analyst-ai-assisted-reporting-office-of-innovative-le-c37015ba",
+    "automation-sales-engineer-entech-2c1b0498",
+    "test-automation-ai-tools-engineer-brightskies-software-solut-807782ae",
     "data-scientist-capgemini-54f3a3a0",
+    "lead-ai-analytics-solution-architect-rfp-ssc-hr-solutions-3e2556d2",
     "data-scientist-coca-cola-hbc-91edf2f9",
+    "test-automation-ai-tools-engineer-brightskies-1dad883a",
     "senior-automation-qa-engineer-vertex-technologies-945dd194",
     "senior-ai-engineer-areeb-technology-4400d8c2",
     "middle-automation-qa-engineer-vertex-technologies-14a532a0",
+    "intelligent-automation-specialist-client-of-advansys-esc-91c683e9",
     "full-stack-ai-developer-sustainable-transformation-trading-c-21938925",
     "embedded-systems-ai-instructor-mica-bb344945",
     "data-science-team-leader-gb-corp-5ac01f48",
@@ -84,6 +99,7 @@
     "senior-mlops-ai-infrastructure-engineer-voom-prop-tech-3ad5e092",
     "mlops-platform-engineer-llm-serving-model-routing-sdg-group--2b383105",
     "ai-video-creator-oya-31de7be0",
+    "ai-reels-production-specialist-reelsaty-2dbde7d7",
     "ai-llm-engineer-agentic-orchestration-langgraph-sdg-group-mi-c8d6e9dd",
     "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
     "senior-data-science-ai-engineer-nawy-446f0410",
@@ -93,6 +109,7 @@
     "senior-full-stack-software-engineer-net-react-next-js-ai-ass-73971b4c",
     "senior-ai-software-engineer-leoni-egypt-9c514997",
     "senior-data-scientist-klivvr-7408e4da",
+    "senior-chatbot-developer-systems-limited-egypt-0573b06d",
     "agentic-ai-engineer-mondia-8d331138",
     "senior-ai-and-machine-learning-engineer-intella-a3bc2666",
     "data-science-lead-credit-risk-ai-automation-blnk-7a1fe8e1",
@@ -277,10 +294,10 @@
   "collection_warnings": [],
   "prev_jobicy_status_checked": 60,
   "counts": {
-    "publishable": 495,
-    "prev": 480,
-    "fresh": 375,
-    "carried": 105,
+    "publishable": 504,
+    "prev": 495,
+    "fresh": 380,
+    "carried": 122,
     "archived": 0,
     "excluded": 39
   },
@@ -290,7 +307,7 @@
       "fresh_success": 335
     },
     "arbeitnow": {
-      "eligible": 148,
+      "eligible": 156,
       "fresh_success": 22
     }
   },
@@ -311,7 +328,7 @@
     "source_counts": {
       "jobicy": 1377,
       "himalayas": 695,
-      "arbeitnow": 833
+      "arbeitnow": 862
     }
   },
   "build_sha256_16": null,
@@ -329,16 +346,17 @@
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 174,
-    "folded": 15,
-    "skipped_duplicate": 102,
+    "seed_rows": 181,
+    "folded": 2,
+    "skipped_duplicate": 117,
     "skipped_invalid": 0,
     "site": "ai",
     "source_counts": {
-      "Tanqeeb": 15
+      "لينكدإن": 1,
+      "فاوند إت الخليج": 1
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 57
+    "skipped_irrelevant": 62
   }
 }
