@@ -1,10 +1,10 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T20:23:24.065293+00:00",
+  "run_at": "2026-12-14T21:19:01.974202+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 142,
-    "himalayas_guid_check": 225,
+    "jobicy_status_endpoint": 123,
+    "himalayas_guid_check": 227,
     "bounded_content_check": 8
   },
   "carried": [
@@ -23,6 +23,7 @@
     "senior-automation-engineer-target-engineering-3e1756bc",
     "senior-ai-ml-engineer-gb-corp-b38db727",
     "senior-ai-engineer-techsa-33d0e2d0",
+    "senior-ai-assisted-devops-engineer-improvado-https://himalayas.app/companies/improvado/job-f64c64",
     "outbound-sales-specialist-ai-startup-confidential-f413ec23",
     "midlevel-qc-engineer-performance-automation-testing-experien-60796521",
     "middle-data-scientist-vertex-technologies-d75b2a35",
@@ -53,12 +54,10 @@
     "ai-agents-automation-not-stated-bbaa519d",
     "staff-finops-engineer-infrastructure-ai-censys-https://himalayas.app/companies/censys/jobs",
     "ai-data-trainee-smart-technology-solutions-39af21e9",
-    "senior-ai-engineer-ensemble-health-partners-https://himalayas.app/companies/ensemble-healt",
     "senior-ai-native-full-stack-engineer-vertex-technologies-f54b9358",
+    "rpa-architect-with-google-cloud-ai-agent-remote-menlo-park-c-https://himalayas.app/compani",
     "middle-data-analyst-tabby-e8a93600",
-    "director-gtm-automation-ai-effectiveness-aledade-https://himalayas.app/companies/aledade/j",
     "data-engineer-coca-cola-hbc-7369f90f",
-    "ai-engineer-beon-tech-https://himalayas.app/companies/beon-tech/jobs/ai-engineer",
     "generative-ai-engineer-systems-limited-egypt-04ff6a25",
     "data-analyst-investment-company-for-dairy-products-867ae08e",
     "business-development-manager-ai-cloud-software-r-d-engineer--8c4a84b9",
@@ -69,7 +68,6 @@
     "senior-data-analyst-money-fellows-4d143d70",
     "senior-ai-engineer-applied-scientist-ai-driven-eda-optimizat-bb2c7c34",
     "data-scientist-ii-quantumblack-quantumblack-ai-by-mckinsey-74a1f70b",
-    "cx-agentic-forward-deployed-engineer-veryon-https://himalayas.app/companies/veryon/jobs/cx",
     "ai-engineer-ai-engineer-be147834",
     "senior-data-scientist-i-quantumblack-quantumblack-ai-by-mcki-bb75a26a",
     "lead-data-science-raya-holding-for-financial-investments-950324f9",
@@ -135,7 +133,53 @@
     "nawy-22028173",
     "mlops-etisalat-egypt-8dc47058",
     "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
-    "senior-data-science-ai-engineer-nawy-446f0410"
+    "senior-data-science-ai-engineer-nawy-446f0410",
+    "senior-ai-engineer-thndr-321fcee3",
+    "home-automation-installation-engineer-sphere-smart-solutions-f2ccf5e4",
+    "senior-presales-consultant-software-ai-e-vas-telecome-310fafa0",
+    "senior-full-stack-software-engineer-net-react-next-js-ai-ass-73971b4c",
+    "senior-ai-software-engineer-leoni-egypt-9c514997",
+    "senior-data-scientist-klivvr-7408e4da",
+    "senior-chatbot-developer-systems-limited-egypt-0573b06d",
+    "agentic-ai-engineer-mondia-8d331138",
+    "data-engineer-business-intelligence-ibm-fb1bd1a4",
+    "argaam-investments-c2505bcd",
+    "project-sceptrum-multilingual-ai-coding-evaluation-specialis-a00733e2",
+    "data-analytics-intern-owlera-306b5278",
+    "senior-computer-vision-engineer-ekyc-ml-systems-blnk-f32813d4",
+    "senior-ai-and-machine-learning-engineer-intella-a3bc2666",
+    "data-science-lead-credit-risk-ai-automation-blnk-7a1fe8e1",
+    "ai-engineer-paxerahealth-e6a5a31e",
+    "nawy-06b49447",
+    "ai-engineer-lamdax-8ab81b8a",
+    "senior-agentic-ai-engineer-mondia-c2903291",
+    "aspire-jordan-a9d3e599",
+    "infinity-clinic-pharma-6d3fe6c6",
+    "quik-hire-staffing-e3f5f0a0",
+    "fp-a-ispeedtolead-e366fd53",
+    "ai-team-lead-blackstone-eit-3f852896",
+    "eaton-6092d145",
+    "data-scientist-algodriven-604f5cdf",
+    "senior-gen-ai-agentic-ai-full-stack-capgemini-a0cf5fa5",
+    "lead-ai-engineer-nawy-b6a88450",
+    "ai-engineer-utopia-e09b1764",
+    "ai-engineer-arabic-ai-7c786cfa",
+    "machine-learning-engineer-sponsor-us-h1b-meriti-inc-250b8d1f",
+    "software-developer-gen-ai-solutions-henkel-e64cb94e",
+    "senior-product-manager-machine-learning-yassir-27534b27",
+    "mlops-machine-learning-operations-tech-lead-henkel-2c1ffe4e",
+    "data-science-tech-lead-henkel-76b391e4",
+    "ai-engineer-henkel-8c76c7d0",
+    "ai-product-engineer-full-stack-backend-oriented-smeetz-5f6d91fa",
+    "machine-learning-engineer-human-ai-interaction-xenonstack-mo-0f9fe2a5",
+    "senior-data-scientist-ai-ml-engineer-capgemini-6bd3a459",
+    "ai-engineer-ihorizons-546d4ee4",
+    "monks-3ea0ef08",
+    "gs1-egypt-54a30bba",
+    "data-analyst-dubizzle-egypt-e4072bb0",
+    "mid-senior-data-engineer-yassir-9084ea16",
+    "senior-data-engineer-bosta-84f617d0",
+    "ai-trainers-network-arabic-weloglobal-56c007d3"
   ],
   "archived": [],
   "excluded": [
@@ -196,6 +240,10 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "assistant-manager-ai-digital-shopping-sephora-https://himalayas.app/companies/sephora/jobs",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-detection-and-deception-engineer-applied-ai-intellige-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -213,10 +261,6 @@
     },
     {
       "id": "vp-ai-transformation-life360-https://himalayas.app/companies/life360/jobs/vp-ai-transforma",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "sales-marketing-with-ai-experience-elevate-calls-inc-https://himalayas.app/companies/eleva",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -268,6 +312,10 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "sales-marketing-with-ai-experience-elevate-calls-inc-https://himalayas.app/companies/eleva",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "consultant-finance-ai-automation-analytics-syscort-mena-fzco-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -294,19 +342,19 @@
   ],
   "errors": [],
   "collection_warnings": [],
-  "prev_jobicy_status_checked": 58,
+  "prev_jobicy_status_checked": 39,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 375,
-    "carried": 128,
+    "fresh": 358,
+    "carried": 172,
     "archived": 0,
-    "excluded": 38,
-    "trimmed_by_total_cap": 49
+    "excluded": 39,
+    "trimmed_by_total_cap": 57
   },
   "fresh_verified_by_source": {
     "himalayas": {
-      "eligible": 333,
+      "eligible": 334,
       "fresh_success": 333
     },
     "arbeitnow": {
@@ -331,7 +379,7 @@
     "source_counts": {
       "jobicy": 1377,
       "himalayas": 690,
-      "arbeitnow": 859
+      "arbeitnow": 861
     }
   },
   "build_sha256_16": null,
@@ -349,22 +397,17 @@
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 202,
-    "folded": 46,
-    "skipped_duplicate": 119,
+    "seed_rows": 257,
+    "folded": 27,
+    "skipped_duplicate": 163,
     "skipped_invalid": 0,
     "site": "ai",
     "source_counts": {
-      "Wuzzuf": 3,
-      "LinkedIn": 24,
-      "Tanqeeb": 2,
-      "لينكدإن": 7,
-      "Naukri Gulf": 4,
-      "وظف.كوم": 1,
-      "Lever": 5
+      "Tanqeeb": 10,
+      "LinkedIn": 17
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 37
+    "skipped_irrelevant": 67
   }
 }
