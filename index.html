@@ -317,7 +317,7 @@ details.archive .job{opacity:1; transform:none; filter:saturate(.55)}
       <div class="selwrap"><label class="f-lbl" id="l-where" for="f-region">Where</label><select class="sel" id="f-region"></select></div>
       <div class="selwrap"><label class="f-lbl" id="l-type" for="f-type">Job type</label><select class="sel" id="f-type"></select></div>
       <div class="selwrap"><label class="f-lbl" id="l-place" for="f-place">Workplace</label><select class="sel" id="f-place"></select></div>
-      <div class="selwrap"><label class="f-lbl" id="l-sort" for="f-sort">Sort by</label><select class="sel" id="f-sort"></select></div>
+      <div class="selwrap"><label class="f-lbl" id="l-level" for="f-level">Level</label><select class="sel" id="f-level"></select></div><div class="selwrap"><label class="f-lbl" id="l-sort" for="f-sort">Sort by</label><select class="sel" id="f-sort"></select></div>
     </div>
     <div class="f-row">
       <div class="chips" id="f-list" style="margin-inline-start:auto"></div>
@@ -451,7 +451,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const stated = (v, t) => (v && v !== "Not stated") ? v : t.notStated;
 /* Arabic display labels for English source values (filter chips, card meta, eligibility). Values themselves stay English in data. */
-const VALS = { "Full-time":"دوام كامل", "Part-time":"دوام جزئي", "Contract":"عقد", "Internship":"تدريب", "Temporary":"مؤقت", "Volunteer":"تطوع", "Apprenticeship":"تلمذة مهنية", "Not stated":"غير محدد", "Remote":"عن بُعد", "Hybrid":"هجين", "Onsite":"من المقر", "Entry level":"مستوى مبتدئ", "Mid-Senior level":"متوسط-أول", "Associate":"مشارك", "Not Applicable":"غير منطبق", "Executive":"تنفيذي", "Director":"مدير", "Yes":"نعم", "No":"لا", "Unknown":"غير معروف", "See posting":"انظر الإعلان" };
+const VALS = { "Full-time":"دوام كامل", "Part-time":"دوام جزئي", "Contract":"عقد", "Internship":"تدريب", "Temporary":"مؤقت", "Volunteer":"تطوع", "Apprenticeship":"تلمذة مهنية", "Not stated":"غير محدد", "Level":"المستوى", "Junior":"مبتدئ", "Mid":"متوسط", "Senior":"خبير", "Lead":"قيادي", "Unknown":"غير محدد", "Remote":"عن بُعد", "Hybrid":"هجين", "Onsite":"من المقر", "Entry level":"مستوى مبتدئ", "Mid-Senior level":"متوسط-أول", "Associate":"مشارك", "Not Applicable":"غير منطبق", "Executive":"تنفيذي", "Director":"مدير", "Yes":"نعم", "No":"لا", "Unknown":"غير معروف", "See posting":"انظر الإعلان" };
 const tv = v => lang === "ar" ? (VALS[v] || v) : v;
 function platformOf(url){
   let h = ""; try { h = new URL(url).hostname.toLowerCase(); } catch(e){}
@@ -489,7 +489,7 @@ try {
 let lang = localStorage.getItem(LANGKEY) === "ar" ? "ar" : "en";
 let theme = localStorage.getItem(THEMEKEY);
 if (!["light","dark","graphite","navy"].includes(theme)) theme = "dark";
-let f = { q:"", region:"all", type:"all", place:"all", sort:"recent", list:"all" };
+let f = { q:"", region:"all", type:"all", place:"all", level:"all", sort:"recent", list:"all" };
 
 function applyTheme(){
   document.documentElement.dataset.theme = theme;
@@ -544,11 +544,27 @@ function matchQ(j, q){
   const h = hay(j);
   return ws.every(w => h.includes(w));
 }
+const LVLORD = ["Junior","Mid","Senior","Lead","Unknown"];
+function lvlOf(j){
+  const raw = (j.level || "").toString().toLowerCase();
+  if (raw) {
+    if (/lead|head|director|principal|chief|vp\b/.test(raw)) return "Lead";
+    if (/senior|sr\b/.test(raw)) return "Senior";
+    if (/junior|jr\b|entry|graduate|trainee|intern/.test(raw)) return "Junior";
+    if (/mid/.test(raw)) return "Mid";
+  }
+  const t = (j.title || "").toLowerCase();
+  if (/\b(lead|head of|director|principal|chief|vp)\b/.test(t)) return "Lead";
+  if (/\b(senior|sr\.?)\b/.test(t)) return "Senior";
+  if (/\b(junior|jr\.?|entry|graduate|trainee|intern|internship)\b/.test(t)) return "Junior";
+  return "Unknown";
+}
 function matchF(j){
   return matchQ(j, f.q) &&
     (f.region === "all" || j.region === f.region) &&
     (f.type === "all" || j.type === f.type) &&
-    (f.place === "all" || j.workplace === f.place);
+    (f.place === "all" || j.workplace === f.place) &&
+    (f.level === "all" || lvlOf(j) === f.level);
 }
 function visible(){
   let v = JOBS.filter(matchF);
@@ -602,6 +618,7 @@ function renderFilters(){
   fillSel($("f-region"), [["all", t.all, null]].concat(REGORD.filter(r => JOBS.some(j => j.region === r)).map(r => [r, t.regions[r] || r, countWith("region", r)])), f.region);
   fillSel($("f-type"), [["all", t.all, null]].concat(TYPORD.filter(x => JOBS.some(j => j.type === x)).map(x => [x, tv(x), countWith("type", x)])), f.type);
   fillSel($("f-place"), [["all", t.all, null]].concat(PLCORD.filter(x => JOBS.some(j => j.workplace === x)).map(x => [x, tv(x), countWith("place", x)])), f.place);
+  fillSel($("f-level"), [["all", t.all, null]].concat(LVLORD.filter(x => JOBS.some(j => lvlOf(j) === x)).map(x => [x, tv(x), countWith("level", x)])), f.level);
   fillSel($("f-sort"), ["recent","oldest","intern","comp"].map(k => [k, t.sorts[k], null]), f.sort);
   const li = $("f-list"); li.textContent = "";
   const counts = { saved:Object.keys(state.saved).length, applied:Object.keys(state.applied).length, hidden:Object.keys(state.hidden).length };
@@ -938,7 +955,7 @@ function init(){
   syncCompact();
   const tb = $("themebtn");
   tb.onclick = () => { const i = THEMES.findIndex(x => x[0] === theme); theme = THEMES[(i + 1) % THEMES.length][0]; applyTheme(); };
-  [["f-region","region"],["f-type","type"],["f-place","place"],["f-sort","sort"]].forEach(([id, dim]) => {
+  [["f-region","region"],["f-type","type"],["f-place","place"],["f-level","level"],["f-sort","sort"]].forEach(([id, dim]) => {
     $(id).onchange = e => { f[dim] = e.target.value; renderFilters(); render(); };
   });
   document.querySelectorAll("#langseg button").forEach(b => b.onclick = () => { lang = b.dataset.l; applyLang(); document.querySelectorAll("[data-n]").forEach(e => e.textContent = e.dataset.n); });
