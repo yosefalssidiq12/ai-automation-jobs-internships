@@ -1,6 +1,6 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T16:25:24.833093+00:00",
+  "run_at": "2026-12-14T17:11:27.413055+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 144,
@@ -213,7 +213,7 @@
   "collection_warnings": [],
   "prev_jobicy_status_checked": 60,
   "counts": {
-    "publishable": 416,
+    "publishable": 429,
     "prev": 416,
     "fresh": 375,
     "carried": 41,
@@ -226,8 +226,8 @@
       "fresh_success": 335
     },
     "arbeitnow": {
-      "eligible": 134,
-      "fresh_success": 17
+      "eligible": 154,
+      "fresh_success": 22
     }
   },
   "publication_gate": {
@@ -247,7 +247,7 @@
     "source_counts": {
       "jobicy": 1374,
       "himalayas": 695,
-      "arbeitnow": 810
+      "arbeitnow": 860
     }
   },
   "build_sha256_16": null,
@@ -263,16 +263,20 @@
     "unchecked": 0
   },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 44,
-    "folded": 0,
+    "seed_rows": 73,
+    "folded": 13,
     "skipped_duplicate": 39,
     "skipped_invalid": 0,
     "site": "ai",
-    "source_counts": {},
+    "source_counts": {
+      "Wuzzuf": 2,
+      "LinkedIn": 9,
+      "Forasna": 2
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 5
+    "skipped_irrelevant": 21
   }
 }
