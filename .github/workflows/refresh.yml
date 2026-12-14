@@ -155,6 +155,17 @@ jobs:
           PY
           fi
 
+      - name: Egypt seed fold (append browser-collected Egypt rows)
+        run: |
+          DATA="pipeline/data-release/${SITE_SLUG}.json"
+          if [ -f pipeline/egypt-seed.json ]; then
+            python3 pipeline/egypt_fold.py --site "${SITE_SLUG}" \
+              --data "$DATA" --report pipeline/refresh-report.json \
+              --date "$(date -u +%F)" || echo "::warning::egypt fold failed; base payload kept"
+          else
+            echo "no egypt seed present; egypt fold skipped"
+          fi
+
       - name: Verify publish-ready marker + payload
         run: |
           MARKER="pipeline/.publish-ready-${SITE_SLUG}"
