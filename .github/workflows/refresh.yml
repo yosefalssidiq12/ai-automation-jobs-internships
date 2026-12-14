@@ -205,7 +205,7 @@ jobs:
           HASHED="$DIR/${SITE_SLUG}-${HASH}.json"
           MANIFEST="$DIR/manifest-${SITE_SLUG}.json"
           cp "$DATA" "/tmp/data-worktree/$HASHED"
-          python3 - "$DATA" "$HASHED" "$MANIFEST" <<'PYMAN'
+          python3 - "$DATA" "/tmp/data-worktree/$HASHED" "/tmp/data-worktree/$MANIFEST" <<'PYMAN'
           import json, sys
           data_path, hashed_path, manifest_path = sys.argv[1:4]
           p = json.load(open(data_path, encoding="utf-8"))
