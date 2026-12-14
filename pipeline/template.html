@@ -358,6 +358,16 @@ const SITENAV = [
    DATA_URL / DATA_FALLBACK_URL come from the site config (owner/repo/key
    set in build.py SITES) — no new build placeholder was added. */
 const DATA_URL = SITE.data_url;
+/* Start the data request during HTML parse instead of after init(), and warm
+   the connection to the fallback host. Both are no-ops if the API is missing. */
+try{
+  const _pl = document.createElement("link");
+  _pl.rel = "preload"; _pl.as = "fetch"; _pl.href = DATA_URL; _pl.crossOrigin = "anonymous";
+  document.head.appendChild(_pl);
+  const _pc = document.createElement("link");
+  _pc.rel = "preconnect"; _pc.href = new URL(SITE.data_fallback_url).origin; _pc.crossOrigin = "anonymous";
+  document.head.appendChild(_pc);
+}catch(e){}
 const DATA_FALLBACK_URL = SITE.data_fallback_url;
 const DATA_CACHE_KEY = "ci-data-" + SITE.key + "-v1";
 const FETCH_TIMEOUT_MS = 10000;
@@ -783,12 +793,29 @@ function render(){
     const p = document.createElement("p"); p.textContent = eb; em.appendChild(p);
     g.appendChild(em);
   } else {
+    /* First screen paints immediately; the rest of the list is appended in an
+       idle slice so a 500-row payload never blocks the first card. */
+    const FIRST = 60;
+    const observe = () => {
+      if (io) io.disconnect();
+      io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin:"0px 0px -8% 0px", threshold:.05 });
+      g.querySelectorAll(".job").forEach((el, i) => { if (i < 12) el.style.transitionDelay = (i * 30) + "ms"; io.observe(el); });
+    };
     const frag = document.createDocumentFragment();
-    v.forEach((j, i) => frag.appendChild(card(j, i + 1)));
+    v.slice(0, FIRST).forEach((j, i) => frag.appendChild(card(j, i + 1)));
     g.appendChild(frag);
-    if (io) io.disconnect();
-    io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin:"0px 0px -8% 0px", threshold:.05 });
-    g.querySelectorAll(".job").forEach((el, i) => { if (i < 12) el.style.transitionDelay = (i * 30) + "ms"; io.observe(el); });
+    observe();
+    const rest = v.slice(FIRST);
+    if (rest.length){
+      const appendRest = () => {
+        if (!g.isConnected) return;
+        const f2 = document.createDocumentFragment();
+        rest.forEach((j, i) => f2.appendChild(card(j, i + FIRST + 1)));
+        g.appendChild(f2);
+        observe();
+      };
+      if (window.requestIdleCallback) requestIdleCallback(appendRest, { timeout: 250 }); else setTimeout(appendRest, 0);
+    }
   }
   const intern = JOBS.filter(j => j.type === "Internship").length;
   const countEl = $("count"); countEl.textContent = "";
@@ -824,26 +851,9 @@ function renderBreaks(){
   });
   const tot = document.createElement("span");
   tot.className = "bchip";
-  if(REL){
-  /* Every verification method that actually appears in the payload gets its own
-     honest label. Nothing is folded into another method, and a method with no
-     label shows its raw name rather than a vague "unknown". */
-  const VM_LABEL={
-    "jobicy_status_endpoint":["عبر نقطة الحالة الرسمية","status-endpoint"],
-    "bounded_content_check":["بفحص نص الإعلان آليًا","listing-checked"],
-    "browser_page_check":["بمراجعة متصفح يدوية","browser-reviewed"],
-    "board_listing_live":["بقراءة صفحة المصدر","source-page-read"],
-    "source_listing_check":["بفحص محتوى الإعلان","listing-content-checked"],
-    "himalayas_guid_check":["بالفحص الرسمي لإعلان Himalayas","himalayas-api-checked"]
-  };
+  if(REL){const ep=JOBS.filter(j=>j.verification_method==="jobicy_status_endpoint").length, hm=JOBS.filter(j=>j.verification_method==="himalayas_guid_check").length, bc=JOBS.filter(j=>j.verification_method==="bounded_content_check").length, br=JOBS.filter(j=>["browser_page_check","board_listing_live","source_listing_check"].includes(j.verification_method)).length, unk=JOBS.length-ep-hm-bc-br;
   const mTxt=(n,ar,en)=>n>0?` · ${n} ${lang==="ar"?ar:en}`:"";
-  const vc={};
-  JOBS.forEach(j=>{const k=j.verification_method||"unverified"; vc[k]=(vc[k]||0)+1;});
-  let chips=(lang==="ar"?"إجمالي":"total");
-  Object.keys(vc).sort((a,b)=>vc[b]-vc[a]).forEach(k=>{
-    chips+=mTxt(vc[k], VM_LABEL[k]?VM_LABEL[k][0]:k, VM_LABEL[k]?VM_LABEL[k][1]:k);
-  });
-  setBchip(tot, JOBS.length, chips);
+  setBchip(tot, JOBS.length, (lang==="ar"?"إجمالي":"total")+mTxt(ep,"عبر نقطة الحالة الرسمية","status-endpoint")+mTxt(hm,"بالفحص الرسمي لإعلان Himalayas","himalayas-api-checked")+mTxt(bc,"بفحص نص الإعلان آليًا","listing-checked")+mTxt(br,"بمراجعة متصفح يدوية","browser-reviewed")+mTxt(unk,"بمنهج تحقق غير معروف","unknown-method"));
  } else if (PVM) setBchip(tot, VERN, lang==="ar"?"موثق فعليًا":"listing-verified"); else setBchip(tot, JOBS.length, lang==="ar"?"إجمالي موثق":"total verified");
   b.appendChild(tot);
   if (PVM && JOBS.length - VERN > 0){
