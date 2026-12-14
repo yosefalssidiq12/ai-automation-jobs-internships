@@ -1,10 +1,10 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T20:12:59.593869+00:00",
+  "run_at": "2026-12-14T20:23:24.065293+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 142,
-    "himalayas_guid_check": 227,
+    "himalayas_guid_check": 225,
     "bounded_content_check": 8
   },
   "carried": [
@@ -51,10 +51,14 @@
     "ai-engineer-brainsstem-for-training-and-development-370dc973",
     "ai-creative-designer-video-editor-qeema-be667060",
     "ai-agents-automation-not-stated-bbaa519d",
+    "staff-finops-engineer-infrastructure-ai-censys-https://himalayas.app/companies/censys/jobs",
     "ai-data-trainee-smart-technology-solutions-39af21e9",
+    "senior-ai-engineer-ensemble-health-partners-https://himalayas.app/companies/ensemble-healt",
     "senior-ai-native-full-stack-engineer-vertex-technologies-f54b9358",
     "middle-data-analyst-tabby-e8a93600",
+    "director-gtm-automation-ai-effectiveness-aledade-https://himalayas.app/companies/aledade/j",
     "data-engineer-coca-cola-hbc-7369f90f",
+    "ai-engineer-beon-tech-https://himalayas.app/companies/beon-tech/jobs/ai-engineer",
     "generative-ai-engineer-systems-limited-egypt-04ff6a25",
     "data-analyst-investment-company-for-dairy-products-867ae08e",
     "business-development-manager-ai-cloud-software-r-d-engineer--8c4a84b9",
@@ -65,6 +69,7 @@
     "senior-data-analyst-money-fellows-4d143d70",
     "senior-ai-engineer-applied-scientist-ai-driven-eda-optimizat-bb2c7c34",
     "data-scientist-ii-quantumblack-quantumblack-ai-by-mckinsey-74a1f70b",
+    "cx-agentic-forward-deployed-engineer-veryon-https://himalayas.app/companies/veryon/jobs/cx",
     "ai-engineer-ai-engineer-be147834",
     "senior-data-scientist-i-quantumblack-quantumblack-ai-by-mcki-bb75a26a",
     "lead-data-science-raya-holding-for-financial-investments-950324f9",
@@ -130,8 +135,7 @@
     "nawy-22028173",
     "mlops-etisalat-egypt-8dc47058",
     "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
-    "senior-data-science-ai-engineer-nawy-446f0410",
-    "senior-ai-engineer-thndr-321fcee3"
+    "senior-data-science-ai-engineer-nawy-446f0410"
   ],
   "archived": [],
   "excluded": [
@@ -189,10 +193,6 @@
     },
     {
       "id": "launch-your-own-ai-product-monthly-allowance-from-day-one-pr-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "assistant-manager-ai-digital-shopping-sephora-https://himalayas.app/companies/sephora/jobs",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -298,16 +298,16 @@
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 377,
-    "carried": 124,
+    "fresh": 375,
+    "carried": 128,
     "archived": 0,
-    "excluded": 39,
-    "trimmed_by_total_cap": 46
+    "excluded": 38,
+    "trimmed_by_total_cap": 49
   },
   "fresh_verified_by_source": {
     "himalayas": {
-      "eligible": 336,
-      "fresh_success": 335
+      "eligible": 333,
+      "fresh_success": 333
     },
     "arbeitnow": {
       "eligible": 152,
@@ -330,7 +330,7 @@
     },
     "source_counts": {
       "jobicy": 1377,
-      "himalayas": 699,
+      "himalayas": 690,
       "arbeitnow": 859
     }
   },
@@ -350,13 +350,13 @@
     "status": "ok",
     "reason": null,
     "seed_rows": 202,
-    "folded": 45,
-    "skipped_duplicate": 120,
+    "folded": 46,
+    "skipped_duplicate": 119,
     "skipped_invalid": 0,
     "site": "ai",
     "source_counts": {
       "Wuzzuf": 3,
-      "LinkedIn": 23,
+      "LinkedIn": 24,
       "Tanqeeb": 2,
       "لينكدإن": 7,
       "Naukri Gulf": 4,
