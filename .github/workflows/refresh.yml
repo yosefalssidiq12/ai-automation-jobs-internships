@@ -20,7 +20,7 @@ name: refresh
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: '0 7 * * *'   # daily 09:00 Africa/Cairo (07:00 UTC); publish lands by 10:00 Cairo
+    - cron: '0 8 * * *'   # daily 10:00 Africa/Cairo (08:00 UTC)
 
 concurrency:
   group: refresh-${{ github.repository }}
