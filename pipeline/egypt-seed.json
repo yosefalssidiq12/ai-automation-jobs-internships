@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:35:00Z",
+ "generated_at": "2026-12-14T18:00:00Z",
  "checked_at": "2026-12-14",
  "site_map": {},
  "rows": [
@@ -2089,6 +2089,90 @@
    "source": "Tanqeeb",
    "type": "دوام كامل",
    "workplace": "في الموقع",
+   "checked_at": "2026-12-14"
+  },
+  {
+   "niche": "ai",
+   "title": "مهندس ضمان الجودة لـ EDAi",
+   "company": "Siemens EDA (Siemens Digital Industries Software)",
+   "location": "مصر - القاهرة",
+   "url": "https://www.tanqeeb.com/ar/jobs-in-middle-east/all/jobs/021493097.html",
+   "posted": "2026-11-29",
+   "source": "لينكدإن",
+   "type": "",
+   "workplace": "",
+   "checked_at": "2026-12-14"
+  },
+  {
+   "niche": "ai",
+   "title": "AI engineer",
+   "company": "Utopia",
+   "location": "مصر - القاهرة",
+   "url": "https://www.tanqeeb.com/ar/jobs-in-egypt/all/jobs/021260730.html",
+   "posted": "2026-10-18",
+   "source": "لينكدإن",
+   "type": "",
+   "workplace": "",
+   "checked_at": "2026-12-14"
+  },
+  {
+   "niche": "ai",
+   "title": "مهندس MLOps",
+   "company": "Etisalat Egypt",
+   "location": "مصر - القاهرة",
+   "url": "https://www.tanqeeb.com/ar/jobs-in-egypt/all/jobs/021238317.html",
+   "posted": "2026-11-20",
+   "source": "وظف.كوم",
+   "type": "",
+   "workplace": "",
+   "checked_at": "2026-12-14"
+  },
+  {
+   "niche": "ai",
+   "title": "Data Engineer-Business Intelligence",
+   "company": "IBM",
+   "location": "مصر - الجيزة",
+   "url": "https://www.tanqeeb.com/ar/jobs-in-egypt/all/jobs/021260810.html",
+   "posted": "2026-11-08",
+   "source": "لينكدإن",
+   "type": "",
+   "workplace": "",
+   "checked_at": "2026-12-14"
+  },
+  {
+   "niche": "ai",
+   "title": "ETIC، مهندس BI (CRM)، مشارك أول",
+   "company": "PwC",
+   "location": "مصر - القاهرة",
+   "url": "https://www.tanqeeb.com/ar/jobs-in-egypt/all/jobs/021477134.html",
+   "posted": "2026-11-25",
+   "source": "فاوند إت الخليج",
+   "type": "",
+   "workplace": "",
+   "checked_at": "2026-12-14"
+  },
+  {
+   "niche": "ai",
+   "title": "ETIC، مهندس BI أول في Celonis - متحدث ألماني",
+   "company": "PwC",
+   "location": "مصر - القاهرة",
+   "url": "https://www.tanqeeb.com/ar/jobs-in-egypt/all/jobs/021477122.html",
+   "posted": "2026-11-28",
+   "source": "فاوند إت الخليج",
+   "type": "",
+   "workplace": "",
+   "checked_at": "2026-12-14"
+  },
+  {
+   "niche": "ai",
+   "title": "ETIC، مهندس AI - كبير المستشارين",
+   "company": "PwC",
+   "location": "مصر - القاهرة",
+   "url": "https://www.tanqeeb.com/ar/jobs-in-egypt/all/jobs/021477133.html",
+   "posted": "2026-11-25",
+   "source": "فاوند إت الخليج",
+   "type": "",
+   "workplace": "",
    "checked_at": "2026-12-14"
   }
  ]
