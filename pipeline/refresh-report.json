@@ -1,16 +1,17 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T17:11:27.413055+00:00",
+  "run_at": "2026-12-14T17:20:01.698025+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 144,
-    "himalayas_guid_check": 227,
+    "himalayas_guid_check": 228,
     "bounded_content_check": 4
   },
   "carried": [
     "ai-engineer-h-f-hubvisory-ai-engineer-h-f-lille-46960",
     "senior-sales-engineer-automation-lse-f59f627b",
     "senior-qa-automation-performance-engineer-web-mobile-load-oy-184df46f",
+    "senior-manager-data-science-nalp-visa-84a1a9f0",
     "senior-data-scientist-vertex-technologies-c0eced4b",
     "senior-automation-engineer-target-engineering-3e1756bc",
     "senior-ai-ml-engineer-gb-corp-b38db727",
@@ -18,20 +19,31 @@
     "outbound-sales-specialist-ai-startup-confidential-f413ec23",
     "midlevel-qc-engineer-performance-automation-testing-experien-60796521",
     "middle-data-scientist-vertex-technologies-d75b2a35",
+    "investment-analyst-fundamental-research-ai-blue-ventures-7f3496ba",
     "generative-ai-engineer-etisalat-egypt-66307ff9",
     "full-stack-developer-ai-automation-specialist-confidential-8a14699c",
     "electrical-department-head-automation-control-print4pack-daeac5ef",
     "distributed-control-system-automation-manager-savola-7ca14ea9",
     "digital-transformation-automation-manager-nahdet-misr-publis-8c9b295d",
     "digital-marketing-specialist-6876d3bb",
+    "content-creator-and-ai-not-stated-3e026905",
+    "automation-software-tester-etisalat-egypt-750b3be7",
     "automation-engineer-automated-warehouse-wms-alex-apparels-fo-2e85e762",
     "ai-researcher-and-analyst-cyprometal-cdc1d76b",
     "ai-engineer-brainsstem-for-training-and-development-370dc973",
     "ai-creative-designer-video-editor-qeema-be667060",
-    "staff-finops-engineer-infrastructure-ai-censys-https://himalayas.app/companies/censys/jobs",
+    "ai-agents-automation-not-stated-bbaa519d",
     "senior-ai-native-full-stack-engineer-vertex-technologies-f54b9358",
+    "generative-ai-engineer-systems-limited-egypt-04ff6a25",
     "business-development-manager-ai-cloud-software-r-d-engineer--8c4a84b9",
+    "ai-amp-data-engineer-sdg-group-usa-9967936d",
+    "ai-amp-data-engineer-sdg-group-middle-east-a3bbfbe8",
+    "senior-ai-engineer-applied-scientist-ai-driven-eda-optimizat-bb2c7c34",
+    "data-scientist-ii-quantumblack-quantumblack-ai-by-mckinsey-74a1f70b",
     "ai-engineer-ai-engineer-be147834",
+    "senior-data-scientist-i-quantumblack-quantumblack-ai-by-mcki-bb75a26a",
+    "lead-data-science-raya-holding-for-financial-investments-950324f9",
+    "ai-engineer-deep-tech-ai-security-nexttec-technology-outsour-26d11b0f",
     "technical-support-engineer-industrial-automation-electro-pow-a529ebd6",
     "purchasing-officer-industrial-electrical-spare-parts-automat-497f8b3c",
     "local-purchasing-engineer-electrical-automation-electro-powe-8f48f768",
@@ -213,20 +225,20 @@
   "collection_warnings": [],
   "prev_jobicy_status_checked": 60,
   "counts": {
-    "publishable": 429,
-    "prev": 416,
-    "fresh": 375,
-    "carried": 41,
+    "publishable": 480,
+    "prev": 429,
+    "fresh": 376,
+    "carried": 53,
     "archived": 0,
     "excluded": 39
   },
   "fresh_verified_by_source": {
     "himalayas": {
-      "eligible": 335,
-      "fresh_success": 335
+      "eligible": 336,
+      "fresh_success": 336
     },
     "arbeitnow": {
-      "eligible": 154,
+      "eligible": 149,
       "fresh_success": 22
     }
   },
@@ -246,8 +258,8 @@
     },
     "source_counts": {
       "jobicy": 1374,
-      "himalayas": 695,
-      "arbeitnow": 860
+      "himalayas": 697,
+      "arbeitnow": 829
     }
   },
   "build_sha256_16": null,
@@ -265,18 +277,16 @@
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 73,
-    "folded": 13,
-    "skipped_duplicate": 39,
+    "seed_rows": 131,
+    "folded": 51,
+    "skipped_duplicate": 52,
     "skipped_invalid": 0,
     "site": "ai",
     "source_counts": {
-      "Wuzzuf": 2,
-      "LinkedIn": 9,
-      "Forasna": 2
+      "LinkedIn": 51
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 21
+    "skipped_irrelevant": 28
   }
 }
