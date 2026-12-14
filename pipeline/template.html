@@ -851,9 +851,26 @@ function renderBreaks(){
   });
   const tot = document.createElement("span");
   tot.className = "bchip";
-  if(REL){const ep=JOBS.filter(j=>j.verification_method==="jobicy_status_endpoint").length, hm=JOBS.filter(j=>j.verification_method==="himalayas_guid_check").length, bc=JOBS.filter(j=>j.verification_method==="bounded_content_check").length, br=JOBS.filter(j=>["browser_page_check","board_listing_live","source_listing_check"].includes(j.verification_method)).length, unk=JOBS.length-ep-hm-bc-br;
+  if(REL){
+  /* Every verification method that actually appears in the payload gets its own
+     honest label. Nothing is folded into another method, and a method with no
+     label shows its raw name rather than a vague "unknown". */
+  const VM_LABEL={
+    "jobicy_status_endpoint":["عبر نقطة الحالة الرسمية","status-endpoint"],
+    "bounded_content_check":["بفحص نص الإعلان آليًا","listing-checked"],
+    "browser_page_check":["بمراجعة متصفح يدوية","browser-reviewed"],
+    "board_listing_live":["بقراءة صفحة المصدر","source-page-read"],
+    "source_listing_check":["بفحص محتوى الإعلان","listing-content-checked"],
+    "himalayas_guid_check":["بالفحص الرسمي لإعلان Himalayas","himalayas-api-checked"]
+  };
   const mTxt=(n,ar,en)=>n>0?` · ${n} ${lang==="ar"?ar:en}`:"";
-  setBchip(tot, JOBS.length, (lang==="ar"?"إجمالي":"total")+mTxt(ep,"عبر نقطة الحالة الرسمية","status-endpoint")+mTxt(hm,"بالفحص الرسمي لإعلان Himalayas","himalayas-api-checked")+mTxt(bc,"بفحص نص الإعلان آليًا","listing-checked")+mTxt(br,"بمراجعة متصفح يدوية","browser-reviewed")+mTxt(unk,"بمنهج تحقق غير معروف","unknown-method"));
+  const vc={};
+  JOBS.forEach(j=>{const k=j.verification_method||"unverified"; vc[k]=(vc[k]||0)+1;});
+  let chips=(lang==="ar"?"إجمالي":"total");
+  Object.keys(vc).sort((a,b)=>vc[b]-vc[a]).forEach(k=>{
+    chips+=mTxt(vc[k], VM_LABEL[k]?VM_LABEL[k][0]:k, VM_LABEL[k]?VM_LABEL[k][1]:k);
+  });
+  setBchip(tot, JOBS.length, chips);
  } else if (PVM) setBchip(tot, VERN, lang==="ar"?"موثق فعليًا":"listing-verified"); else setBchip(tot, JOBS.length, lang==="ar"?"إجمالي موثق":"total verified");
   b.appendChild(tot);
   if (PVM && JOBS.length - VERN > 0){
