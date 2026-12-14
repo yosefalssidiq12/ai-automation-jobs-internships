@@ -1,6 +1,6 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T17:27:58.212211+00:00",
+  "run_at": "2026-12-14T17:36:05.745813+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 144,
@@ -277,7 +277,7 @@
   "collection_warnings": [],
   "prev_jobicy_status_checked": 60,
   "counts": {
-    "publishable": 480,
+    "publishable": 495,
     "prev": 480,
     "fresh": 375,
     "carried": 105,
@@ -290,7 +290,7 @@
       "fresh_success": 335
     },
     "arbeitnow": {
-      "eligible": 149,
+      "eligible": 148,
       "fresh_success": 22
     }
   },
@@ -311,7 +311,7 @@
     "source_counts": {
       "jobicy": 1377,
       "himalayas": 695,
-      "arbeitnow": 829
+      "arbeitnow": 833
     }
   },
   "build_sha256_16": null,
@@ -327,16 +327,18 @@
     "unchecked": 0
   },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 131,
-    "folded": 0,
-    "skipped_duplicate": 103,
+    "seed_rows": 174,
+    "folded": 15,
+    "skipped_duplicate": 102,
     "skipped_invalid": 0,
     "site": "ai",
-    "source_counts": {},
+    "source_counts": {
+      "Tanqeeb": 15
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 28
+    "skipped_irrelevant": 57
   }
 }
