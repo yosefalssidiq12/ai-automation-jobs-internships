@@ -198,33 +198,11 @@ jobs:
           cp "$DATA" "/tmp/data-worktree/$DATA"
           cp "$STATE" "/tmp/data-worktree/$STATE"
           cp "$REPORT" "/tmp/data-worktree/$REPORT"
-          # Deep sync: publish a content-addressed copy plus a small manifest, so
-          # a cached copy can never be mistaken for the newest snapshot.
-          DIR="pipeline/data-release"
-          HASH=$(python3 -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest()[:12])" "$DATA")
-          HASHED="$DIR/${SITE_SLUG}-${HASH}.json"
-          MANIFEST="$DIR/manifest-${SITE_SLUG}.json"
-          cp "$DATA" "/tmp/data-worktree/$HASHED"
-          python3 - "$DATA" "/tmp/data-worktree/$HASHED" "/tmp/data-worktree/$MANIFEST" <<'PYMAN'
-          import json, sys
-          data_path, hashed_path, manifest_path = sys.argv[1:4]
-          p = json.load(open(data_path, encoding="utf-8"))
-          jobs = p.get("jobs") or []
-          manifest = {
-              "file": hashed_path.split("/")[-1],
-              "count": len(jobs),
-              "egypt": sum(1 for j in jobs if (j.get("region") or "") == "Egypt"),
-              "generatedAt": p.get("generated_at"),
-              "sha256_12": hashed_path.rsplit("-", 1)[-1].replace(".json", ""),
-          }
-          json.dump(manifest, open(manifest_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-          print("manifest:", manifest)
-          PYMAN
           cd /tmp/data-worktree
-          git add "$DATA" "$STATE" "$REPORT" "$HASHED" "$MANIFEST"
+          git add "$DATA" "$STATE" "$REPORT"
           STAGED=$(git diff --cached --name-only | sort)
-          EXPECTED=$(printf "%s\n%s\n%s\n%s\n%s" "$DATA" "$STATE" "$REPORT" "$HASHED" "$MANIFEST" | sort)
-          test "$STAGED" = "$EXPECTED" || { echo "::error::staged files are not exactly the JSON + state + report + manifest + hashed copy:"; echo "$STAGED"; exit 1; }
+          EXPECTED=$(printf "%s\n%s\n%s" "$DATA" "$STATE" "$REPORT" | sort)
+          test "$STAGED" = "$EXPECTED" || { echo "::error::staged files are not exactly the JSON + state + report:"; echo "$STAGED"; exit 1; }
           if git diff --cached --quiet; then
             echo "no changes on data branch"
           else
