@@ -1,14 +1,15 @@
 {
   "site": "ai",
-  "run_at": "2026-12-14T19:04:21.368025+00:00",
+  "run_at": "2026-12-14T20:12:59.593869+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 144,
+    "jobicy_status_endpoint": 142,
     "himalayas_guid_check": 227,
     "bounded_content_check": 8
   },
   "carried": [
     "ai-engineer-h-f-hubvisory-ai-engineer-h-f-lille-46960",
+    "senior-ai-engineer-f-m-x-otherworldly-senior-ai-engineer-berlin-27903",
     "senior-product-architect-software-engineer-ai-m-f-d-ls-leasi-senior-product-architect-soft",
     "praktikant-in-m-w-d-ai-automation-operations-1komma5-praktikantin-ai-automation-operations",
     "principal-consultant-ai-data-transformation-all-genders-ray--principal-consultant-ai-data-",
@@ -130,54 +131,9 @@
     "mlops-etisalat-egypt-8dc47058",
     "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
     "senior-data-science-ai-engineer-nawy-446f0410",
-    "senior-ai-engineer-thndr-321fcee3",
-    "home-automation-installation-engineer-sphere-smart-solutions-f2ccf5e4",
-    "senior-presales-consultant-software-ai-e-vas-telecome-310fafa0",
-    "senior-full-stack-software-engineer-net-react-next-js-ai-ass-73971b4c",
-    "senior-ai-software-engineer-leoni-egypt-9c514997",
-    "senior-data-scientist-klivvr-7408e4da",
-    "senior-chatbot-developer-systems-limited-egypt-0573b06d",
-    "agentic-ai-engineer-mondia-8d331138",
-    "data-engineer-business-intelligence-ibm-fb1bd1a4",
-    "argaam-investments-c2505bcd",
-    "data-analytics-intern-owlera-306b5278",
-    "senior-computer-vision-engineer-ekyc-ml-systems-blnk-f32813d4",
-    "senior-ai-and-machine-learning-engineer-intella-a3bc2666",
-    "data-science-lead-credit-risk-ai-automation-blnk-7a1fe8e1",
-    "ai-engineer-paxerahealth-e6a5a31e",
-    "nawy-06b49447",
-    "ai-engineer-lamdax-8ab81b8a",
-    "senior-agentic-ai-engineer-mondia-c2903291",
-    "aspire-jordan-a9d3e599",
-    "infinity-clinic-pharma-6d3fe6c6",
-    "quik-hire-staffing-e3f5f0a0",
-    "fp-a-ispeedtolead-e366fd53",
-    "ai-team-lead-blackstone-eit-3f852896",
-    "eaton-6092d145",
-    "data-scientist-algodriven-604f5cdf",
-    "senior-gen-ai-agentic-ai-full-stack-capgemini-a0cf5fa5",
-    "lead-ai-engineer-nawy-b6a88450",
-    "ai-engineer-utopia-e09b1764",
-    "ai-engineer-arabic-ai-7c786cfa",
-    "machine-learning-engineer-sponsor-us-h1b-meriti-inc-250b8d1f",
-    "software-developer-gen-ai-solutions-henkel-e64cb94e",
-    "mlops-machine-learning-operations-tech-lead-henkel-2c1ffe4e",
-    "data-science-tech-lead-henkel-76b391e4",
-    "ai-engineer-henkel-8c76c7d0",
-    "ai-product-engineer-full-stack-backend-oriented-smeetz-5f6d91fa",
-    "machine-learning-engineer-human-ai-interaction-xenonstack-mo-0f9fe2a5",
-    "senior-data-scientist-ai-ml-engineer-capgemini-6bd3a459",
-    "ai-engineer-ihorizons-546d4ee4",
-    "monks-3ea0ef08",
-    "gs1-egypt-54a30bba",
-    "data-analyst-dubizzle-egypt-e4072bb0"
+    "senior-ai-engineer-thndr-321fcee3"
   ],
-  "archived": [
-    {
-      "id": "ai-ml-data-engineering-specialist-remote-in-mexico-gsb-solut-https://himalayas.app/compani",
-      "reason": "content check: expiry notice 2026-12-14"
-    }
-  ],
+  "archived": [],
   "excluded": [
     {
       "id": "machine-learning-engineer-helm-ai-168895",
@@ -338,15 +294,15 @@
   ],
   "errors": [],
   "collection_warnings": [],
-  "prev_jobicy_status_checked": 60,
+  "prev_jobicy_status_checked": 58,
   "counts": {
     "publishable": 500,
-    "prev": 543,
-    "fresh": 379,
-    "carried": 163,
-    "archived": 1,
+    "prev": 500,
+    "fresh": 377,
+    "carried": 124,
+    "archived": 0,
     "excluded": 39,
-    "trimmed_by_total_cap": 47
+    "trimmed_by_total_cap": 46
   },
   "fresh_verified_by_source": {
     "himalayas": {
@@ -354,8 +310,8 @@
       "fresh_success": 335
     },
     "arbeitnow": {
-      "eligible": 156,
-      "fresh_success": 22
+      "eligible": 152,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -374,8 +330,8 @@
     },
     "source_counts": {
       "jobicy": 1377,
-      "himalayas": 697,
-      "arbeitnow": 862
+      "himalayas": 699,
+      "arbeitnow": 859
     }
   },
   "build_sha256_16": null,
@@ -394,11 +350,17 @@
     "status": "ok",
     "reason": null,
     "seed_rows": 202,
-    "folded": 5,
-    "skipped_duplicate": 160,
+    "folded": 45,
+    "skipped_duplicate": 120,
     "skipped_invalid": 0,
     "site": "ai",
     "source_counts": {
+      "Wuzzuf": 3,
+      "LinkedIn": 23,
+      "Tanqeeb": 2,
+      "لينكدإن": 7,
+      "Naukri Gulf": 4,
+      "وظف.كوم": 1,
       "Lever": 5
     },
     "removed_duplicate_urls": 0,
