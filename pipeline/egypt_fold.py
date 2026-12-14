@@ -47,8 +47,8 @@ def norm(s):
 
 NICHE_PATTERNS = {
     "marketing": r"تسويق|ماركت|marketing|social media|سوشيال|\bseo\b|سيو|content|محتوى|brand|براند|media buy|ميديا باير|digital|رقمي|growth|نمو|performance|أداء",
-    "bapm": r"محلل أعمال|تحليل أعمال|business analyst|business process analyst|process analyst|systems analyst|محلل نظم|product manager|مدير منتج|product owner|مالك منتج|product delivery|scrum|سكرام|project manager|مدير مشاريع|إدارة مشاريع|project coordinator|business intelligence|ذكاء أعمال|product specialist|منتج",
-    "ai": r"ذكاء اصطناعي|ذكاء إصطناعي|تعلم آلي|machine learning|artificial intelligence|\bai\b|أتمتة|automation|data scien|عالم بيانات|prompt|llm|chatbot|روبوت",
+    "bapm": r"محلل أعمال|تحليل أعمال|business analyst|business process analyst|process analyst|systems analyst|محلل نظم|product manager|مدير منتج|product owner|مالك منتج|product delivery|scrum|سكرام|project manager|مدير مشاريع|إدارة مشاريع|project coordinator|product specialist|منتج",
+    "ai": r"ذكاء اصطناعي|ذكاء إصطناعي|تعلم آلي|machine learning|artificial intelligence|\bai\b|أتمتة|automation|data scien|عالم بيانات|prompt|llm|chatbot|روبوت|محلل بيانات|تحليل بيانات|data analy|data engineer|business intelligence|ذكاء أعمال|\bbi\b|analytics|nlp|computer vision|deep learning|mlops|generative ai",
 }
 # Titles that are clearly not the vertical even when a keyword sneaks in.
 NICHE_EXCLUDE = r"مندوب مبيعات|مبيعات خارجية|مبيعات داخلية|كول سنتر|تلي سيلز|telesales|سائق|عامل|مخازن|wholesale|توزيع"
