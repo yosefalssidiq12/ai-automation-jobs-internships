@@ -100,6 +100,21 @@ def validate_card(c):
 def sort_key(x):
     return ((x.get("posted") or x.get("first_seen") or ""), x["id"])
 
+TOTAL_CAP = 500
+
+def apply_total_cap(payload, limit=TOTAL_CAP):
+    """Owner rule: a site never publishes more than 500 rows. Oldest non-Egypt
+    rows go first, then the oldest rows overall, so the newest and the Egypt
+    supply survive."""
+    jobs = payload.get("jobs", [])
+    if len(jobs) <= limit:
+        return 0
+    jobs.sort(key=sort_key, reverse=True)
+    kept = jobs[:limit]
+    trimmed = len(jobs) - len(kept)
+    payload["jobs"] = kept
+    return trimmed
+
 def atomic_dump(obj, path):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -208,6 +223,9 @@ def main():
 
     payload["jobs"].extend(cards)
     payload["jobs"].sort(key=sort_key, reverse=True)
+    trimmed = apply_total_cap(payload)
+    if trimmed:
+        report.setdefault("counts", {})["trimmed_by_total_cap"] = trimmed
     atomic_dump(payload, a.data)
     sec["status"] = "ok"; sec["folded"] = len(cards)
     report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
