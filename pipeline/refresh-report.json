@@ -1,6 +1,6 @@
 {
   "site": "ai",
-  "run_at": "2026-12-15T07:59:10.332697+00:00",
+  "run_at": "2026-12-15T08:16:59.066853+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 87,
@@ -365,7 +365,7 @@
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 159,
+      "eligible": 158,
       "fresh_success": 20
     }
   },
@@ -383,9 +383,9 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1339,
+      "jobicy": 1338,
       "himalayas": 695,
-      "arbeitnow": 878
+      "arbeitnow": 869
     }
   },
   "build_sha256_16": null,
