@@ -121,6 +121,24 @@ def apply_egypt_cap(payload):
     payload["jobs"] = eg + other[:max_other]
     return len(other) - max_other
 
+def apply_total_cap(payload, limit=500, egypt_share=0.96):
+    """Hard publication ceiling. A payload never exceeds `limit` rows, because
+    the quality gate rejects anything above it. Egypt rows keep priority so the
+    site stays Egypt-first, and a small slice of the room is reserved for the
+    separate remote / open-to-Egypt category."""
+    jobs = payload.get("jobs", [])
+    if len(jobs) <= limit:
+        return 0
+    eg = [j for j in jobs if j.get("region") == "Egypt"]
+    other = [j for j in jobs if j.get("region") != "Egypt"]
+    eg_room = min(len(eg), int(limit * egypt_share))
+    kept = eg[:eg_room] + other[:max(0, limit - eg_room)]
+    if len(kept) < limit:
+        kept += eg[eg_room:][:limit - len(kept)]
+    dropped = len(jobs) - len(kept)
+    payload["jobs"] = kept
+    return dropped
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", required=True)
@@ -229,6 +247,7 @@ def main():
     capped = apply_egypt_cap(payload)
     sec["capped_global"] = capped
     payload["jobs"].sort(key=sort_key, reverse=True)
+    sec["capped_total"] = apply_total_cap(payload)
     atomic_dump(payload, a.data)
     sec["status"] = "ok"; sec["folded"] = len(cards)
     report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
