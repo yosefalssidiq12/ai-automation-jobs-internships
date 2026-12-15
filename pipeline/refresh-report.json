@@ -1,6 +1,6 @@
 {
   "site": "ai",
-  "run_at": "2026-12-15T08:16:59.066853+00:00",
+  "run_at": "2026-12-15T08:27:34.072558+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 87,
@@ -394,7 +394,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 28,
+    "eligible": 18,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -412,6 +412,14 @@
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 201,
+    "internships_added": 0,
+    "type_counts": {
+      "Full-time": 286,
+      "Part-time": 6,
+      "Contract": 51,
+      "Internship": 8,
+      "Not stated": 178
+    },
     "capped_global": 262
   }
 }
