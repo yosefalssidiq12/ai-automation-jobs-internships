@@ -1,10 +1,10 @@
 {
   "site": "ai",
-  "run_at": "2026-12-15T08:27:34.072558+00:00",
+  "run_at": "2026-12-15T08:39:34.073862+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 87,
-    "bounded_content_check": 231
+    "bounded_content_check": 229
   },
   "carried": [
     "senior-qa-automation-performance-engineer-web-mobile-load-oy-184df46f",
@@ -358,14 +358,14 @@
   "counts": {
     "publishable": 267,
     "prev": 267,
-    "fresh": 318,
+    "fresh": 316,
     "carried": 211,
     "archived": 0,
     "excluded": 33
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 158,
+      "eligible": 157,
       "fresh_success": 20
     }
   },
@@ -394,7 +394,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 18,
+    "eligible": 0,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -414,12 +414,12 @@
     "skipped_irrelevant": 201,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 286,
+      "Full-time": 284,
       "Part-time": 6,
       "Contract": 51,
       "Internship": 8,
       "Not stated": 178
     },
-    "capped_global": 262
+    "capped_global": 260
   }
 }
