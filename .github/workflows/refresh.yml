@@ -158,7 +158,7 @@ jobs:
       - name: ATS Egypt discovery (public job-board APIs, no scraping)
         continue-on-error: true
         run: |
-          SEED_SRC="$( [ -f pipeline/seed-ai-final-238.json ] && echo pipeline/seed-ai-final-238.json || echo pipeline/egypt-seed.json )"
+          SEED_SRC="$( [ -f pipeline/3-seed-ai-final-238.json ] && echo pipeline/3-seed-ai-final-238.json || echo pipeline/egypt-seed.json )"
           cp "$SEED_SRC" /tmp/seed-ats.json
           python3 pipeline/ats_collect.py pipeline/ats-boards.json /tmp/ats-seed.json \
             --merge-into /tmp/seed-ats.json --niches ai || echo "::warning::ATS collector failed; continuing without it"
@@ -168,7 +168,7 @@ jobs:
           if [ -f /tmp/seed-ats.json ] || [ -f pipeline/egypt-seed.json ]; then
             python3 pipeline/egypt_fold.py --site "${SITE_SLUG}" \
               --data "$DATA" --report pipeline/refresh-report.json \
-              --seed "$( [ -f /tmp/seed-ats.json ] && echo /tmp/seed-ats.json || echo pipeline/egypt-seed.json )" \
+              --seed "$( [ -f /tmp/seed-ats.json ] && echo /tmp/seed-ats.json || { [ -f pipeline/3-seed-ai-final-238.json ] && echo pipeline/3-seed-ai-final-238.json || echo pipeline/egypt-seed.json; } )" \
               --date "$(date -u +%F)" || echo "::warning::egypt fold failed; base payload kept"
           else
             echo "no egypt seed present; egypt fold skipped"
