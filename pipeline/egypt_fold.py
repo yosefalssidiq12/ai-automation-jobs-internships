@@ -47,8 +47,8 @@ def norm(s):
 
 NICHE_PATTERNS = {
     "marketing": r"تسويق|ماركت|marketing|social media|سوشيال|\bseo\b|سيو|content|محتوى|brand|براند|media buy|ميديا باير|digital|رقمي|growth|نمو|performance|أداء",
-    "bapm": r"محلل أعمال|تحليل أعمال|business analyst|business process analyst|process analyst|systems analyst|محلل نظم|product manager|مدير منتج|product owner|مالك منتج|product delivery|scrum|سكرام|project manager|مدير مشاريع|إدارة مشاريع|project coordinator|product specialist|منتج",
-    "ai": r"ذكاء اصطناعي|ذكاء إصطناعي|تعلم آلي|machine learning|artificial intelligence|\bai\b|أتمتة|automation|data scien|عالم بيانات|prompt|llm|chatbot|روبوت|محلل بيانات|تحليل بيانات|data analy|data engineer|business intelligence|ذكاء أعمال|\bbi\b|analytics|nlp|computer vision|deep learning|mlops|generative ai",
+    "bapm": r"محلل أعمال|تحليل أعمال|business analyst|business process analyst|process analyst|systems analyst|محلل نظم|product manager|مدير منتج|product owner|مالك منتج|product delivery|scrum|سكرام|project manager|مدير مشاريع|إدارة مشاريع|project coordinator|business intelligence|ذكاء أعمال|product specialist|منتج",
+    "ai": r"ذكاء اصطناعي|ذكاء إصطناعي|تعلم آلي|machine learning|artificial intelligence|\bai\b|أتمتة|automation|data scien|عالم بيانات|prompt|llm|chatbot|روبوت",
 }
 # Titles that are clearly not the vertical even when a keyword sneaks in.
 NICHE_EXCLUDE = r"مندوب مبيعات|مبيعات خارجية|مبيعات داخلية|كول سنتر|تلي سيلز|telesales|سائق|عامل|مخازن|wholesale|توزيع"
@@ -100,32 +100,26 @@ def validate_card(c):
 def sort_key(x):
     return ((x.get("posted") or x.get("first_seen") or ""), x["id"])
 
-TOTAL_CAP = 500
-
-def apply_total_cap(payload, limit=TOTAL_CAP):
-    """Owner rule: a site never publishes more than 500 rows, and Egypt is the
-    point of the site. Every Egypt row is kept first; the remaining slots go to
-    the newest non-Egypt rows. Oldest non-Egypt rows are what gets dropped."""
-    jobs = payload.get("jobs", [])
-    if len(jobs) <= limit:
-        return 0
-    egypt = [j for j in jobs if j.get("region") == "Egypt"]
-    other = [j for j in jobs if j.get("region") != "Egypt"]
-    egypt.sort(key=sort_key, reverse=True)
-    other.sort(key=sort_key, reverse=True)
-    keep_eg = egypt[:limit]
-    room = limit - len(keep_eg)
-    kept = keep_eg + (other[:room] if room > 0 else [])
-    trimmed = len(jobs) - len(kept)
-    kept.sort(key=sort_key, reverse=True)
-    payload["jobs"] = kept
-    return trimmed
-
 def atomic_dump(obj, path):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=2)
     os.replace(tmp, path)
+
+def apply_egypt_cap(payload):
+    """Owner rule: Egypt must be at least 80% of a site's published jobs, so
+    non-Egypt rows are capped at 20% of the Egypt count. Newest others win."""
+    jobs = payload.get("jobs", [])
+    eg = [j for j in jobs if j.get("region") == "Egypt"]
+    other = [j for j in jobs if j.get("region") != "Egypt"]
+    if not eg:
+        return 0
+    max_other = int(len(eg) * 0.25)
+    if len(other) <= max_other:
+        return 0
+    other.sort(key=sort_key, reverse=True)
+    payload["jobs"] = eg + other[:max_other]
+    return len(other) - max_other
 
 def main():
     ap = argparse.ArgumentParser()
@@ -174,7 +168,9 @@ def main():
     sec["pruned_irrelevant"] = pruned
 
     if not os.path.exists(a.seed):
-        if removed_urls or pruned:
+        capped = apply_egypt_cap(payload)
+        sec["capped_global"] = capped
+        if removed_urls or pruned or capped:
             payload["jobs"].sort(key=sort_key, reverse=True)
             atomic_dump(payload, a.data)
             report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
@@ -217,7 +213,9 @@ def main():
 
     if not cards:
         sec["status"] = "zero"
-        if removed_urls or pruned:
+        capped = apply_egypt_cap(payload)
+        sec["capped_global"] = capped
+        if removed_urls or pruned or capped:
             payload["jobs"].sort(key=sort_key, reverse=True)
             atomic_dump(payload, a.data)
             report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
@@ -228,13 +226,30 @@ def main():
         return 0
 
     payload["jobs"].extend(cards)
+    capped = apply_egypt_cap(payload)
+    sec["capped_global"] = capped
     payload["jobs"].sort(key=sort_key, reverse=True)
-    trimmed = apply_total_cap(payload)
-    if trimmed:
-        report.setdefault("counts", {})["trimmed_by_total_cap"] = trimmed
     atomic_dump(payload, a.data)
     sec["status"] = "ok"; sec["folded"] = len(cards)
     report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
+
+    # Post-fold publication gate: this is the first moment the count is final,
+    # so it is the only correct place to compare against the previous snapshot.
+    final_n = len(payload["jobs"])
+    prev_n = int((report.get("counts") or {}).get("prev") or 0)
+    breaches = []
+    if prev_n >= 10 and final_n < 0.5 * prev_n:
+        breaches.append("catastrophic drop: final publishable %d < 50%% of prev %d" % (final_n, prev_n))
+    if final_n < 5:
+        breaches.append("absolute floor: final publishable %d < 5" % final_n)
+    report["publication_gate_postfold"] = {"passed": not breaches, "breaches": breaches,
+                                           "final": final_n, "prev": prev_n}
+    atomic_dump(report, a.report)
+    if breaches:
+        print("POST-FOLD PUBLICATION GATE FAILED - nothing published:")
+        for b in breaches:
+            print(" -", b)
+        return 3
     report["egypt"] = sec
     atomic_dump(report, a.report)
     print("egypt_fold: folded %d Egypt cards (%d duplicate, %d invalid) -> %d total"
