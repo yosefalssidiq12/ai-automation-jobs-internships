@@ -167,16 +167,36 @@ def canon_type(value):
     return "Not stated"
 
 def normalize_job_types(payload):
+    """Normalise the type field; when it says nothing usable, read the title
+    for an explicit signal. Never guesses beyond those signals."""
     counts = {v: 0 for v in TYPE_VALUES}
     for j in payload.get("jobs", []):
         t = canon_type(j.get("type"))
+        if t == "Not stated":
+            t = type_from_title(j.get("title")) or "Not stated"
         j["type"] = t
         counts[t] = counts.get(t, 0) + 1
     return counts
 
+_INTERN_RE = re.compile(r"(?<![a-z])(intern|interns|internship|internships)(?![a-z])")
+
 def is_internship(rec):
-    return (canon_type(rec.get("type")) == "Internship"
-            or "intern" in _fold_type(rec.get("title")))
+    """Word-boundary match: "Internal Communications" is not an internship."""
+    if canon_type(rec.get("type")) == "Internship":
+        return True
+    return bool(_INTERN_RE.search(_fold_type(rec.get("title"))))
+
+def type_from_title(title):
+    s = _fold_type(title)
+    if _INTERN_RE.search(s):
+        return "Internship"
+    if "part time" in s or "part-time" in s:
+        return "Part-time"
+    if "full time" in s or "full-time" in s:
+        return "Full-time"
+    if "contract" in s or "freelance" in s:
+        return "Contract"
+    return None
 
 def ensure_internship_floor(payload, rows, site, date, min_n=15):
     """The site is called Jobs & Internships, so a publication always carries a
