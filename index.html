@@ -80,6 +80,7 @@ body{
 @keyframes drift1{from{transform:translate(0,0) scale(1)}to{transform:translate(-6vmax,5vmax) scale(1.12)}}
 @keyframes drift2{from{transform:translate(0,0) scale(1.05)}to{transform:translate(5vmax,-6vmax) scale(.94)}}
 @keyframes drift3{from{transform:translate(0,0)}to{transform:translate(-4vmax,-4vmax) scale(1.15)}}
+.job{content-visibility:auto;contain-intrinsic-size:220px}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none!important; transition:none!important; scroll-behavior:auto!important}
 }
@@ -552,11 +553,30 @@ function applyLang(){
 
 /* filtering */
 const hay = j => [j.title, j.company, j.location, j.region, j.workplace, j.type, j.source].join(" ").toLowerCase();
+const ARFOLD = s => String(s || "")
+  .replace(/[\u064B-\u0652\u0640]/g, "")
+  .replace(/[\u0623\u0625\u0622]/g, "\u0627").replace(/\u0629/g, "\u0647").replace(/\u0649/g, "\u064A")
+  .toLowerCase();
+const BILINGUAL = {
+  "تسويق":"marketing", "التسويق":"marketing", "تسويق رقمي":"digital marketing",
+  "محتوى":"content", "محتوي":"content", "بيانات":"data", "تحليل":"analyst",
+  "محلل":"analyst", "مبيعات":"sales", "مندوب":"sales", "منتج":"product",
+  "مدير منتج":"product manager", "اعمال":"business", "اداره":"management",
+  "مشروع":"project", "تصميم":"design", "مصمم":"designer", "برمجه":"developer",
+  "مطور":"developer", "هندسه":"engineering", "مهندس":"engineer",
+  "ذكاء اصطناعي":"ai", "تعلم الاله":"machine learning", "اتمته":"automation",
+  "القاهره":"cairo", "الجيزه":"giza", "الاسكندريه":"alexandria", "المنصوره":"mansoura",
+  "طنطا":"tanta", "مصر":"egypt", "عن بعد":"remote", "تدريب":"internship"
+};
 function matchQ(j, q){
-  const ws = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  if (!ws.length) return true;
-  const h = hay(j);
-  return ws.every(w => h.includes(w));
+  const raw = String(q || "").trim();
+  if (!raw) return true;
+  const h = ARFOLD(hay(j));
+  return ARFOLD(raw).split(/\s+/).filter(Boolean).every(w => {
+    if (h.includes(w)) return true;
+    const syn = BILINGUAL[w];
+    return !!(syn && h.includes(ARFOLD(syn)));
+  });
 }
 const LVLORD = ["Junior","Mid","Senior","Lead","Unknown"];
 function lvlOf(j){
@@ -894,7 +914,7 @@ function csv(){
   if (!DATA) return;
   const v = visible();
   const rows = [["title","company","location","region","workplace","type","posted","first_seen","source","url","availability"]];
-  v.forEach(j => rows.push([j.title,(j.company||"").replace(/\.$/,""),j.location,j.region,j.workplace,j.type,j.posted||"",j.first_seen||"",j.source,j.url, j.link_status ? "reported closed 2026-11-21" : (j.vlabel || "not verified")]));
+  v.forEach(j => rows.push([j.title,(j.company||"").replace(/\.$/,""),j.location,j.region,j.workplace,j.type,j.posted||"",j.first_seen||"",j.source,j.url, j.link_status === "closed" ? "reported closed 2026-11-21" : (j.link_status || j.vlabel || "not verified")]));
   const text = rows.map(r => r.map(x => `"${String(x ?? "").replace(/"/g,'""')}"`).join(",")).join("\r\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob(["﻿" + text], { type:"text/csv;charset=utf-8" }));
@@ -957,6 +977,31 @@ function fetchWithTimeout(url){
     .then(r => { clearTimeout(t); if (!r.ok) throw new Error("HTTP " + r.status + " from " + url); return r.json(); })
     .catch(e => { clearTimeout(t); throw e; });
 }
+/* Content-addressed data: manifest.json sits beside the payload and carries its
+   hash and row count. Read with no-store, then fetch the payload under ?h=<hash>
+   so every publish is a new URL and no cache purge is ever needed. */
+const DATA_MANIFEST_URL = DATA_URL.replace(/[^/]+$/, "manifest.json");
+function fetchImmutable(url){
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), FETCH_TIMEOUT_MS);
+  return fetch(url, { signal: ctrl.signal })
+    .then(r => { clearTimeout(t); if (!r.ok) throw new Error("HTTP " + r.status + " from " + url); return r.json(); })
+    .catch(e => { clearTimeout(t); throw e; });
+}
+function loadManifestFirst(){
+  return fetchWithTimeout(DATA_MANIFEST_URL)
+    .then(m => {
+      if (!m || !m.hash || !m.count) throw new Error("manifest incomplete");
+      return fetchImmutable(DATA_URL + "?h=" + encodeURIComponent(m.hash))
+        .then(p => {
+          const n = (p && p.jobs && p.jobs.length) || 0;
+          if (n !== m.count) console.warn("manifest says " + m.count + " rows, payload has " + n);
+          return p;
+        });
+    })
+    .catch(() => fetchWithTimeout(DATA_URL)
+      .catch(e1 => fetchWithTimeout(DATA_FALLBACK_URL).catch(e2 => { throw new Error("primary: " + e1.message + "; fallback: " + e2.message); })));
+}
 function loadData(){
   DATA_ERROR = null;
   const staleEl = $("stale"); if (staleEl) staleEl.hidden = true;
@@ -965,8 +1010,7 @@ function loadData(){
     lang === "ar" ? "جارٍ جلب أحدث لقطة موثقة…" : "Fetching the latest verified snapshot…", false);
   const snapEl = $("snap");
   if (snapEl) snapEl.textContent = lang === "ar" ? "جارٍ تحميل أحدث الوظائف…" : "Loading latest jobs…";
-  return fetchWithTimeout(DATA_URL)
-    .catch(e1 => fetchWithTimeout(DATA_FALLBACK_URL).catch(e2 => { throw new Error("primary: " + e1.message + "; fallback: " + e2.message); }))
+  return loadManifestFirst()
     .then(raw => {
       const payload = validatePayload(raw);
       setData(payload, false);
