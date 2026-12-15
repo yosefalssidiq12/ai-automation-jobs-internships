@@ -1,10 +1,10 @@
 {
   "site": "ai",
-  "run_at": "2026-12-15T08:39:34.073862+00:00",
+  "run_at": "2026-12-15T09:02:31.374964+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 87,
-    "bounded_content_check": 229
+    "bounded_content_check": 231
   },
   "carried": [
     "senior-qa-automation-performance-engineer-web-mobile-load-oy-184df46f",
@@ -352,20 +352,24 @@
     {
       "id": "ai-artist-talent-hub-amo-https://himalayas.app/companies/amo/jobs/ai-artist-talent-hub",
       "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ml-engineer-mlops-kubernetes-betrieb-und-ml-modelle-in-produ-ml-engineer-mlops-kubernetes-",
+      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
   "counts": {
-    "publishable": 267,
+    "publishable": 271,
     "prev": 267,
-    "fresh": 316,
+    "fresh": 318,
     "carried": 211,
     "archived": 0,
-    "excluded": 33
+    "excluded": 34
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 157,
+      "eligible": 159,
       "fresh_success": 20
     }
   },
@@ -385,7 +389,7 @@
     "source_counts": {
       "jobicy": 1338,
       "himalayas": 695,
-      "arbeitnow": 869
+      "arbeitnow": 875
     }
   },
   "build_sha256_16": null,
@@ -400,26 +404,35 @@
     "dropped": 0,
     "unchecked": 0
   },
+  "publication_gate_postfold": {
+    "passed": true,
+    "breaches": [],
+    "final": 271,
+    "prev": 267
+  },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 406,
-    "folded": 0,
-    "skipped_duplicate": 205,
+    "seed_rows": 412,
+    "folded": 3,
+    "skipped_duplicate": 207,
     "skipped_invalid": 0,
     "site": "ai",
-    "source_counts": {},
+    "source_counts": {
+      "Wuzzuf": 3
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 201,
+    "skipped_irrelevant": 202,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 284,
+      "Full-time": 286,
       "Part-time": 6,
       "Contract": 51,
-      "Internship": 8,
+      "Internship": 11,
       "Not stated": 178
     },
-    "capped_global": 260
+    "capped_global": 261,
+    "capped_total": 0
   }
 }
