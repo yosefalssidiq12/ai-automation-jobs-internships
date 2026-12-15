@@ -139,6 +139,82 @@ def apply_total_cap(payload, limit=500, egypt_share=0.96):
     payload["jobs"] = kept
     return dropped
 
+
+# --- Job-type normalisation -------------------------------------------------
+# Every published row must answer one of five values in English, so the site's
+# type filter works on every row. Anything else becomes "Not stated" rather
+# than disappearing from the filter.
+TYPE_VALUES = ("Full-time", "Part-time", "Contract", "Internship", "Not stated")
+
+def _fold_type(s):
+    s = (s or "").strip().lower()
+    for ch in ("\u0640", "\u064b", "\u064c", "\u064d", "\u064e", "\u064f", "\u0650", "\u0651", "\u0652"):
+        s = s.replace(ch, "")
+    return " ".join(s.split())
+
+def canon_type(value):
+    s = _fold_type(value)
+    if not s:
+        return "Not stated"
+    if "intern" in s or "تدريب" in s or "متدرب" in s:
+        return "Internship"
+    if "part" in s or "جزئ" in s:
+        return "Part-time"
+    if "full" in s or "كامل" in s:
+        return "Full-time"
+    if any(k in s for k in ("contract", "freelance", "temporary", "temp", "عقد", "تعاقد", "مؤقت", "حر")):
+        return "Contract"
+    return "Not stated"
+
+def normalize_job_types(payload):
+    counts = {v: 0 for v in TYPE_VALUES}
+    for j in payload.get("jobs", []):
+        t = canon_type(j.get("type"))
+        j["type"] = t
+        counts[t] = counts.get(t, 0) + 1
+    return counts
+
+def is_internship(rec):
+    return (canon_type(rec.get("type")) == "Internship"
+            or "intern" in _fold_type(rec.get("title")))
+
+def ensure_internship_floor(payload, rows, site, date, min_n=15):
+    """The site is called Jobs & Internships, so a publication always carries a
+    minimum number of internships. Shortfall is filled from the site seed."""
+    jobs = payload.get("jobs", [])
+    have = sum(1 for j in jobs if canon_type(j.get("type")) == "Internship")
+    if have >= min_n:
+        return 0
+    need = min_n - have
+    by_url = {(j.get("url") or "").strip() for j in jobs}
+    by_pair = {(norm(j.get("title")), norm(j.get("company"))) for j in jobs}
+    added = 0
+    for rec in rows:
+        if added >= need:
+            break
+        if not is_internship(rec):
+            continue
+        if not is_relevant(site, rec.get("title")):
+            continue
+        try:
+            c = build_card(rec, date)
+            validate_card(c)
+        except Exception:
+            continue
+        u = (c.get("url") or "").strip()
+        if u and u in by_url:
+            continue
+        if (norm(c["title"]), norm(c["company"])) in by_pair:
+            continue
+        c["type"] = "Internship"
+        jobs.append(c)
+        if u:
+            by_url.add(u)
+        by_pair.add((norm(c["title"]), norm(c["company"])))
+        added += 1
+    payload["jobs"] = jobs
+    return added
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", required=True)
@@ -244,6 +320,8 @@ def main():
         return 0
 
     payload["jobs"].extend(cards)
+    sec["internships_added"] = ensure_internship_floor(payload, rows, a.site, a.date)
+    sec["type_counts"] = normalize_job_types(payload)
     capped = apply_egypt_cap(payload)
     sec["capped_global"] = capped
     payload["jobs"].sort(key=sort_key, reverse=True)
