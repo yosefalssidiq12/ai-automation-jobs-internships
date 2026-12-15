@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """refresh.py - one-site refresh orchestrator for the Career static sites.
 
-Run order: collect (jobicy + himalayas + arbeitnow; remotive excluded) -> classify -> verify -> merge/carry-forward
+Run order: collect (remotive excluded) -> classify -> verify -> merge/carry-forward
 -> release-schema JSON -> rebuild index.html via the byte-proven release recipe.
 
 Honesty policy (owner directive, confirmed 2026-11-22):
@@ -51,9 +51,6 @@ VLABELS = {
     "jobicy_status_endpoint": (
         "Active per Jobicy official status endpoint {d}",
         "نشط وفق نقطة الحالة الرسمية لـ Jobicy بتاريخ {ad}"),
-    "himalayas_guid_check": (
-        "Open per Himalayas official job API check {d}",
-        "متاح وفق الفحص الرسمي لوظيفة Himalayas بتاريخ {ad}"),
     "bounded_content_check": (
         "Listing page live, title matched, no expiry notice {d}",
         "صفحة الإعلان تعمل والعنوان مطابق وبلا إشعار انتهاء بتاريخ {ad}"),
@@ -105,7 +102,6 @@ def main():
     classify = load_mod("classify")
     coll_path = os.path.join(OUT, "collected.json")
     d = json.load(open(coll_path))
-    report["collection_warnings"] = d.get("warnings") or []
     for coll in ("jobs", "archived"):
         for j in d[coll]:
             p, also = classify.classify(j)
@@ -155,7 +151,7 @@ def main():
      "marketing": re.compile(r"campaign|seo|content|brand|conversion|acquisition|retention|paid (?:media|social|search)|funnel|copy|audience|social media", re.I),
     }
     ELIG_PAT = re.compile(r"(eligible to work[^.]*|work authori[sz]ation[^.]*|must (?:be )?(?:based|located|residing) in[^.]*|(?:us|usa|eu|emea|uk|canada)[- ](?:based|only)[^.]*|within[^.]*time ?zone[^.]*|citizens? (?:of|only)[^.]*)", re.I)
-    SRCNAME = {"jobicy": "Jobicy", "himalayas": "Himalayas", "remotive": "Remotive", "arbeitnow": "Arbeitnow"}
+    SRCNAME = {"jobicy": "Jobicy", "remotive": "Remotive", "arbeitnow": "Arbeitnow"}
 
     COUNTRY_REGION = {
         "eg": "Egypt", "egypt": "Egypt",
@@ -189,12 +185,11 @@ def main():
         return "Other"
 
     def workplace(j):
-        # basis order: explicit hybrid wording in the posting, then the source's own
-        # remote field (Jobicy and Himalayas publish remote-only vacancies; Arbeitnow
-        # states a boolean), then wording in the feed's own type/location fields.
+        # basis order: explicit hybrid wording in the feed's own type/location fields,
+        # then the source's own remote basis (Jobicy and Remotive publish remote-only
+        # vacancies; Arbeitnow states a boolean), then wording in those fields.
         t = (j.get("type_raw", "") + " " + j.get("location", "")).lower()
-        dsc = (j.get("desc") or "").lower()
-        if "hybrid" in t or "hybrid" in dsc: return "Hybrid"
+        if "hybrid" in t: return "Hybrid"
         hint = j.get("remote")
         if hint in ("Remote", "Hybrid", "Onsite"): return hint
         if "remote" in t or "anywhere" in t: return "Remote"
@@ -228,7 +223,7 @@ def main():
             "vlabel": en.format(d=ver_date), "verification_method": method,
             "canonical_key": j["source"] + ":" + (j.get("source_id") or j["id"]),
             "elig": ("See posting" if m else "Unknown"),
-            "link_status": ("active" if method in ("jobicy_status_endpoint", "himalayas_guid_check") else None),
+            "link_status": ("active" if method == "jobicy_status_endpoint" else None),
             "vlabel_ar": ar.format(ad=ar_date(ver_date)),
             "new_vs_baseline": True,
         }
@@ -259,9 +254,7 @@ def main():
         # not merely an inherited same-day last_verified from pipeline-state (reviewer F4)
         if j.get("verified_this_run") is True and lv_date and lv_date >= TODAY:
             ver = j["verification"] or ""
-            method = ("jobicy_status_endpoint" if ver.startswith("jobicy official status")
-                      else "himalayas_guid_check" if ver.startswith("himalayas job API")
-                      else "bounded_content_check")
+            method = "jobicy_status_endpoint" if ver.startswith("jobicy official status") else "bounded_content_check"
             if not (duties_ok or adjudicated_ok or prev_row is not None):
                 report["excluded"].append({"id": jid_guess, "reason": "relevance_duties_unconfirmed"})
                 continue
@@ -302,9 +295,6 @@ def main():
             rr["vlabel_ar"] = ar.format(ad=ar_date(TODAY))
             rr["verification_method"] = "jobicy_status_endpoint"
             rr["link_status"] = "active"
-            # Jobicy publishes remote-only vacancies: a card re-verified through the status
-            # endpoint keeps its workplace on the same basis collect.py records for it.
-            rr["workplace"] = "Remote"
             rr["verified"] = True
             jobs_out.append(rr)
             report["fresh_verified"]["jobicy_status_endpoint"] = report["fresh_verified"].get("jobicy_status_endpoint", 0) + 1
@@ -347,7 +337,7 @@ def main():
         breaches.append(f"{len(run_errors)} source error(s) recorded this run ({summ})")
     # Partial-source failure: an enabled source contributing zero collected rows is an
     # outage for that source even when totals stay above the other thresholds.
-    EXPECTED_SOURCES = ("jobicy", "himalayas", "arbeitnow")  # remotive excluded by standing source policy
+    EXPECTED_SOURCES = ("jobicy", "arbeitnow")  # remotive excluded by standing source policy
     src_counts = {}
     for c in ("jobs", "archived"):
         for j in d[c]:
@@ -378,8 +368,12 @@ def main():
             breaches.append(f"{s} verification inconclusive: 0 fresh successes out of {len(pool)} eligible rows (outage, bot block, or mass closure - prior snapshot preserved)")
     if fresh_count == 0:
         breaches.append("verification outage: 0 rows freshly verified this run")
-    if len(prev["jobs"]) >= 10 and len(jobs_out) < GATE_MIN_RATIO * len(prev["jobs"]):
-        breaches.append(f"catastrophic drop: publishable {len(jobs_out)} < 50% of prev {len(prev['jobs'])}")
+    # The drop check lives in the post-fold gate (egypt_fold.py), which compares
+    # the FINAL publishable count with the previous published count. Here the
+    # count is still pre-fold, so comparing it to prev would compare two
+    # different moments. The absolute floor stays: an empty collection is a
+    # failure whatever the fold adds.
+    report["counts"]["prev"] = len(prev["jobs"])
     if len(jobs_out) < GATE_MIN_ABSOLUTE:
         breaches.append(f"absolute floor: publishable {len(jobs_out)} < {GATE_MIN_ABSOLUTE}")
     report["publication_gate"] = {"passed": not breaches, "breaches": breaches,
