@@ -194,6 +194,8 @@ header.bar{position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); -webk
 .specs{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:0 0 10px; padding:10px 0; border-top:1px solid var(--card-brd); border-bottom:1px solid var(--card-brd)}
 .spec .k{font-size:10px; letter-spacing:.7px; text-transform:uppercase; color:var(--muted); margin-bottom:3px}
 .spec .v{font-size:12.5px; font-weight:650}
+.nodatebadge{display:inline-block;margin-inline-start:8px;padding:2px 8px;border-radius:999px;border:1px solid #6b5a2a;color:#e8c46a;font-size:.75rem;line-height:1.5}
+.nodate{color:#e8c46a}
 .dates{display:flex; gap:18px; font-size:11.5px; color:var(--muted); margin-bottom:10px; flex-wrap:wrap}
 .dates b{color:var(--text); font-weight:650}
 .note{font-size:12.5px; line-height:1.65; border-radius:var(--r-md); padding:10px 12px; margin-bottom:10px;
@@ -606,7 +608,14 @@ function visible(){
   else if (f.list === "applied") v = v.filter(j => state.applied[j.id]);
   else if (f.list === "hidden") v = v.filter(j => state.hidden[j.id]);
   else v = v.filter(j => !state.hidden[j.id]);
-  const byDate = (a,b) => (Date.parse(b.posted||b.first_seen)||0) - (Date.parse(a.posted||a.first_seen)||0);
+  /* Rows with no posting date sort last in every ordering: a missing date is
+     not evidence of recency, so it never wins the top of the list. */
+  const hasDate = j => !!Date.parse(j.posted||"");
+  const byDate = (a,b) => {
+    const ha = hasDate(a), hb = hasDate(b);
+    if (ha !== hb) return ha ? -1 : 1;
+    return (Date.parse(b.posted)||0) - (Date.parse(a.posted)||0);
+  };
   if (f.sort === "recent") v.sort(byDate);
   else if (f.sort === "oldest") v.sort((a,b) => -byDate(a,b));
   else if (f.sort === "intern") v.sort((a,b) => (b.type==="Internship") - (a.type==="Internship") || byDate(a,b));
@@ -744,7 +753,15 @@ function card(j, n){
   /* dates */
   const dates = document.createElement("div"); dates.className = "dates"; el.appendChild(dates);
   const d1 = document.createElement("span"); d1.appendChild(document.createTextNode(t.posted + ": "));
-  const b1 = document.createElement("b"); const bdi1 = document.createElement("bdi"); bdi1.textContent = j.posted || "—"; b1.appendChild(bdi1); d1.appendChild(b1); dates.appendChild(d1);
+  const b1 = document.createElement("b"); const bdi1 = document.createElement("bdi");
+  bdi1.textContent = j.posted || (lang === "ar" ? "بدون تاريخ نشر" : "No posting date");
+  if (!j.posted) b1.className = "nodate";
+  b1.appendChild(bdi1); d1.appendChild(b1); dates.appendChild(d1);
+  if (!j.posted){
+    const badge = document.createElement("span"); badge.className = "nodatebadge";
+    badge.textContent = lang === "ar" ? "بدون تاريخ" : "No date";
+    dates.appendChild(badge);
+  }
   const d2 = document.createElement("span"); d2.appendChild(document.createTextNode(t.first + ": "));
   const b2 = document.createElement("b"); const bdi2 = document.createElement("bdi"); bdi2.textContent = j.first_seen || "—"; b2.appendChild(bdi2); d2.appendChild(b2); dates.appendChild(d2);
   if (j.applicants){
