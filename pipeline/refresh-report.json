@@ -1,16 +1,25 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-16T18:29:10.193534+00:00",
+  "run_at": "2026-12-17T08:00:55.396237+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 84,
-    "bounded_content_check": 58
+    "jobicy_status_endpoint": 78,
+    "bounded_content_check": 45
   },
   "carried": [],
-  "archived": [],
+  "archived": [
+    {
+      "id": "social-media-specialist-digisay-b31b6c16",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-production-social-media-specialist-digisay-451f408a",
+      "reason": "absent from fresh fetch and verification stale"
+    }
+  ],
   "excluded": [
     {
-      "id": "marketing-gtm-data-analyst-deepgram-161415",
+      "id": "director-product-marketing-management-united-states-jumpclou-169512",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -24,29 +33,21 @@
     {
       "id": "field-marketing-representative-popl-co-168882",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-manager-events-field-marketing-deepgram-161418",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "campaign-coordinator-in-influencer-marketing-rsa-media-gmbh-campaign-coordinatorin-influen",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
   "counts": {
     "publishable": 2,
-    "prev": 0,
-    "fresh": 142,
+    "prev": 2,
+    "fresh": 123,
     "carried": 0,
-    "archived": 0,
-    "excluded": 6
+    "archived": 2,
+    "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 171,
-      "fresh_success": 20
+      "eligible": 161,
+      "fresh_success": 28
     }
   },
   "publication_gate": {
@@ -63,9 +64,9 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1385,
-      "himalayas": 707,
-      "arbeitnow": 858
+      "jobicy": 1354,
+      "himalayas": 712,
+      "arbeitnow": 870
     }
   },
   "build_sha256_16": null,
@@ -74,7 +75,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 45,
+    "eligible": 40,
     "promoted": 2,
     "folded": 2,
     "dropped": 0,
@@ -94,12 +95,12 @@
     "pruned_irrelevant": 0,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 114,
-      "Part-time": 3,
-      "Contract": 12,
-      "Internship": 6,
-      "Not stated": 9
+      "Full-time": 106,
+      "Part-time": 4,
+      "Contract": 9,
+      "Internship": 4,
+      "Not stated": 2
     },
-    "capped_global": 142
+    "capped_global": 123
   }
 }

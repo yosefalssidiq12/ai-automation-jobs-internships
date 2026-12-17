@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16 18:29 UTC",
-  "generated_at": "2026-12-16T18:29:10.193534+00:00",
-  "date": "2026-12-16",
+  "updated": "2026-12-17 08:00 UTC",
+  "generated_at": "2026-12-17T08:00:55.396237+00:00",
+  "date": "2026-12-17",
   "release_candidate": true,
-  "verification_model": "v6-auto-refresh-2026-12-16 (carried rows keep their original verification date in vlabel)",
+  "verification_model": "v6-auto-refresh-2026-12-17 (carried rows keep their original verification date in vlabel)",
   "publishable_verified_only": true,
   "jobs": [
     {
@@ -26,12 +26,12 @@
       "status": "new_update",
       "featured": false,
       "verified": true,
-      "vlabel": "Listing page live, title matched, no expiry notice 2026-12-16",
+      "vlabel": "Listing page live, title matched, no expiry notice 2026-12-17",
       "verification_method": "bounded_content_check",
       "canonical_key": "jooble:7054841154268882726",
       "elig": "Unknown",
       "link_status": null,
-      "vlabel_ar": "صفحة الإعلان تعمل والعنوان مطابق وبلا إشعار انتهاء بتاريخ ٢٠٢٦-١٢-١٦",
+      "vlabel_ar": "صفحة الإعلان تعمل والعنوان مطابق وبلا إشعار انتهاء بتاريخ ٢٠٢٦-١٢-١٧",
       "new_vs_baseline": true
     },
     {
@@ -54,12 +54,12 @@
       "status": "new_update",
       "featured": false,
       "verified": true,
-      "vlabel": "Listing page live, title matched, no expiry notice 2026-12-16",
+      "vlabel": "Listing page live, title matched, no expiry notice 2026-12-17",
       "verification_method": "bounded_content_check",
       "canonical_key": "jooble:1737214596464906805",
       "elig": "Unknown",
       "link_status": null,
-      "vlabel_ar": "صفحة الإعلان تعمل والعنوان مطابق وبلا إشعار انتهاء بتاريخ ٢٠٢٦-١٢-١٦",
+      "vlabel_ar": "صفحة الإعلان تعمل والعنوان مطابق وبلا إشعار انتهاء بتاريخ ٢٠٢٦-١٢-١٧",
       "new_vs_baseline": true
     }
   ]
