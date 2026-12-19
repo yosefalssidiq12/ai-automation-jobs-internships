@@ -1,223 +1,856 @@
 {
   "site": "ai",
-  "run_at": "2026-12-18T14:28:41.428097+00:00",
+  "run_at": "2026-12-19T07:59:40.648385+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 58,
-    "bounded_content_check": 226
+    "jobicy_status_endpoint": 53,
+    "bounded_content_check": 227
   },
-  "carried": [
-    "field-application-engineer-ai-software-hardware-tenstorrent-field-application-engineer-ai-",
-    "ai-engineer-platform-d-f-m-taxfix-ai-engineer-platform-hybrid-germany-490435",
-    "adoption-specialist-infrastructure-agentic-jobgether-adoption-specialist-infrastructure-ag",
-    "senior-software-engineer-ai-platform-engineering-m-f-d-autos-senior-software-engineer-ai-p",
-    "senior-ai-engineer-agentic-ai-business-automation-m-f-d-auto-senior-ai-engineer-agentic-ai",
-    "senior-qa-automation-performance-engineer-web-mobile-load-oy-184df46f",
-    "senior-data-scientist-vertex-technologies-c0eced4b",
-    "senior-automation-engineer-target-engineering-3e1756bc",
-    "senior-ai-ml-engineer-gb-corp-b38db727",
-    "senior-ai-engineer-techsa-33d0e2d0",
-    "outbound-sales-specialist-ai-startup-confidential-f413ec23",
-    "midlevel-qc-engineer-performance-automation-testing-experien-60796521",
-    "middle-data-scientist-vertex-technologies-d75b2a35",
-    "machine-learning-intern-arabic-natural-language-processing-f-743f863c",
-    "junior-ai-automation-specialist-the-job-portal-e4b964b0",
-    "investment-analyst-fundamental-research-ai-blue-ventures-7f3496ba",
-    "generative-ai-engineer-etisalat-egypt-66307ff9",
-    "full-stack-developer-ai-e-commerce-platforms-koreashopabc-6ee7a56d",
-    "full-stack-developer-ai-automation-specialist-confidential-8a14699c",
-    "electrical-department-head-automation-control-print4pack-daeac5ef",
-    "distributed-control-system-automation-manager-savola-7ca14ea9",
-    "digital-transformation-automation-manager-nahdet-misr-publis-8c9b295d",
-    "automation-software-tester-etisalat-egypt-750b3be7",
-    "automation-engineer-automated-warehouse-wms-alex-apparels-fo-2e85e762",
-    "automation-anywhere-rpa-developer-dxc-technology-bf1afd76",
-    "ai-workflow-automation-specialist-projectgrowth-51276158",
-    "ai-systems-automation-engineer-projectgrowth-dec33c1f",
-    "ai-researcher-and-analyst-cyprometal-cdc1d76b",
-    "ai-engineer-intern-on-site-koreashopabc-0fd85646",
-    "ai-engineer-brainsstem-for-training-and-development-370dc973",
-    "ai-creative-designer-video-editor-qeema-be667060",
-    "ai-agents-automation-quick-wash-bbaa519d",
-    "senior-sales-engineer-automation-lse-f59f627b",
-    "senior-manager-data-science-nalp-visa-84a1a9f0",
-    "ai-content-video-storytelling-specialist-enjaz-consultancy-e-c9e38f99",
-    "lead-ai-ml-engineer-tatweer-petroleum-7dd6c7f1",
-    "ai-data-trainee-smart-technology-solutions-39af21e9",
-    "senior-software-engineer-ai-training-remote-remotebase-5230ee7a",
-    "senior-ai-engineer-resource-navigation-agent-systems-project-1442b61d",
-    "digital-transformation-manager-ai-lab-orascom-development-eg-448a5250",
-    "digital-transformation-associate-ai-lab-orascom-development--def51f3e",
-    "ai-implementation-transformation-specialist-projectgrowth-a7d04b09",
-    "agentic-ai-lead-architect-synthlane-technologies-private-lim-https://himalayas.app/compani",
-    "simulation-ai-product-engineer-siemens-ad1e1e32",
-    "senior-ai-native-full-stack-engineer-vertex-technologies-f54b9358",
-    "etic-ai-engineer-senior-associate-pwc-a4bfd165",
-    "chatbot-conversational-designer-twerlo-43149645",
-    "software-engineer-eda-ai-optimization-systems-siemens-299b7d25",
-    "generative-ai-engineer-systems-limited-egypt-04ff6a25",
-    "business-development-manager-ai-cloud-software-r-d-engineer--8c4a84b9",
-    "ai-data-engineer-sdg-group-usa-6ec52ae0",
-    "ai-data-engineer-sdg-group-middle-east-3163cc59",
-    "ai-amp-data-engineer-sdg-group-usa-9967936d",
-    "ai-amp-data-engineer-sdg-group-middle-east-a3bbfbe8",
-    "senior-power-apps-and-automation-engineer-al-ahly-momkn-ad6bea56",
-    "senior-ai-engineer-areeb-e524ab4e",
-    "senior-ai-engineer-applied-scientist-ai-driven-eda-optimizat-bb2c7c34",
-    "senior-ai-engineer-applied-scientist-ai-driven-eda-optimizat-4ebd7224",
-    "l3-automation-engineer-dxc-technology-4c6591b9",
-    "data-scientist-ii-quantumblack-quantumblack-ai-by-mckinsey-74a1f70b",
-    "data-scientist-al-ahly-momkn-02e9f05b",
-    "automation-orchestration-lead-dxc-technology-c0ac1b80",
-    "ai-engineer-areeb-f2bc2ffa",
-    "ai-engineer-ai-engineer-be147834",
-    "senior-data-scientist-i-quantumblack-quantumblack-ai-by-mcki-bb75a26a",
-    "lead-data-science-raya-holding-for-financial-investments-950324f9",
-    "ai-engineer-deep-tech-ai-security-nexttec-technology-outsour-26d11b0f",
-    "technical-support-engineer-industrial-automation-electro-pow-a529ebd6",
-    "senior-python-test-automation-engineer-network-protocols-non-38e851f4",
-    "purchasing-officer-industrial-electrical-spare-parts-automat-497f8b3c",
-    "local-purchasing-engineer-electrical-automation-electro-powe-8f48f768",
-    "ai-infrastructure-engineer-iii-mozn-97876630",
-    "ai-engineering-data-science-lead-ai-ventures-f8674769",
-    "ai-data-annotator-remote-vantrel-51b547b1",
-    "ai-search-engineer-searchapi-fd998dc4",
-    "ai-loop-engineer-searchapi-2a6ebe10",
-    "software-engineer-ai-platform-bask-health-0c530027",
-    "senior-forward-deployed-engineer-ai-automation-bask-health-e7c7d917",
-    "senior-ai-llm-engineer-python-remote-kake-5f9e7685",
-    "senior-ai-engineer-avenga-b3f11e22",
-    "head-of-applied-ai-bask-health-6132a03f",
-    "forward-deployed-engineer-ai-automation-bask-health-84650198",
-    "ai-ml-engineer-saas-qureos-5583bccd",
-    "ui-automation-engineer-with-python-and-networking-codilime-a2ce2ed5",
-    "senior-platform-engineer-apis-workflow-automation-bask-healt-f565a19f",
-    "senior-machine-learning-engineer-search-personalization-bask-39d8a63d",
-    "senior-machine-learning-engineer-evaluation-reliability-bask-afa2816a",
-    "senior-applied-ai-engineer-patient-experience-bask-health-67036bff",
-    "platform-engineer-apis-workflow-automation-bask-health-3b0edab3",
-    "machine-learning-engineering-intern-bask-health-96eb1bb5",
-    "machine-learning-engineer-search-discovery-bask-health-ef7e4ad5",
-    "machine-learning-engineer-personalization-bask-health-67ae5a0e",
-    "machine-learning-engineer-evaluation-reliability-bask-health-4668213f",
-    "junior-applied-ai-engineer-bask-health-41e01161",
-    "applied-ml-engineer-agents-automation-bask-health-e91d949d",
-    "applied-ai-engineer-patient-experience-bask-health-926fa92a",
-    "ai-engineer-merchant-copilots-bask-health-0c78f60e",
-    "ai-business-automation-specialist-projectgrowth-e2a569a9",
-    "staff-data-scientist-teradata-a86c4384",
-    "senior-software-engineer-python-ai-vois-vodafone-d90e7673",
-    "senior-ai-engineer-senior-machine-learning-engineer-arrow-el-37ee0672",
-    "senior-ai-backend-engineer-remotely-taa-consultancy-168c9209",
-    "lead-ai-engineer-generative-ai-amp-azure-ai-platform-ssc-hr--1f1c221a",
-    "deloitte-innovation-hub-i-senior-ai-ml-engineer-cairo-egypt--28214405",
-    "data-scientist-henkel-7431b48e",
-    "ai-solutions-engineer-henkel-bed7c356",
-    "ai-ml-engineer-saas-nexus-analytica-26947cdc",
-    "senior-ai-engineer-agentic-node-typescript-remote-egypt-full-bcfa9b8f",
-    "electrical-and-automation-engineer-kerry-group-plc-f8a073ad",
-    "deloitte-innovation-hub-i-ai-ml-engineering-senior-tech-lead-ed687eea",
-    "senior-sales-specialist-grid-automation-hitachi-abb-power-gr-51653f60",
-    "executive-process-automation-engineer-advanced-control-syste-25af5ab3",
-    "deloitte-innovation-hub-i-ai-ml-engineering-tech-lead-cairo--20cde84b",
-    "social-media-manager-and-designer-with-experience-in-ai-tool-82307abb",
-    "junior-analyst-ai-assisted-reporting-office-of-innovative-le-c37015ba",
-    "automation-sales-engineer-entech-2c1b0498",
-    "ai-engineer-intern-exab-661e179d",
-    "senior-sales-specialist-grid-automation-hitachi-energy-5cc5eeed",
-    "web-and-electronic-platforms-programmer-specialized-in-artif-a475dbf8",
-    "test-automation-ai-tools-engineer-brightskies-software-solut-807782ae",
-    "data-scientist-capgemini-54f3a3a0",
-    "akt-ml-amp-ai-engineer-brightskies-software-solutions-0ba86a4e",
-    "ai-engineer-rthmc-contractor-birg-0b975f28",
-    "senior-ai-developer-flairs-tech-2f2716b3",
-    "lead-ai-analytics-solution-architect-rfp-ssc-hr-solutions-3e2556d2",
-    "data-scientist-coca-cola-hbc-91edf2f9",
-    "ai-software-engineer-bilingual-english-spanish-projectgrowth-2289a6f7",
-    "test-automation-ai-tools-engineer-brightskies-1dad883a",
-    "senior-automation-qa-engineer-vertex-technologies-945dd194",
-    "senior-ai-engineer-areeb-technology-4400d8c2",
-    "middle-automation-qa-engineer-vertex-technologies-14a532a0",
-    "intelligent-automation-specialist-client-of-advansys-esc-91c683e9",
-    "full-stack-ai-developer-sustainable-transformation-trading-c-21938925",
-    "etic-ai-pwc-df2f49a7",
-    "embedded-systems-ai-instructor-mica-bb344945",
-    "data-science-team-leader-gb-corp-5ac01f48",
-    "ai-solutions-specialist-projectgrowth-8c1ad362",
-    "ai-engineer-knowledgenet-5a3beb0d",
-    "ai-engineer-company-d0ea7588",
-    "ai-engineer-areeb-technology-315acd3c",
-    "ai-architect-ericsson-b8acd163",
-    "forward-deployed-ai-engineer-egypt-bcg-x-bcg-x-8ff34709",
-    "digital-marketing-specialist-6876d3bb",
-    "ai-video-content-specialist-shajjaa-ai-541cacfd",
-    "ai-trainer-dryvsmart-f3ba2592",
-    "ai-engineer-the-hr-game-7840cef1",
-    "visual-storytelling-prompt-writer-alignerr-c503f9fb",
-    "tech-trainers-ai-microsoft-office-power-bi-varia-training-6760be51",
-    "senior-mlops-ai-infrastructure-engineer-voom-prop-tech-3ad5e092",
-    "senior-ai-engineer-llm-rag-agent-systems-telecom-banking-ssc-a73b5605",
-    "mlops-platform-engineer-llm-serving-model-routing-sdg-group--2b383105",
-    "ai-video-creator-oya-31de7be0",
-    "ai-reels-production-specialist-reelsaty-2dbde7d7",
-    "ai-llm-engineer-agentic-orchestration-langgraph-sdg-group-mi-c8d6e9dd",
-    "generative-ai-and-large-language-models-llms-trainer-trainin-71455479",
-    "ai-search-visibility-specialist-aeo-geo-projectgrowth-55a00ca0",
-    "ai-automation-specialist-projectgrowth-562f524d",
-    "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
-    "ai-engineer-ai-automation-specialist-pavago-c9c8ecd2",
-    "senior-data-science-ai-engineer-nawy-real-estate-3d565bde",
-    "senior-ai-product-manager-ssc-095d4147",
-    "lead-ai-engineer-generative-ai-azure-ai-platform-ssc-hr-solu-cb3492b1",
-    "ai-stack-development-lead-envisions-employment-solutions-4c6ab360",
-    "senior-generative-ai-video-specialist-remote-octopus-by-rtg--7d9922ef",
-    "senior-data-science-ai-engineer-nawy-446f0410",
-    "senior-ai-product-manager-ssc-hr-solutions-7c4ba759",
-    "senior-ai-engineer-thndr-321fcee3",
-    "senior-ai-engineer-llm-rag-agent-systems-telecom-banking-ssc-a1a43e45",
-    "lead-artificial-intelligence-engineer-emaratech-eb58ba4c",
-    "lead-ai-engineer-nawy-real-estate-7c8e0732",
-    "ai-team-lead-blackstone-eit-bc4bb273",
-    "ai-stack-development-lead-envision-employment-solutions-e73a9ce1",
-    "ai-engineer-lamdax-eb878f7b",
-    "ai-analytics-data-ai-solutions-lead-cairo-infomineo-e5129f34",
-    "agentic-ai-engineer-mondia-media-9eed331b",
-    "senior-generative-ai-video-specialist-99brightminds-d88fb2cd",
-    "senior-automation-engineer-honeywell-ais-fe7e92be",
-    "senior-automation-engineer-general-dcs-ais-2fe01209",
-    "senior-automation-engineer-emerson-ais-29531f75",
-    "home-automation-installation-engineer-sphere-smart-solutions-f2ccf5e4",
-    "data-scientist-ais-1d33ee5e",
-    "ai-engineer-arabic-ai-5c7c42e3",
-    "agentic-ai-engineer-mondia-group-441511e7",
-    "senior-presales-consultant-software-ai-e-vas-telecome-310fafa0",
-    "senior-full-stack-software-engineer-net-react-next-js-ai-ass-73971b4c",
-    "senior-ai-software-engineer-leoni-egypt-9c514997",
-    "senior-data-scientist-klivvr-7408e4da",
-    "senior-chatbot-developer-systems-limited-egypt-0573b06d",
-    "agentic-ai-engineer-mondia-8d331138",
-    "senior-ai-and-machine-learning-engineer-intella-a3bc2666",
-    "data-science-lead-credit-risk-ai-automation-blnk-7a1fe8e1",
-    "ai-engineer-paxerahealth-e6a5a31e",
-    "senior-agentic-ai-engineer-mondia-c2903291",
-    "data-scientist-algodriven-604f5cdf",
-    "senior-gen-ai-agentic-ai-full-stack-capgemini-a0cf5fa5",
-    "lead-ai-engineer-nawy-b6a88450",
-    "ai-engineer-utopia-e09b1764",
-    "machine-learning-engineer-sponsor-us-h1b-meriti-inc-250b8d1f",
-    "software-developer-gen-ai-solutions-henkel-e64cb94e",
-    "mlops-machine-learning-operations-tech-lead-henkel-2c1ffe4e",
-    "data-science-tech-lead-henkel-76b391e4",
-    "ai-engineer-henkel-8c76c7d0",
-    "ai-product-engineer-full-stack-backend-oriented-smeetz-5f6d91fa",
-    "machine-learning-engineer-human-ai-interaction-xenonstack-mo-0f9fe2a5",
-    "senior-data-scientist-ai-ml-engineer-capgemini-6bd3a459",
-    "ai-engineer-ihorizons-546d4ee4"
-  ],
+  "carried": [],
   "archived": [
     {
-      "id": "senior-software-engineer-ai-rapidsos-https://himalayas.app/companies/rapidsos/jobs/senior-",
-      "reason": "dedup duplicate of https://himalayas.app/companies/rapidsos/jobs/senior-software-engineer-ai-5176309198 (title_company)"
+      "id": "staff-machine-learning-engineer-ai-models-grafana-ai-ml-cana-https://himalayas.app/compani",
+      "reason": "content check: expiry notice 2026-12-19"
+    },
+    {
+      "id": "staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa--https://himalayas.app/compani",
+      "reason": "content check: expiry notice 2026-12-19"
+    },
+    {
+      "id": "ai-engineer-ki-entwickler-m-w-d-actago-gmbh-ai-engineer-ki-entwickler-landau-an-der-isar-1",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-software-engineer-ai-platform-engineering-m-f-d-autos-senior-software-engineer-ai-p",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-qa-automation-performance-engineer-web-mobile-load-oy-184df46f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-engineering-manager-grafana-ai-usa-remote-grafana-lab-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-data-scientist-vertex-technologies-c0eced4b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-automation-engineer-target-engineering-3e1756bc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-ml-engineer-gb-corp-b38db727",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-techsa-33d0e2d0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-agentic-ai-business-automation-m-f-d-auto-senior-ai-engineer-agentic-ai",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "outbound-sales-specialist-ai-startup-confidential-f413ec23",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "midlevel-qc-engineer-performance-automation-testing-experien-60796521",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "middle-data-scientist-vertex-technologies-d75b2a35",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-intern-arabic-natural-language-processing-f-743f863c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-ai-automation-specialist-the-job-portal-e4b964b0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "investment-analyst-fundamental-research-ai-blue-ventures-7f3496ba",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "gtm-specialist-outbound-email-events-in-person-ai-school-ato-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "generative-ai-engineer-etisalat-egypt-66307ff9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "full-stack-developer-ai-e-commerce-platforms-koreashopabc-6ee7a56d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "full-stack-developer-ai-automation-specialist-confidential-8a14699c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "field-application-engineer-ai-software-hardware-tenstorrent-field-application-engineer-ai-",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "electrical-department-head-automation-control-print4pack-daeac5ef",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "distributed-control-system-automation-manager-savola-7ca14ea9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-transformation-automation-manager-nahdet-misr-publis-8c9b295d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "automation-software-tester-etisalat-egypt-750b3be7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "automation-engineer-automated-warehouse-wms-alex-apparels-fo-2e85e762",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "automation-anywhere-rpa-developer-dxc-technology-bf1afd76",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-workflow-automation-specialist-projectgrowth-51276158",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-systems-automation-engineer-projectgrowth-dec33c1f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-researcher-and-analyst-cyprometal-cdc1d76b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-platform-d-f-m-taxfix-ai-engineer-platform-hybrid-germany-490435",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-intern-on-site-koreashopabc-0fd85646",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-brainsstem-for-training-and-development-370dc973",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-creative-designer-video-editor-qeema-be667060",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-agents-automation-quick-wash-bbaa519d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "adoption-specialist-infrastructure-agentic-jobgether-adoption-specialist-infrastructure-ag",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-sales-engineer-automation-lse-f59f627b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-manager-data-science-nalp-visa-84a1a9f0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-content-video-storytelling-specialist-enjaz-consultancy-e-c9e38f99",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-ml-engineer-tatweer-petroleum-7dd6c7f1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-data-trainee-smart-technology-solutions-39af21e9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-software-engineer-ai-training-remote-remotebase-5230ee7a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-resource-navigation-agent-systems-project-1442b61d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-transformation-manager-ai-lab-orascom-development-eg-448a5250",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-transformation-associate-ai-lab-orascom-development--def51f3e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-implementation-transformation-specialist-projectgrowth-a7d04b09",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "agentic-ai-lead-architect-synthlane-technologies-private-lim-https://himalayas.app/compani",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "simulation-ai-product-engineer-siemens-ad1e1e32",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-native-full-stack-engineer-vertex-technologies-f54b9358",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "etic-ai-engineer-senior-associate-pwc-a4bfd165",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "chatbot-conversational-designer-twerlo-43149645",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-engineer-eda-ai-optimization-systems-siemens-299b7d25",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "generative-ai-engineer-systems-limited-egypt-04ff6a25",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-development-manager-ai-cloud-software-r-d-engineer--8c4a84b9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-data-engineer-sdg-group-usa-6ec52ae0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-data-engineer-sdg-group-middle-east-3163cc59",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-amp-data-engineer-sdg-group-usa-9967936d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-amp-data-engineer-sdg-group-middle-east-a3bbfbe8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-power-apps-and-automation-engineer-al-ahly-momkn-ad6bea56",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-areeb-e524ab4e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-applied-scientist-ai-driven-eda-optimizat-bb2c7c34",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-applied-scientist-ai-driven-eda-optimizat-4ebd7224",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "l3-automation-engineer-dxc-technology-4c6591b9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-ii-quantumblack-quantumblack-ai-by-mckinsey-74a1f70b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-al-ahly-momkn-02e9f05b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "automation-orchestration-lead-dxc-technology-c0ac1b80",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-areeb-f2bc2ffa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-ai-engineer-be147834",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-data-scientist-i-quantumblack-quantumblack-ai-by-mcki-bb75a26a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-data-science-raya-holding-for-financial-investments-950324f9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-deep-tech-ai-security-nexttec-technology-outsour-26d11b0f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-support-engineer-industrial-automation-electro-pow-a529ebd6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-python-test-automation-engineer-network-protocols-non-38e851f4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "purchasing-officer-industrial-electrical-spare-parts-automat-497f8b3c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "local-purchasing-engineer-electrical-automation-electro-powe-8f48f768",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-infrastructure-engineer-iii-mozn-97876630",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineering-data-science-lead-ai-ventures-f8674769",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-data-annotator-remote-vantrel-51b547b1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-search-engineer-searchapi-fd998dc4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-loop-engineer-searchapi-2a6ebe10",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-engineer-ai-platform-bask-health-0c530027",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-forward-deployed-engineer-ai-automation-bask-health-e7c7d917",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-llm-engineer-python-remote-kake-5f9e7685",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-avenga-b3f11e22",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "head-of-applied-ai-bask-health-6132a03f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "forward-deployed-engineer-ai-automation-bask-health-84650198",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-ml-engineer-saas-qureos-5583bccd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ui-automation-engineer-with-python-and-networking-codilime-a2ce2ed5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-platform-engineer-apis-workflow-automation-bask-healt-f565a19f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-machine-learning-engineer-search-personalization-bask-39d8a63d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-machine-learning-engineer-evaluation-reliability-bask-afa2816a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-applied-ai-engineer-patient-experience-bask-health-67036bff",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "platform-engineer-apis-workflow-automation-bask-health-3b0edab3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineering-intern-bask-health-96eb1bb5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-search-discovery-bask-health-ef7e4ad5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-personalization-bask-health-67ae5a0e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-evaluation-reliability-bask-health-4668213f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-applied-ai-engineer-bask-health-41e01161",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "applied-ml-engineer-agents-automation-bask-health-e91d949d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "applied-ai-engineer-patient-experience-bask-health-926fa92a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-merchant-copilots-bask-health-0c78f60e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-business-automation-specialist-projectgrowth-e2a569a9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "staff-data-scientist-teradata-a86c4384",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-software-engineer-python-ai-vois-vodafone-d90e7673",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-senior-machine-learning-engineer-arrow-el-37ee0672",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-backend-engineer-remotely-taa-consultancy-168c9209",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-engineer-generative-ai-amp-azure-ai-platform-ssc-hr--1f1c221a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "deloitte-innovation-hub-i-senior-ai-ml-engineer-cairo-egypt--28214405",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-henkel-7431b48e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-solutions-engineer-henkel-bed7c356",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-ml-engineer-saas-nexus-analytica-26947cdc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-agentic-node-typescript-remote-egypt-full-bcfa9b8f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "electrical-and-automation-engineer-kerry-group-plc-f8a073ad",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "deloitte-innovation-hub-i-ai-ml-engineering-senior-tech-lead-ed687eea",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-sales-specialist-grid-automation-hitachi-abb-power-gr-51653f60",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "executive-process-automation-engineer-advanced-control-syste-25af5ab3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "deloitte-innovation-hub-i-ai-ml-engineering-tech-lead-cairo--20cde84b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-and-designer-with-experience-in-ai-tool-82307abb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-analyst-ai-assisted-reporting-office-of-innovative-le-c37015ba",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "automation-sales-engineer-entech-2c1b0498",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-intern-exab-661e179d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-sales-specialist-grid-automation-hitachi-energy-5cc5eeed",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "web-and-electronic-platforms-programmer-specialized-in-artif-a475dbf8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "test-automation-ai-tools-engineer-brightskies-software-solut-807782ae",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-capgemini-54f3a3a0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "akt-ml-amp-ai-engineer-brightskies-software-solutions-0ba86a4e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-rthmc-contractor-birg-0b975f28",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-developer-flairs-tech-2f2716b3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-analytics-solution-architect-rfp-ssc-hr-solutions-3e2556d2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-coca-cola-hbc-91edf2f9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-software-engineer-bilingual-english-spanish-projectgrowth-2289a6f7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "test-automation-ai-tools-engineer-brightskies-1dad883a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-automation-qa-engineer-vertex-technologies-945dd194",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-areeb-technology-4400d8c2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "middle-automation-qa-engineer-vertex-technologies-14a532a0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "intelligent-automation-specialist-client-of-advansys-esc-91c683e9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "full-stack-ai-developer-sustainable-transformation-trading-c-21938925",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "etic-ai-pwc-df2f49a7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "embedded-systems-ai-instructor-mica-bb344945",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-science-team-leader-gb-corp-5ac01f48",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-solutions-specialist-projectgrowth-8c1ad362",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-knowledgenet-5a3beb0d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-company-d0ea7588",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-areeb-technology-315acd3c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-architect-ericsson-b8acd163",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "forward-deployed-ai-engineer-egypt-bcg-x-bcg-x-8ff34709",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-6876d3bb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-video-content-specialist-shajjaa-ai-541cacfd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-trainer-dryvsmart-f3ba2592",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-the-hr-game-7840cef1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "visual-storytelling-prompt-writer-alignerr-c503f9fb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "tech-trainers-ai-microsoft-office-power-bi-varia-training-6760be51",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-mlops-ai-infrastructure-engineer-voom-prop-tech-3ad5e092",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-llm-rag-agent-systems-telecom-banking-ssc-a73b5605",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "mlops-platform-engineer-llm-serving-model-routing-sdg-group--2b383105",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-video-creator-oya-31de7be0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-reels-production-specialist-reelsaty-2dbde7d7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-llm-engineer-agentic-orchestration-langgraph-sdg-group-mi-c8d6e9dd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "generative-ai-and-large-language-models-llms-trainer-trainin-71455479",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-search-visibility-specialist-aeo-geo-projectgrowth-55a00ca0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-automation-specialist-projectgrowth-562f524d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-ai-automation-specialist-pavago-c9c8ecd2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-data-science-ai-engineer-nawy-real-estate-3d565bde",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-product-manager-ssc-095d4147",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-engineer-generative-ai-azure-ai-platform-ssc-hr-solu-cb3492b1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-stack-development-lead-envisions-employment-solutions-4c6ab360",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-generative-ai-video-specialist-remote-octopus-by-rtg--7d9922ef",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-data-science-ai-engineer-nawy-446f0410",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-product-manager-ssc-hr-solutions-7c4ba759",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-thndr-321fcee3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-engineer-llm-rag-agent-systems-telecom-banking-ssc-a1a43e45",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-artificial-intelligence-engineer-emaratech-eb58ba4c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-engineer-nawy-real-estate-7c8e0732",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-team-lead-blackstone-eit-bc4bb273",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-stack-development-lead-envision-employment-solutions-e73a9ce1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-lamdax-eb878f7b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-analytics-data-ai-solutions-lead-cairo-infomineo-e5129f34",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "agentic-ai-engineer-mondia-media-9eed331b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-generative-ai-video-specialist-99brightminds-d88fb2cd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-automation-engineer-honeywell-ais-fe7e92be",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-automation-engineer-general-dcs-ais-2fe01209",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-automation-engineer-emerson-ais-29531f75",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "home-automation-installation-engineer-sphere-smart-solutions-f2ccf5e4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-ais-1d33ee5e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-arabic-ai-5c7c42e3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "agentic-ai-engineer-mondia-group-441511e7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-presales-consultant-software-ai-e-vas-telecome-310fafa0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-full-stack-software-engineer-net-react-next-js-ai-ass-73971b4c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-software-engineer-leoni-egypt-9c514997",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-data-scientist-klivvr-7408e4da",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-chatbot-developer-systems-limited-egypt-0573b06d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "agentic-ai-engineer-mondia-8d331138",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-and-machine-learning-engineer-intella-a3bc2666",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-science-lead-credit-risk-ai-automation-blnk-7a1fe8e1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-paxerahealth-e6a5a31e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-agentic-ai-engineer-mondia-c2903291",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-scientist-algodriven-604f5cdf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-gen-ai-agentic-ai-full-stack-capgemini-a0cf5fa5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "lead-ai-engineer-nawy-b6a88450",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-utopia-e09b1764",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-sponsor-us-h1b-meriti-inc-250b8d1f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-developer-gen-ai-solutions-henkel-e64cb94e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "mlops-machine-learning-operations-tech-lead-henkel-2c1ffe4e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-science-tech-lead-henkel-76b391e4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-henkel-8c76c7d0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-product-engineer-full-stack-backend-oriented-smeetz-5f6d91fa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "machine-learning-engineer-human-ai-interaction-xenonstack-mo-0f9fe2a5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-data-scientist-ai-ml-engineer-capgemini-6bd3a459",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-engineer-ihorizons-546d4ee4",
+      "reason": "absent from fresh fetch and verification stale"
     }
   ],
   "excluded": [
@@ -231,6 +864,10 @@
     },
     {
       "id": "machine-learning-engineer-helm-ai-168895",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-machine-learning-engineer-pricing-and-customization-ho-169793",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -262,7 +899,19 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "ai-engineer-llm-applications-wansom-ai-https://himalayas.app/companies/wansom-ai/jobs/ai-e",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "ai-enablement-manager-catholic-funeral-cemetery-services-https://himalayas.app/companies/c",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "edge-ai-engineer-zaden-technologies-https://himalayas.app/companies/zaden-technologies/job",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "seo-specialist-ai-seo-link-building-community-engagement-lea-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -354,15 +1003,11 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-director-digital-ai-enablement-and-performance-strate-https://himalayas.app/compani",
+      "id": "lead-engineer-ai-native-email-app-bjak-https://himalayas.app/companies/bjak/jobs/lead-engi",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "product-marketer-ai-solutions-prosci-https://himalayas.app/companies/prosci/jobs/product-m",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-forward-deployed-strategist-managing-consultant-customer--https://himalayas.app/compani",
+      "id": "lead-engineer-ai-payments-app-bjak-https://himalayas.app/companies/bjak/jobs/lead-engineer",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -390,10 +1035,6 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-machine-learning-researcher-3d-deep-learning-lightfor-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "senior-machine-learning-platform-engineer-reddit-https://himalayas.app/companies/reddit/jo",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -414,31 +1055,39 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "senior-director-digital-ai-enablement-and-performance-strate-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "product-marketer-ai-solutions-prosci-https://himalayas.app/companies/prosci/jobs/product-m",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-forward-deployed-strategist-managing-consultant-customer--https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "director-ai-field-solutions-architecture-north-america-pure--https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "chief-of-staff-100-ai-operations-lonio-chief-of-staff-100-ai-operations-zurich-42683",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "machine-learning-engineer-m-f-d-hilobyaktiia-remote-machine-learning-engineer-switzerland-",
+      "id": "freelance-brand-designer-ai-training-humansignal-freelance-brand-designer-ai-training-4681",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
   "counts": {
-    "publishable": 253,
+    "publishable": 252,
     "prev": 253,
-    "fresh": 284,
-    "carried": 206,
-    "archived": 1,
-    "excluded": 51
+    "fresh": 280,
+    "carried": 0,
+    "archived": 211,
+    "excluded": 55
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 156,
-      "fresh_success": 21
+      "eligible": 128,
+      "fresh_success": 24
     }
   },
   "publication_gate": {
@@ -455,9 +1104,9 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1314,
-      "himalayas": 697,
-      "arbeitnow": 847
+      "jobicy": 1342,
+      "himalayas": 702,
+      "arbeitnow": 876
     }
   },
   "build_sha256_16": null,
@@ -466,32 +1115,47 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 26,
+    "eligible": 28,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
     "unchecked": 0
   },
+  "publication_gate_postfold": {
+    "passed": true,
+    "breaches": [],
+    "final": 252,
+    "prev": 253
+  },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
     "seed_rows": 407,
-    "folded": 0,
-    "skipped_duplicate": 207,
+    "folded": 200,
+    "skipped_duplicate": 7,
     "skipped_invalid": 0,
     "site": "ai",
-    "source_counts": {},
+    "source_counts": {
+      "Wuzzuf": 44,
+      "LinkedIn": 58,
+      "Forasna": 1,
+      "Tanqeeb": 28,
+      "فاوند إت الخليج": 1,
+      "Bayt": 67,
+      "لينكدإن": 1
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 200,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 266,
-      "Part-time": 3,
-      "Contract": 36,
+      "Full-time": 257,
+      "Part-time": 4,
+      "Contract": 35,
       "Internship": 13,
-      "Not stated": 172
+      "Not stated": 171
     },
-    "capped_global": 237
+    "capped_global": 228,
+    "capped_total": 0
   }
 }
