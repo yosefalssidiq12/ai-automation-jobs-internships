@@ -116,8 +116,8 @@ header.bar{position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); -webk
 .theme-cycle[data-t="graphite"] .tdot{background:linear-gradient(135deg,#3a3b40,#6a6c74)}
 .theme-cycle[data-t="navy"] .tdot{background:linear-gradient(135deg,#0f1e36,#2b4a7f)}
 /* hero */
-.hero{padding:52px 0 8px}
-.hero h1{font-size:clamp(30px,4.6vw,46px); line-height:1.14; margin:0 0 12px; font-weight:850; letter-spacing:-.5px;
+.hero{padding:28px 0 6px}
+.hero h1{font-size:clamp(25px,3.6vw,36px); line-height:1.14; margin:0 0 12px; font-weight:850; letter-spacing:-.5px;
   background:linear-gradient(120deg,var(--text) 30%,var(--accent-text) 75%,var(--accent-text)); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent}
 .hero .sub{color:var(--muted); font-size:15.5px; max-width:760px; line-height:1.75; margin:0 0 18px}
 .snap{display:inline-flex; align-items:center; gap:8px; font-size:12.5px; color:var(--muted);
@@ -281,6 +281,26 @@ details.archive .job{opacity:1; transform:none; filter:saturate(.55)}
 
 /* press feedback */
 .chip:active,.btn:active,.apply:active,.mini button:active,.theme-cycle:active{transform:translateY(0) scale(.985); transition-duration:.08s}
+
+/* --- UI/UX pass: state clarity + quieter secondary actions --- */
+.skel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;grid-column:1/-1}
+.skel{background:var(--card);border:1px solid var(--card-brd);border-radius:var(--r-md);padding:16px}
+.skel i{display:block;height:10px;border-radius:6px;margin:9px 0;background:linear-gradient(90deg,var(--chip),color-mix(in srgb,var(--chip) 35%,transparent),var(--chip));background-size:200% 100%;animation:sk 1.3s linear infinite}
+.skel i.h18{height:18px}
+.skel i.w40{width:40%}.skel i.w60{width:60%}.skel i.w80{width:80%}.skel i.w95{width:95%}
+@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+@media (prefers-reduced-motion: reduce){.skel i{animation:none}}
+.skel-note{grid-column:1/-1;text-align:center;color:var(--muted);font-size:12.5px;margin:2px 0 0}
+.legend{margin:12px 0 0;font-size:12.5px;color:var(--muted)}
+.legend summary{cursor:pointer;display:inline-flex;gap:6px;align-items:center;border:1px dashed var(--chip-brd);border-radius:999px;padding:4px 12px;list-style:none}
+.legend summary::-webkit-details-marker{display:none}
+.legend[open] summary{border-style:solid}
+.legend .lbody{margin-top:10px;max-width:840px;line-height:1.75}
+.legend .lbody b{color:var(--text)}
+.legend .lbody span{display:block;margin:0 0 6px}
+.empty .cta{margin-top:16px}
+.mini button{padding:6px 10px;font-size:11.5px;border-color:transparent}
+.mini button:hover{border-color:var(--chip-brd)}
 </style>
 </head>
 <body>
@@ -309,6 +329,14 @@ details.archive .job{opacity:1; transform:none; filter:saturate(.55)}
     <h1 id="h1">__TITLE_EN__</h1>
     <p class="sub" id="sub"></p>
     <span class="snap" id="snap"></span>
+    <details class="legend" id="legend">
+      <summary>What does &ldquo;verified&rdquo; mean? / يعني إيه «متحقق»؟</summary>
+      <div class="lbody">
+        <span><b>Listing-content checked / فحص صفحة الإعلان:</b> the posting page itself was opened on the snapshot date and still showed this job. / صفحة الإعلان نفسها اتفتحت يوم اللقطة ولسه بتعرض الوظيفة.</span>
+        <span><b>Status endpoint / نقطة الحالة الرسمية:</b> the source&rsquo;s own API confirmed the listing is still open. / واجهة المصدر نفسها أكدت إن الإعلان لسه مفتوح.</span>
+        <span><b>Not verified / غير متحقق:</b> fetched from a public feed but not confirmed against the original posting. Treat it as a lead and check before applying. / متجاب من واجهة عامة من غير تأكيد مقابل الإعلان الأصلي — اعتبره مؤشر وراجعه قبل التقديم.</span>
+      </div>
+    </details>
     <div class="breaks" id="breaks"></div>
   </section>
   <div class="search-zone reveal">
@@ -351,9 +379,9 @@ details.archive .job{opacity:1; transform:none; filter:saturate(.55)}
 const SITE = __SITE_CONFIG__;
 /* sibling sites of the family — stable production URLs */
 const SITENAV = [
-  ["bapm", "BA & PM", "BA وPM", "https://pm-ba-opportunities.vercel.app/"],
-  ["ai", "Applied AI", "الذكاء التطبيقي", "https://ai-automation-jobs-internships.vercel.app/"],
-  ["marketing", "Marketing", "التسويق", "https://marketing-jobs-internships.vercel.app/"],
+  ["bapm", "BA & PM", "BA وPM", "https://ba-pm-jobs.yosef-alssidiq-imfnd-e84.workers.dev/"],
+  ["ai", "Applied AI", "الذكاء التطبيقي", "https://ai-jobs.yosef-alssidiq-imfnd-e84.workers.dev/"],
+  ["marketing", "Marketing", "التسويق", "https://marketing-jobs.yosef-alssidiq-imfnd-e84.workers.dev/"],
 ];
 /* v3 runtime data (data-branch architecture): jobs are NO LONGER embedded
    at build time. The page fetches the per-site JSON from the repo's `data`
@@ -422,9 +450,9 @@ en:{
   open:p=>`Open on ${p}`, avail:"Availability not verified", availDead:"Link reported closed on 21 Nov 2026 — verify before applying",
   save:"Save", saved:"Saved", applied:"Mark applied", appliedOn:"Applied", hide:"Hide", hidden:"Hidden", note:"Note",
   notePh:"Private note — stored only in this browser",
-  badgeNew:"New vs last published snapshot", badgeOld:"Also in last published snapshot", deadTag:"Link dead",
+  badgeNew:"New", badgeOld:"Earlier listing", deadTag:"Link dead",
   remote:"Remote world", notStated:"See posting",
-  emptyT:"No jobs match", emptyB:"Try removing a filter or a search word. The search box only suggests terms that match real jobs under your current filters.",
+  zeroT:"No jobs in this snapshot yet", zeroB:"Today’s update hasn’t published jobs for this site yet. Check back after 10:00 Cairo time, or open another site from the menu above.", emptyT:"No jobs match", emptyB:"Try removing a filter or a search word. The search box only suggests terms that match real jobs under your current filters.",
   emptySavedT:"No saved jobs yet", emptySavedB:"Tap Save on any card to keep it here. Saved jobs stay in this browser only.",
   emptyAppliedT:"No applied jobs yet", emptyAppliedB:"Tap Mark applied on any card after you apply, to track it here.",
   emptyHiddenT:"No hidden jobs", emptyHiddenB:"Tap Hide on any card to move it here. Hidden jobs are excluded from All jobs.",
@@ -446,9 +474,9 @@ ar:{
   open:p=>`قدّم على ${p}`, avail:"التوفر غير متحقق منه", availDead:"الرابط اتبلغ عنه كمغلق في ٢١ نوفمبر ٢٠٢٦ — تأكد قبل التقديم",
   save:"احفظ", saved:"محفوظة", applied:"علّم كمُقدَّم", appliedOn:"تم التقديم", hide:"إخفاء", hidden:"مخفية", note:"ملاحظة",
   notePh:"ملاحظة خاصة — بتتحفظ في المتصفح ده بس",
-  badgeNew:"جديد عن آخر لقطة منشورة", badgeOld:"موجود في آخر لقطة منشورة", deadTag:"رابط مغلق",
+  badgeNew:"جديد", badgeOld:"منشور قبل كده", deadTag:"رابط مغلق",
   remote:"عن بُعد عالمي", notStated:"انظر الإعلان",
-  emptyT:"مفيش نتايج مطابقة", emptyB:"جرّب تشيل فلتر أو كلمة بحث. مربع البحث بيقترح بس كلمات ليها نتايج حقيقية مع الفلاتر الحالية.",
+  zeroT:"مفيش وظايف في اللقطة دي لسه", zeroB:"تحديث النهاردة لسه ما نشرش وظايف للموقع ده. ارجع بعد ١٠:٠٠ صباحًا بتوقيت القاهرة، أو افتح موقع تاني من القائمة فوق.", emptyT:"مفيش نتايج مطابقة", emptyB:"جرّب تشيل فلتر أو كلمة بحث. مربع البحث بيقترح بس كلمات ليها نتايج حقيقية مع الفلاتر الحالية.",
   emptySavedT:"لسه مفيش وظايف محفوظة", emptySavedB:"دوس احفظ على أي كارت عشان تحفظه هنا. الوظايف المحفوظة بتفضل في المتصفح ده بس.",
   emptyAppliedT:"لسه مفيش وظايف قُدِّم عليها", emptyAppliedB:"بعد ما تقدم، دوس علّم كمُقدَّم على الكارت عشان تتبعها هنا.",
   emptyHiddenT:"مفيش وظايف مخفية", emptyHiddenB:"دوس إخفاء على أي كارت عشان تنقلها هنا. الوظايف المخفية مش بتظهر في كل الوظائف.",
@@ -818,16 +846,23 @@ function render(){
   g.textContent = "";
   if (!v.length){
     const em = document.createElement("div"); em.className = "empty";
-    const big = document.createElement("div"); big.className = "big"; big.textContent = "🔎"; em.appendChild(big);
+    const big = document.createElement("div"); big.className = "big"; big.textContent = JOBS.length ? "🔎" : "📭"; em.appendChild(big);
     // Honest empty state: if the list itself is empty, say so; if the list
     // has jobs but the search/filters exclude them all, use the generic copy.
     let et = t.emptyT, eb = t.emptyB;
     const inList = l => JOBS.filter(j => state[l][j.id]).length;
-    if (f.list === "saved" && !inList("saved")) { et = t.emptySavedT; eb = t.emptySavedB; }
+    if (!JOBS.length) { et = t.zeroT; eb = t.zeroB; }
+    else if (f.list === "saved" && !inList("saved")) { et = t.emptySavedT; eb = t.emptySavedB; }
     else if (f.list === "applied" && !inList("applied")) { et = t.emptyAppliedT; eb = t.emptyAppliedB; }
     else if (f.list === "hidden" && !inList("hidden")) { et = t.emptyHiddenT; eb = t.emptyHiddenB; }
     const h2 = document.createElement("h2"); h2.textContent = et; em.appendChild(h2);
     const p = document.createElement("p"); p.textContent = eb; em.appendChild(p);
+    const anyF = f.list !== "all" || !!f.q.trim() || f.region !== "all" || f.type !== "all" || f.place !== "all" || f.level !== "all";
+    if (JOBS.length && anyF){
+      const cb = document.createElement("button"); cb.type = "button"; cb.className = "btn primary cta"; cb.textContent = t.clear;
+      cb.onclick = () => { f = { q:"", region:"all", type:"all", place:"all", level:"all", sort:"recent", list:"all" }; const qi = $("q"); if (qi) qi.value = ""; renderFilters(); render(); };
+      em.appendChild(cb);
+    }
     g.appendChild(em);
   } else {
     /* First screen paints immediately; the rest of the list is appended in an
@@ -959,6 +994,20 @@ function loadCached(){
   catch(e){ return null; }
 }
 function saveCached(p){ try { localStorage.setItem(DATA_CACHE_KEY, JSON.stringify(p)); } catch(e){} }
+function showSkeleton(){
+  const g = $("grid"); if (!g) return;
+  g.textContent = "";
+  const wrap = document.createElement("div"); wrap.className = "skel-grid";
+  for (let i = 0; i < 6; i++){
+    const c = document.createElement("div"); c.className = "skel";
+    c.innerHTML = '<i class="w40"></i><i class="h18 w80"></i><i class="w95"></i><i class="w60"></i><i class="w40"></i>';
+    wrap.appendChild(c);
+  }
+  g.appendChild(wrap);
+  const note = document.createElement("p"); note.className = "skel-note";
+  note.textContent = lang === "ar" ? "جارٍ تحميل أحدث لقطة موثقة…" : "Loading the latest verified snapshot…";
+  g.appendChild(note);
+}
 function showGridMessage(kind, title, body, retry){
   const g = $("grid"); g.textContent = "";
   const em = document.createElement("div"); em.className = "empty";
@@ -1022,9 +1071,7 @@ function loadManifestFirst(){
 function loadData(){
   DATA_ERROR = null;
   const staleEl = $("stale"); if (staleEl) staleEl.hidden = true;
-  showGridMessage("loading",
-    lang === "ar" ? "جارٍ تحميل الوظائف…" : "Loading jobs…",
-    lang === "ar" ? "جارٍ جلب أحدث لقطة موثقة…" : "Fetching the latest verified snapshot…", false);
+  showSkeleton();
   const snapEl = $("snap");
   if (snapEl) snapEl.textContent = lang === "ar" ? "جارٍ تحميل أحدث الوظائف…" : "Loading latest jobs…";
   return loadManifestFirst()
