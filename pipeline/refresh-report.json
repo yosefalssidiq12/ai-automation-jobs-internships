@@ -1,19 +1,27 @@
 {
   "site": "ai",
-  "run_at": "2026-12-26T14:29:53.995222+00:00",
+  "run_at": "2026-12-27T14:54:50.238390+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 64,
-    "bounded_content_check": 223
+    "jobicy_status_endpoint": 61,
+    "bounded_content_check": 221
   },
   "carried": [],
   "archived": [
     {
-      "id": "team-lead-data-ai-systems-w-m-d-packmatic-team-lead-data-ai-systems-berlin-437267",
+      "id": "intern-machine-learning-12-months-m-f-d-quantum-systems-gmbh-intern-machine-learning-12-mo",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "sap-ariba-expert-ai-procurement-integration-all-genders-lio-sap-ariba-expert-ai-procuremen",
+      "id": "ai-process-forward-deployed-engineer-camunda-remote-ai-process-forward-deployed-engineer-6",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "lead-engineer-gn-ai-venture-berlin-atlantic-vc-lead-engineer-gn-at-ai-venture-berlin-47624",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "ai-engineer-f-m-d-sonarsource-ai-engineer-bochum-227251",
       "reason": "carried verification older than 0d"
     },
     {
@@ -109,10 +117,6 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "ai-observability-engineer-moring-ai-https://himalayas.app/companies/moring-ai/jobs/ai-obse",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
       "id": "ai-engineer-intern-on-site-koreashopabc-0fd85646",
       "reason": "absent from fresh fetch and verification stale"
     },
@@ -126,6 +130,14 @@
     },
     {
       "id": "ai-agents-automation-quick-wash-bbaa519d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-agentic-consultant-description-ciklum-https://himalayas.app/companies/description-c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-creator-editor-ai-driven-content-post-production-beno-https://himalayas.app/companies/b",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -839,6 +851,10 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "machine-learning-phd-intern-economics-instacart-172010",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-data-engineer-ads-data-ai-native-life360-170711",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -852,6 +868,34 @@
     },
     {
       "id": "general-manager-ai-test-evaluation-products-covar-171716",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "business-unit-head-ai-payments-app-bjak-172005",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "business-unit-head-ai-native-email-app-bjak-172003",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ceo-ai-stockbroking-bjak-171990",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ceo-ai-investing-bjak-171989",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ceo-ai-neobank-bjak-171988",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ceo-ai-finance-bjak-171987",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "product-engineer-ai-stockbroking-bjak-171893",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -871,11 +915,15 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "ui-designer-ai-neobank-app-bjak-163237",
+      "id": "ai-native-erp-consultant-pine-services-group-172102",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "ai-policy-manager-mozilla-171742",
+      "id": "customer-experience-5th-hire-build-with-ai-kovo-172082",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "machine-learning-platform-engineer-reddit-171846",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -888,6 +936,18 @@
     },
     {
       "id": "staff-ml-ai-platform-engineer-betterhelp-163642",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-policy-manager-mozilla-171742",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-script-editor-100-remote-foxelli-group-https://himalayas.app/companies/foxelli-group/jo",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "launch-lead-us-bring-ai-oral-exams-to-universities-paid-inte-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -916,10 +976,6 @@
     },
     {
       "id": "lead-engineer-ai-payments-app-bjak-https://himalayas.app/companies/bjak/jobs/lead-engineer",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "director-of-artificial-intelligence-clera-https://himalayas.app/companies/clera/jobs/direc",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -1015,6 +1071,14 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "machine-learning-engineer-internship-clear-demand-https://himalayas.app/companies/clear-de",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "machine-learning-engineer-i-clear-demand-https://himalayas.app/companies/clear-demand/jobs",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-legal-counsel-ai-and-data-privacy-ravelin-https://himalayas.app/companies/ravelin/j",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -1041,17 +1105,17 @@
   ],
   "errors": [],
   "counts": {
-    "publishable": 253,
-    "prev": 252,
-    "fresh": 287,
+    "publishable": 252,
+    "prev": 253,
+    "fresh": 282,
     "carried": 0,
-    "archived": 204,
-    "excluded": 53
+    "archived": 207,
+    "excluded": 66
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 168,
-      "fresh_success": 20
+      "eligible": 139,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -1068,8 +1132,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1338,
-      "himalayas": 721,
+      "jobicy": 1366,
+      "himalayas": 732,
       "arbeitnow": 870
     }
   },
@@ -1079,7 +1143,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 22,
+    "eligible": 27,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -1088,8 +1152,8 @@
   "publication_gate_postfold": {
     "passed": true,
     "breaches": [],
-    "final": 253,
-    "prev": 252
+    "final": 252,
+    "prev": 253
   },
   "egypt": {
     "status": "ok",
@@ -1113,13 +1177,13 @@
     "skipped_irrelevant": 200,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 262,
+      "Full-time": 256,
       "Part-time": 4,
-      "Contract": 43,
-      "Internship": 11,
-      "Not stated": 168
+      "Contract": 44,
+      "Internship": 10,
+      "Not stated": 169
     },
-    "capped_global": 235,
+    "capped_global": 231,
     "capped_total": 0
   }
 }
