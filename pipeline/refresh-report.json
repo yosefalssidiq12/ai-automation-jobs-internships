@@ -1,27 +1,31 @@
 {
   "site": "ai",
-  "run_at": "2026-12-27T14:54:50.238390+00:00",
+  "run_at": "2026-12-28T18:15:03.955411+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 61,
+    "jobicy_status_endpoint": 51,
     "bounded_content_check": 221
   },
   "carried": [],
   "archived": [
     {
-      "id": "intern-machine-learning-12-months-m-f-d-quantum-systems-gmbh-intern-machine-learning-12-mo",
+      "id": "machine-learning-engineer-linkup-machine-learning-engineer-paris-352114",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "ai-process-forward-deployed-engineer-camunda-remote-ai-process-forward-deployed-engineer-6",
+      "id": "senior-full-stack-engineer-ai-security-escape-senior-full-stack-engineer-ai-security-paris",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "lead-engineer-gn-ai-venture-berlin-atlantic-vc-lead-engineer-gn-at-ai-venture-berlin-47624",
+      "id": "manager-it-auditor-ai-cyber-and-it-operational-risk-coni-par-manager-it-auditor-ai-cyber-a",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "ai-engineer-f-m-d-sonarsource-ai-engineer-bochum-227251",
+      "id": "werkstudent-ai-manager-support-m-w-d-cbs-corporate-business--werkstudent-ai-manager-suppor",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-ai-engineer-m-w-d-cbs-corporate-business-solutions-gm-senior-ai-engineer-bautzen-78",
       "reason": "carried verification older than 0d"
     },
     {
@@ -133,11 +137,11 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-agentic-consultant-description-ciklum-https://himalayas.app/companies/description-c",
+      "id": "software-engineer-ai-gateway-kong-https://himalayas.app/companies/kong/jobs/software-engin",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "ai-creator-editor-ai-driven-content-post-production-beno-https://himalayas.app/companies/b",
+      "id": "agentic-ai-software-engineer-knowit-group-https://himalayas.app/companies/knowit-group/job",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -839,6 +843,14 @@
   ],
   "excluded": [
     {
+      "id": "senior-software-engineer-developer-experience-ai-platform-te-172347",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "compiler-engineer-machine-learning-compiler-mythic-172283",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-software-engineer-enterprise-ai-instacart-170637",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -848,6 +860,10 @@
     },
     {
       "id": "manager-machine-learning-engineering-tala-156097",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-machine-learning-manager-borrowing-monzo-172362",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -911,7 +927,11 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "director-ai-solutions-strategy-planning-instacart-170241",
+      "id": "machine-learning-platform-engineer-reddit-171846",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-ops-engineer-mks2-technologies-171387",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -923,23 +943,11 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "machine-learning-platform-engineer-reddit-171846",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-ops-engineer-mks2-technologies-171387",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "manager-business-risk-and-ai-automation-reddit-163556",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "staff-ml-ai-platform-engineer-betterhelp-163642",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "ai-policy-manager-mozilla-171742",
+      "id": "ai-forward-deployed-strategist-clera-https://himalayas.app/companies/clera/jobs/ai-forward",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -1101,21 +1109,30 @@
     {
       "id": "13060084-ai-ops-service-manager-s-nior-mtp-m-todos-e-tecnolo-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "lawyer-ai-expert-weekday-1-remote-lawyer-ai-expert-germany-455427",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-engineer-m-w-d-presales-unleashed-gmbh-ai-engineer-berlin-389152",
+      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
+  "prev_jobicy_status_checked": 1,
   "counts": {
     "publishable": 252,
-    "prev": 253,
-    "fresh": 282,
+    "prev": 252,
+    "fresh": 272,
     "carried": 0,
-    "archived": 207,
-    "excluded": 66
+    "archived": 208,
+    "excluded": 69
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 139,
-      "fresh_success": 23
+      "eligible": 145,
+      "fresh_success": 24
     }
   },
   "publication_gate": {
@@ -1132,9 +1149,9 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1366,
-      "himalayas": 732,
-      "arbeitnow": 870
+      "jobicy": 1390,
+      "himalayas": 730,
+      "arbeitnow": 872
     }
   },
   "build_sha256_16": null,
@@ -1153,7 +1170,7 @@
     "passed": true,
     "breaches": [],
     "final": 252,
-    "prev": 253
+    "prev": 252
   },
   "egypt": {
     "status": "ok",
@@ -1177,13 +1194,13 @@
     "skipped_irrelevant": 200,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 256,
-      "Part-time": 4,
-      "Contract": 44,
-      "Internship": 10,
+      "Full-time": 247,
+      "Part-time": 3,
+      "Contract": 43,
+      "Internship": 11,
       "Not stated": 169
     },
-    "capped_global": 231,
+    "capped_global": 221,
     "capped_total": 0
   }
 }
