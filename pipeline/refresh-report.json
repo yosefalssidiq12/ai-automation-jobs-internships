@@ -1,31 +1,19 @@
 {
   "site": "ai",
-  "run_at": "2026-12-28T18:15:03.955411+00:00",
+  "run_at": "2026-12-29T16:02:14.032623+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 51,
-    "bounded_content_check": 221
+    "jobicy_status_endpoint": 47,
+    "bounded_content_check": 223
   },
   "carried": [],
   "archived": [
     {
-      "id": "machine-learning-engineer-linkup-machine-learning-engineer-paris-352114",
+      "id": "ai-marketing-campaign-manager-m-f-d-qunomedical-ai-marketing-campaign-manager-berlin-46919",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-full-stack-engineer-ai-security-escape-senior-full-stack-engineer-ai-security-paris",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "manager-it-auditor-ai-cyber-and-it-operational-risk-coni-par-manager-it-auditor-ai-cyber-a",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "werkstudent-ai-manager-support-m-w-d-cbs-corporate-business--werkstudent-ai-manager-suppor",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "senior-ai-engineer-m-w-d-cbs-corporate-business-solutions-gm-senior-ai-engineer-bautzen-78",
+      "id": "ai-creative-production-lead-media-social-jellyfish-ai-creative-production-lead-media-socia",
       "reason": "carried verification older than 0d"
     },
     {
@@ -137,11 +125,15 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "software-engineer-ai-gateway-kong-https://himalayas.app/companies/kong/jobs/software-engin",
+      "id": "clinical-supply-chain-planning-ai-transformation-consultant--https://himalayas.app/compani",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "agentic-ai-software-engineer-knowit-group-https://himalayas.app/companies/knowit-group/job",
+      "id": "senior-ai-architect-journey-management-ai-genesys-https://himalayas.app/companies/genesys/",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "agentic-identity-security-consultant-accenture-https://himalayas.app/companies/accenture/j",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -843,6 +835,18 @@
   ],
   "excluded": [
     {
+      "id": "senior-ai-product-engineer-webai-172521",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "machine-learning-engineer-robotics-path-robotics-172519",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-software-engineer-ii-mobile-revenue-experiences-ai-na-172506",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-software-engineer-developer-experience-ai-platform-te-172347",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -859,7 +863,11 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "manager-machine-learning-engineering-tala-156097",
+      "id": "data-engineer-ai-analytics-remote-contractor-masabi-172999",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "data-engineer-ai-analytics-ftc-masabi-172995",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -876,10 +884,6 @@
     },
     {
       "id": "senior-machine-learning-engineer-fulfillment-instacart-170619",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-machine-learning-engineer-pricing-customization-hoppe-170381",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -927,6 +931,10 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "senior-ai-infrastructure-systems-engineer-r-d-gpu-ai-nebius-173095",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "machine-learning-platform-engineer-reddit-171846",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -943,23 +951,35 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "staff-ml-ai-platform-engineer-betterhelp-163642",
+      "id": "sales-commissions-expert-ai-training-beech-valley-solutions-https://himalayas.app/companie",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "equity-research-expert-ai-training-beech-valley-solutions-https://himalayas.app/companies/",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "launch-lead-thailand-ai-oral-exams-or-ai-interviews-monthly--https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "launch-lead-malaysia-ai-oral-exams-or-ai-interviews-monthly--https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "launch-lead-indonesia-ai-oral-exams-or-ai-interviews-monthly-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "launch-lead-philippines-ai-oral-exams-or-ai-interviews-month-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "launch-lead-india-ai-oral-exams-or-ai-job-interviews-monthly-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
     {
       "id": "ai-forward-deployed-strategist-clera-https://himalayas.app/companies/clera/jobs/ai-forward",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "ai-script-editor-100-remote-foxelli-group-https://himalayas.app/companies/foxelli-group/jo",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "launch-lead-us-bring-ai-oral-exams-to-universities-paid-inte-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "investigator-ai-developer-accenture-https://himalayas.app/companies/accenture/jobs/investi",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -1075,6 +1095,10 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "machine-learning-artificial-intelligence-engineer-senior-gra-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-ai-ops-engineer-bixal-https://himalayas.app/companies/bixal/jobs/senior-ai-ops-engi",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -1099,6 +1123,10 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "investigator-ai-developer-accenture-https://himalayas.app/companies/accenture/jobs/investi",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "lead-policy-analytics-ai-product-analyst-lumen-technologies-https://himalayas.app/companie",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -1111,11 +1139,19 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "lawyer-ai-expert-weekday-1-remote-lawyer-ai-expert-germany-455427",
+      "id": "werkstudent-in-paid-growth-content-m-w-d-meta-ads-creatives--werkstudentin-paid-growth-con",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "ai-engineer-m-w-d-presales-unleashed-gmbh-ai-engineer-berlin-389152",
+      "id": "manufacturing-quality-engineer-ai-automation-m-w-d-probatix--manufacturing-quality-enginee",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "founder-s-associate-ai-business-operations-w-m-d-medudy-gmbh-founders-associate-ai-busines",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "lawyer-ai-expert-weekday-1-remote-lawyer-ai-expert-france-497775",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
@@ -1124,15 +1160,15 @@
   "counts": {
     "publishable": 252,
     "prev": 252,
-    "fresh": 272,
+    "fresh": 270,
     "carried": 0,
-    "archived": 208,
-    "excluded": 69
+    "archived": 206,
+    "excluded": 80
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 145,
-      "fresh_success": 24
+      "eligible": 154,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -1149,9 +1185,9 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1390,
-      "himalayas": 730,
-      "arbeitnow": 872
+      "jobicy": 1436,
+      "himalayas": 740,
+      "arbeitnow": 868
     }
   },
   "build_sha256_16": null,
@@ -1194,13 +1230,13 @@
     "skipped_irrelevant": 200,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 247,
+      "Full-time": 238,
       "Part-time": 3,
-      "Contract": 43,
-      "Internship": 11,
-      "Not stated": 169
+      "Contract": 47,
+      "Internship": 12,
+      "Not stated": 171
     },
-    "capped_global": 221,
+    "capped_global": 219,
     "capped_total": 0
   }
 }
