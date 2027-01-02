@@ -1,31 +1,39 @@
 {
   "site": "ai",
-  "run_at": "2027-01-01T16:10:22.095959+00:00",
+  "run_at": "2027-01-02T14:53:39.980995+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 63,
-    "bounded_content_check": 122
+    "bounded_content_check": 150
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-ai-automation-operations-manager-m-w-d-rosental-organ-senior-ai-automation-operatio",
+      "id": "senior-qa-manager-automation-ai-fully-remote-softgames-senior-qa-manager-automation-ai-ful",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "staff-platform-engineer-agentic-engineering-n8n-staff-platform-engineer-agentic-engineerin",
+      "id": "junior-ai-automation-engineer-m-w-d-vollzeit-oder-teilzeit-v-junior-ai-automation-engineer",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "cloud-ai-data-engineer-databricks-m-w-d-remote-deutschlandwe-cloud-ai-data-engineer-databr",
+      "id": "ai-automation-engineer-m-w-d-vansprint-gmbh-ai-automation-engineer-darmstadt-328488",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "applied-ai-engineer-large-enterprise-openai-applied-ai-engineer-large-enterprise-munich-11",
+      "id": "senior-devops-engineer-ai-lead-m-w-d-vansprint-gmbh-devops-engineer-darmstadt-43152",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-accountant-w-m-d-ai-native-steuerkanzlei-skalar-senior-accountant-ai-native-steuerk",
+      "id": "business-operations-assistant-all-genders-ai-management-supp-business-operations-assistant",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-ai-partner-success-manager-vier-senior-ai-partner-success-manager-hannover-372478",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "tum-venture-labs-director-technology-ai-security-m-f-d-unter-tum-venture-labs-director-tec",
       "reason": "carried verification older than 0d"
     },
     {
@@ -109,15 +117,7 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "associate-general-counsel-ai-governance-datavant-https://himalayas.app/companies/datavant/",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
       "id": "ai-workflow-automation-specialist-projectgrowth-51276158",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ai-technical-transformation-lead-ics-ai-https://himalayas.app/companies/ics-ai/jobs/ai-tec",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -142,34 +142,6 @@
     },
     {
       "id": "ai-agents-automation-quick-wash-bbaa519d",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-marketing-engineer-ai-and-automation-pharos-systems-i-https://himalayas.app/compani",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-bi-and-ai-solutions-engineer-ironside-group-https://himalayas.app/companies/ironsid",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-ai-automation-engineer-alignment-health-https://himalayas.app/companies/alignment-h",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "principal-ai-factory-infrastructure-lead-nvidia-https://himalayas.app/companies/nvidia/job",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "marketing-ai-automation-engineer-jama-software-https://himalayas.app/companies/jama-softwa",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "founder-associate-intern-ai-first-startup-heyela-ai-ag-https://himalayas.app/companies/hey",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-ai-platform-engineer-hire-hangar-https://himalayas.app/companies/hire-hangar/jobs/s",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -871,6 +843,10 @@
   ],
   "excluded": [
     {
+      "id": "senior-fullstack-engineer-fanx-ai-seatgeek-174383",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "lead-engineer-ai-payments-app-bjak-174159",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -896,6 +872,18 @@
     },
     {
       "id": "compiler-engineer-machine-learning-compiler-mythic-172283",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ml-engineer-vlm-torc-robotics-174593",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ml-engineer-3d-reconstruction-torc-robotics-174587",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-machine-learning-engineer-seatgeek-174387",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -959,27 +947,7 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "product-engineer-ai-neobank-bjak-171669",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-investing-bjak-171667",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-finance-bjak-171600",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "general-manager-ai-test-evaluation-products-covar-171716",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "credit-model-validation-manager-machine-learning-npv-models--173720",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "machine-learning-platform-engineer-reddit-171846",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -995,39 +963,19 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "ceo-ai-neobank-bjak-https://himalayas.app/companies/bjak/jobs/ceo-ai-neobank",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ceo-ai-finance-bjak-https://himalayas.app/companies/bjak/jobs/ceo-ai-finance",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-operations-associate-wintermeyer-ventures-https://himalayas.app/companies/wintermeyer-v",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "head-of-technology-and-ai-aequilibrium-https://himalayas.app/companies/aequilibrium/jobs/h",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "growth-marketing-manager-ai-inference-nebius-https://himalayas.app/companies/nebius/jobs/g",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-principal-analyst-ai-cybersecurity-remote-united-stat-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "practice-lead-capability-lead-modernisation-cloud-ai-ops-apa-https://himalayas.app/compani",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-stockbroking-bjak-https://himalayas.app/companies/bjak/jobs/product-en",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-neobank-bjak-https://himalayas.app/companies/bjak/jobs/product-enginee",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-investing-bjak-https://himalayas.app/companies/bjak/jobs/product-engin",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-stockbroking-bjak-https://himalayas.app/companies/bjak/jobs/product-en",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "product-engineer-ai-finance-bjak-https://himalayas.app/companies/bjak/jobs/product-enginee",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -1059,6 +1007,14 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "director-of-ai-data-science-aura-technologies-https://himalayas.app/companies/aura-technol",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ai-software-engineer-finance-products-kashio-per-https://himalayas.app/companies/ka",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-machine-learning-engineer-thorn-https://himalayas.app/companies/thorn/jobs/senior-m",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -1068,6 +1024,10 @@
     },
     {
       "id": "delivery-manager-ai-first-consulting-data-meaning-https://himalayas.app/companies/data-mea",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-ai-ops-engineer-bixal-https://himalayas.app/companies/bixal/jobs/senior-ai-ops-engi",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -1095,6 +1055,10 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "senior-principal-analyst-ai-cybersecurity-remote-united-stat-https://himalayas.app/compani",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "medical-information-ai-compliance-subject-matter-expert-inde-https://himalayas.app/compani",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -1103,31 +1067,23 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "lead-policy-analytics-ai-product-analyst-lumen-technologies-https://himalayas.app/companie",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "software-engineering-data-and-ai-engineering-it-management-c-software-engineering-data-and",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-performance-marketing-ai-transformation-manager-all-g-senior-performance-marketing-",
+      "id": "growth-marketing-manager-ai-inference-nebius-growth-marketing-manager-ai-inference-berlin-",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
   "counts": {
-    "publishable": 253,
-    "prev": 255,
-    "fresh": 185,
+    "publishable": 255,
+    "prev": 253,
+    "fresh": 213,
     "carried": 0,
-    "archived": 215,
-    "excluded": 61
+    "archived": 208,
+    "excluded": 57
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 180,
-      "fresh_success": 18
+      "eligible": 162,
+      "fresh_success": 15
     }
   },
   "publication_gate": {
@@ -1144,9 +1100,9 @@
       ]
     },
     "source_counts": {
-      "jobicy": 1471,
-      "himalayas": 796,
-      "arbeitnow": 871
+      "jobicy": 1458,
+      "himalayas": 771,
+      "arbeitnow": 877
     }
   },
   "build_sha256_16": null,
@@ -1155,7 +1111,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 34,
+    "eligible": 36,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -1164,8 +1120,8 @@
   "publication_gate_postfold": {
     "passed": true,
     "breaches": [],
-    "final": 253,
-    "prev": 255
+    "final": 255,
+    "prev": 253
   },
   "egypt": {
     "status": "ok",
@@ -1189,13 +1145,13 @@
     "skipped_irrelevant": 200,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 170,
+      "Full-time": 195,
       "Part-time": 1,
-      "Contract": 38,
+      "Contract": 43,
       "Internship": 6,
-      "Not stated": 171
+      "Not stated": 169
     },
-    "capped_global": 133,
+    "capped_global": 159,
     "capped_total": 0
   }
 }
